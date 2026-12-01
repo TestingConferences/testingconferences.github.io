@@ -153,3 +153,22 @@ Ask before changing:
 - Conference eligibility rules.
 - Large formatting rewrites.
 - Dependency versions.
+
+## Newsletter Safety
+
+- Newsletter work stops at local review artifacts or an explicitly requested unsent
+  Mailchimp draft. The maintainer reviews and sends newsletters personally.
+- Never send, schedule, or send test emails as part of generation or draft preparation.
+- Preserve the established Mailchimp builder and editable blocks by duplicating the
+  original campaign. Do not replace the document through a raw HTML content upload.
+- Use the pinned block mapping in `tools/newsletter_blocks.rb`. Preserve the original
+  layout, links, footer, green background for Online, and yellow background for Free.
+- Do not invent introductions, announcements, sponsor copy, or event details. No
+  sponsor means remove the sponsor block. Keep review notes outside newsletter copy.
+- Exclude completed events using the intended send date; omit expired or ambiguous
+  promotional claims and report them for review. Rebuild when the send date changes.
+- Use `tools/mailchimp_draft.rb` for API access. Its allowlist rejects delivery
+  actions and content replacement. Do not substitute an unrestricted API helper.
+- A copied template with unchanged content is incomplete: label it clearly and
+  report that its blocks still need editing. Verify `status: save`, zero sent emails,
+  no send time, and the original builder/template before handing off the draft.

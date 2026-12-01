@@ -4,7 +4,11 @@ published: false
 
 # Spec: Newsletter Draft Generator — V1
 
-Status: approved 2026-11-14
+Status: original V1 approved 2026-11-14; newsletter safety and editorial behavior
+superseded by [the current workflow](docs/newsletter-workflow.md) on 2026-11-30.
+The current workflow excludes completed events and expired claims, omits invented
+editorial copy, separates review notes, and preserves existing Mailchimp blocks.
+All delivery actions are performed manually by the maintainer.
 
 ## Objective
 

@@ -4,114 +4,128 @@ published: false
 
 # Newsletter draft workflow
 
-The newsletter generator turns `_data/current.yml` into a reviewable Markdown draft.
-It does not connect to an email provider, upload a campaign, schedule a message, or
-send email.
+The maintainer reviews and sends newsletters personally. These tools generate local
+review files and optionally duplicate the established Mailchimp campaign into an
+**unsent draft**. They cannot send, schedule, or send test emails.
 
-## Generate a draft
+## Generate December copy
 
-Pass the first month of the issue in `YYYY-MM` form:
+Use the intended send date, not just the issue month:
 
 ```bash
-ruby tools/newsletter.rb --month 2026-11
+ruby tools/newsletter.rb --month 2026-12 --as-of 2026-12-01
 ```
 
-The command writes `_drafts/2026-11-newsletter.md`. It does not prompt for input, so
-the same command can be repeated during editorial review.
+This writes `_drafts/2026-12-newsletter.md` and a separate
+`_drafts/2026-12-newsletter-review.md`. No introduction, sponsor copy, announcements,
+or invented editorial copy are added. Changing the intended send date requires
+regenerating and reviewing the selection again.
 
-To inspect output without replacing the default draft, provide another path:
+The three calendar months start with `--month`. Events are grouped by start date
+and sorted chronologically; an event that has ended before the effective date is
+excluded. An ongoing event is eligible when its start month is in the window.
+Empty months stay visible. Unknown dates are excluded and reported, never guessed.
+
+Discounts and open CFPs cover all upcoming events. Promotional deadlines are checked
+per status clause: `until` and `through` include the deadline date; `before` excludes
+it. Expired claims are omitted. Missing years and ambiguous deadlines are withheld
+for review. Registration is not inferred from an expired discount. This date check
+is not a live availability check: verify the official source before using the draft.
+
+Generation uses the later of the target month's first day and `--as-of`; without
+`--as-of`, it uses the later of that month and today's date. Explicit dates make
+repeat generation deterministic. Existing output files are replaced, including any
+manual edits. Use `--output` and `--review-output` to preserve an edited draft.
+Destinations must be inside `_drafts` or an existing operating-system temporary
+directory; symlinks and files owned by another user are rejected.
+
+## Preserve the original design and blocks
+
+The reference is October 2026, newsletter #101, campaign `c58553fb90`. Its builder
+content type is `multichannel`, with template identifier `13`. November's
+HTML-upload campaign is not a template reference.
+
+The block mapping in `tools/newsletter_blocks.rb` preserves these original regions:
+
+| Block | Content |
+| --- | --- |
+| 7 | Sponsor copy: remove the block when there is no sponsor |
+| 14 | Existing welcome line, with the issue number updated |
+| 60, 61, 62 | First, second, and third calendar months |
+| 26 | Upcoming discounts |
+| 32 | Open CFPs |
+
+All other blocks, surrounding layout, typography, links, social content, and footer
+remain from the reference. The original highlights are **green background
+`#00ff00` for Online** and **yellow background `#fefb41` for Free**. These are
+background highlights, not replacement link/text colors. Deadline dates are bold.
+Every listed event retains its linked name, location, dates, and supported status.
+
+Given the original campaign HTML saved locally through a read-only API call:
 
 ```bash
-ruby tools/newsletter.rb --month 2026-11 --output /tmp/2026-11-newsletter.md
+ruby tools/newsletter_blocks.rb --month 2026-12 --as-of 2026-12-01 --issue 103 --template /path/to/original-101.html
 ```
 
-Explicit output paths are limited to the repository's `_drafts` directory and the
-operating system's temporary directories. The destination directory must already
-exist. The command rejects an existing symbolic link or a file owned by another user
-before replacing anything.
+The command creates Markdown, plain text, block-copy JSON, a local HTML preview,
+and a separate review report in `_drafts`. `--output-prefix` can redirect these
+files to an allowed directory. The renderer refuses an unexpected template rather
+than designing a replacement.
 
-Generation is deterministic: unchanged conference data and the same target month
-produce byte-identical Markdown. Re-running the command replaces the exact output
-file, including any manual edits in that file. Make conference-data corrections before
-regenerating, or write to a temporary path and merge the changes into an edited draft.
+**The HTML file is a review preview. Never upload it as campaign content.**
+Replacing campaign content with raw HTML loses the newer builder's editable blocks
+and routes the campaign through the Legacy builder. The local plain-text file is a
+copy review aid; also inspect Mailchimp's final plain-text version after block edits.
 
-## What the generator selects
+## Create an unsent copy in Mailchimp
 
-The issue format follows newsletter #101:
-
-1. Three conference months beginning with `--month`. Events are selected and grouped
-   by their start date, then ordered chronologically within each month.
-2. Every parseable upcoming event whose status identifies an active discount, including
-   early-bird, super-early-bird, blind-bird, blind-registration, and similar offers.
-3. Every parseable upcoming event whose status explicitly identifies an open CFP, call
-   for proposals, call for papers, or call for speakers.
-
-Ordinary registration status appears with an event in the three-month conference
-calendar. It does not create a separate all-registration list.
-
-The generator copies facts and status wording from `_data/current.yml`. It does not
-decide whether a listed deadline has passed or whether an organizer's page has changed.
-An ambiguous or missing event date is not guessed; the event is named in the draft's
-review checklist instead.
-
-## Review before using the draft
-
-The generated Markdown is an editorial starting point. Before importing it into an
-email provider:
-
-1. Replace the introduction and final-notes placeholders.
-2. Add approved sponsor copy or remove the sponsor section.
-3. Add announcements or remove that section.
-4. Review the suggested subject and preheader.
-5. Resolve or intentionally omit every event named for an ambiguous or missing date.
-6. Verify conference dates, locations, registration states, discounts, CFPs, and
-   deadlines against official event sources.
-7. Open every link.
-8. Review the final campaign on desktop and mobile and check its plain-text version.
-9. Send a provider test message before scheduling or sending the production issue.
-
-Provider actions remain manual and outside this command.
-
-## Troubleshooting
-
-### `Missing required option: --month YYYY-MM`
-
-Include a target month:
+Keep `MAILCHIMP_API_KEY` in the environment or the existing Git-ignored `.env`.
+Never pass a key on the command line, print it, or commit it.
 
 ```bash
-ruby tools/newsletter.rb --month 2026-11
+ruby tools/mailchimp_draft.rb --source c58553fb90 --title "December 26 Edition - Upcoming Conferences Newsletter #103 (DRAFT - BLOCKS PENDING)" --subject "Upcoming Testing Conferences" --preview "Quickly find events, discounts and speaking opportunities" --receipt _drafts/2026-12-mailchimp-receipt.json
 ```
 
-The month must contain a four-digit year and a two-digit calendar month. Values such
-as `2026-1`, `2026-13`, and `November 2026` are rejected.
+The client duplicates the reference and changes only the copy's title, subject,
+and preview text. It verifies the copy remains unsent and retains the builder and
+template. It deliberately does not upload content. Its request allowlist rejects
+send, schedule, test-send, content uploads, recipient changes, and arbitrary API
+operations. The API key itself is not restricted by this local client; do not use
+an unrestricted helper or grant an agent access to credentials for delivery work.
 
-### Conference data cannot be read
+A receipt records the copy's identifier and progress. Reuse that receipt on retries.
+If replication has an unknown result, the client stops instead of creating another
+copy: identify the existing draft before retrying. Never delete the receipt just
+to bypass this protection.
 
-Run the repository validator first:
+Mailchimp's public content API exposes HTML and legacy editable template regions,
+not this newer builder's document blocks. After replication, the copied campaign
+still contains the previous issue. It is **incomplete**, and its title says so.
+Update the mapped blocks in the existing Mailchimp editor, remove sponsor block 7,
+and preserve all other blocks. Use the generated block copy and local preview as
+references. Browser editing requires authorization when the user requested API-only
+work; do not switch methods silently.
+
+## Handoff for your review and send
+
+1. Verify the intended send date and every event's official details and availability.
+2. Review each changed block, color highlight, link, and date; confirm no completed
+   events, old sponsor copy, or unapproved introduction remains.
+3. Check desktop and mobile previews and Mailchimp's final plain-text version.
+4. Confirm the original builder and editable blocks remain, and the campaign is an
+   unsent draft with no scheduled time and zero sent emails.
+5. You send a test message, review the result, choose recipients, and send or schedule
+   the campaign yourself. The tools and agent stop before any delivery action.
+
+## Checks
 
 ```bash
+ruby test/newsletter_test.rb
+ruby test/newsletter_blocks_test.rb
+ruby test/mailchimp_draft_test.rb
 ruby tools/validate_data.rb
+ruby test/validate_data_test.rb
 ```
 
-Correct YAML syntax and required-field errors in `_data/current.yml`, then generate
-the draft again. The generator completes parsing and rendering before replacing the
-output file, so invalid input does not partially overwrite an existing draft.
-
-### A conference is missing from the three-month calendar
-
-Confirm that its `dates` value has a supported date and that its start month is inside
-the three-month window. A cross-month event appears under its start month. Ambiguous
-values such as `2027 TBA` appear in the review checklist instead of the calendar.
-
-### A discount or CFP is missing
-
-Check the event's `status` in `_data/current.yml`. Discounts need recognizable active
-discount language. CFPs need both a CFP/call-for-proposals term and an explicit open
-state. Statuses marked closed, ended, expired, or sold out are excluded unless the same
-status also describes another supported active offer.
-
-### A month has no conferences
-
-This is valid. The generator keeps all three month headings and writes an explicit
-no-events message so the editor can decide whether to retain that month in the final
-campaign.
+When the installed dependencies support it, also run the repository's Jekyll and
+htmlproofer checks. Do not edit generated `_site` output to work around build failures.

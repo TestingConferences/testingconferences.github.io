@@ -10,6 +10,113 @@ require_relative '../tools/newsletter'
 class NewsletterTest < Minitest::Test
   FIXTURE = File.expand_path('fixtures/newsletter/current.yml', __dir__)
 
+  def test_effective_date_excludes_completed_events_but_keeps_events_ending_today
+    event = event_with(name: 'November Event')
+    assert_empty Newsletter.group_for_window([event], Date.new(2026, 11, 1), as_of: Date.new(2026, 11, 19)).values.flatten
+    assert_equal [event], Newsletter.group_for_window([event], Date.new(2026, 11, 1), as_of: Date.new(2026, 11, 18)).values.flatten
+  end
+
+  def test_expired_promotions_are_filtered_independently_without_inventing_registration
+    status = '<a href="https://example.com/early">Early Bird Registration is Open</a> until November 17, 2026 | CFP is Open through November 18, 2026 | Registration is Open'
+    event = event_with(name: 'Mixed Offers', status: status)
+    date = Date.new(2026, 11, 18)
+    assert_empty Newsletter.upcoming_discounts([event], Date.new(2026, 11, 1), as_of: date)
+    assert_equal [event], Newsletter.open_cfps([event], Date.new(2026, 11, 1), as_of: date)
+    assert_equal 'CFP is Open through November 18, 2026 | Registration is Open', Newsletter.filtered_status(status, as_of: date)
+    assert_equal '', Newsletter.filtered_status('Early Bird Registration is Open until November 17, 2026', as_of: date)
+  end
+
+  def test_deadline_boundaries_missing_year_and_ambiguous_deadlines
+    date = Date.new(2026, 11, 18)
+    assert_equal '', Newsletter.filtered_status('CFP is Open before November 18, 2026', as_of: date)
+    assert_equal 'CFP is Open until November 18, 2026', Newsletter.filtered_status('CFP is Open until November 18, 2026', as_of: date)
+    assert_equal '', Newsletter.filtered_status('CFP is Open until November 17', as_of: date)
+    event = event_with(name: 'Ambiguous', status: 'Early Bird Registration is Open until next week | Registration is Open')
+    catalog = Newsletter::Catalog.new(events: [event], unparseable: [])
+    assert_equal 'Registration is Open', Newsletter.filtered_status(event.status, as_of: date)
+    assert_includes Newsletter.render_review(catalog, Date.new(2026, 11, 1), as_of: date), 'next week'
+  end
+
+  def test_presale_is_selected_and_iso_as_of_is_validated
+    event = event_with(name: 'Presale', status: 'Presale tickets are available through November 18, 2026')
+    assert_equal [event], Newsletter.upcoming_discounts([event], Date.new(2026, 11, 1), as_of: Date.new(2026, 11, 18))
+    assert_raises(Newsletter::InputError) { Newsletter.parse_as_of('2026-02-30') }
+    assert_raises(Newsletter::InputError) { Newsletter.parse_as_of('2026-2-03') }
+  end
+
+  def test_filter_preserves_active_links_without_changing_source
+    source = '<a href="https://example.com/cfp?a=1&amp;b=2">CFP is Open</a> through November 18, 2026 | Early Bird Registration is Open until November 17, 2026'
+    original = source.dup
+    filtered = Newsletter.filtered_status(source, as_of: Date.new(2026, 11, 18))
+    assert_equal '<a href="https://example.com/cfp?a=1&amp;b=2">CFP is Open</a> through November 18, 2026', filtered
+    assert_equal original, source
+  end
+
+  def test_review_lists_selections_and_distinguishes_expired_ambiguous_and_completed_exclusions
+    active = event_with(name: 'Selected', status: 'CFP is Open until November 17, 2026 | Early Bird Registration is Open until next week')
+    completed = event_with(name: 'Completed')
+    completed.end_date = Date.new(2026, 11, 17)
+    undated = event_with(name: 'Undated')
+    undated.source['dates'] = '2027 TBA'
+    catalog = Newsletter::Catalog.new(events: [active, completed], unparseable: [undated])
+    report = Newsletter.render_review(catalog, Date.new(2026, 11, 1), as_of: Date.new(2026, 11, 18))
+    assert_includes report, 'as of 2026-11-18'
+    assert_includes report, '## Selected conferences'
+    assert_includes report, '### November 2026 (1)'
+    assert_includes report, '[Selected](<https://example.com/event>)'
+    assert_includes report, '## Expired promotions withheld'
+    assert_includes report, 'CFP is Open until November 17, 2026'
+    assert_includes report, '## Ambiguous promotion deadlines'
+    assert_includes report, 'Early Bird Registration is Open until next week'
+    assert_includes report, '## Completed events excluded'
+    assert_includes report, '[Completed](<https://example.com/event>)'
+    assert_includes report, 'Undated'
+    assert_includes report, 'does not verify live availability'
+    assert_includes report, 'manual provider review, testing and sending'
+  end
+
+  def test_registration_invite_and_ticket_deadlines_do_not_leave_stale_claims
+    date = Date.new(2026, 12, 1)
+    assert_equal '', Newsletter.filtered_status('Registration is Open until November 30, 2026', as_of: date)
+    assert_equal '', Newsletter.filtered_status('Request Your Free Invite; invites close on November 30, 2026', as_of: date)
+    assert_equal '', Newsletter.filtered_status('Tickets are available through November 30', as_of: date)
+    assert_equal 'Registration is Open closes on December 1, 2026', Newsletter.filtered_status('Registration is Open closes on December 1, 2026', as_of: date)
+    assert_equal 'Registration is Open', Newsletter.filtered_status('Tickets are available until November 30, 2026 | Registration is Open', as_of: date)
+  end
+
+  def test_cli_effective_date_is_used_and_review_is_a_separate_file
+    Dir.mktmpdir do |directory|
+      output = File.join(directory, 'newsletter.md')
+      stderr = StringIO.new
+      result = Newsletter.run(['--month', '2026-11', '--as-of', '2026-12-01', '--output', output],
+                              data_file: FIXTURE, stdout: StringIO.new, stderr: stderr)
+      assert_equal 0, result, stderr.string
+      draft = File.read(output)
+      refute_includes draft, 'Alpha November Conference'
+      assert_includes draft, 'December Conference'
+      refute_includes draft, 'Missing Date Conference'
+      report = File.read(File.join(directory, 'newsletter-review.md'))
+      assert_includes report, 'as of 2026-12-01'
+      assert_includes report, 'Missing Date Conference'
+    end
+  end
+
+  def test_cli_default_effective_date_cannot_precede_target_month
+    Dir.mktmpdir do |directory|
+      output = File.join(directory, 'newsletter.md')
+      Date.stub(:today, Date.new(2026, 10, 1)) do
+        assert_equal 0, Newsletter.run(['--month', '2026-11', '--output', output],
+                                      data_file: FIXTURE, stdout: StringIO.new, stderr: StringIO.new)
+      end
+      assert_includes File.read(File.join(directory, 'newsletter-review.md')), 'as of 2026-11-01'
+      Date.stub(:today, Date.new(2026, 12, 1)) do
+        assert_equal 0, Newsletter.run(['--month', '2026-11', '--output', output],
+                                      data_file: FIXTURE, stdout: StringIO.new, stderr: StringIO.new)
+      end
+      refute_includes File.read(output), 'Alpha November Conference'
+    end
+  end
+
   def test_target_month_requires_exact_year_month_format
     error = assert_raises(Newsletter::InputError) do
       Newsletter.parse_target_month('2026-1')
@@ -221,7 +328,7 @@ class NewsletterTest < Minitest::Test
 
     discounts = Newsletter.upcoming_discounts(events, Date.new(2026, 11, 1))
 
-    assert_equal ['Available Registration'], discounts.map(&:name)
+    assert_empty discounts
   end
 
   def test_selects_all_upcoming_open_cfps_outside_event_window
@@ -231,7 +338,7 @@ class NewsletterTest < Minitest::Test
 
     assert_equal [
       'Open CFP Conference',
-      'Open Call for Papers Conference'
+      'Alternate Open Call for Papers Conference'
     ], cfps.map(&:name)
   end
 
@@ -283,16 +390,11 @@ class NewsletterTest < Minitest::Test
     draft = Newsletter.render(catalog, Date.new(2026, 11, 1))
 
     headings = [
-      '## Introduction',
-      '## Sponsor',
       '## November 2026',
       '## December 2026',
       '## January 2027',
       '## Upcoming discounts',
-      '## Open CFPs',
-      '## Announcements',
-      '## Final notes',
-      '## Review before sending'
+      '## Open CFPs'
     ]
 
     positions = headings.map { |heading| draft.index(heading) }
@@ -304,21 +406,18 @@ class NewsletterTest < Minitest::Test
     refute_includes draft, '### [Registration Only Conference]'
   end
 
-  def test_rendered_draft_contains_visible_editorial_placeholders
+  def test_rendered_draft_contains_no_editorial_placeholders_or_review_report
     draft = Newsletter.render(Newsletter.load_catalog(FIXTURE), Date.new(2026, 11, 1))
-
-    assert_includes draft, '[Write the introduction before sending.]'
-    assert_includes draft, '[Add sponsor copy or remove this section before sending.]'
-    assert_includes draft, '[Add announcements or remove this section before sending.]'
-    assert_includes draft, '[Add final notes before sending.]'
-    assert_equal 4, draft.scan('<!-- EDITOR:').length
+    refute_includes draft, '<!-- EDITOR:'
+    refute_includes draft, '## Sponsor'
+    refute_includes draft, 'before sending'
+    refute_includes draft, 'Date To Be Announced Conference'
   end
 
-  def test_rendered_draft_surfaces_unparseable_dates_for_review
-    draft = Newsletter.render(Newsletter.load_catalog(FIXTURE), Date.new(2026, 11, 1))
-
-    assert_includes draft, 'Date To Be Announced Conference — `2027 TBA`'
-    assert_includes draft, 'Missing Date Conference — missing date'
+  def test_separate_report_surfaces_unparseable_dates_for_review
+    report = Newsletter.render_review(Newsletter.load_catalog(FIXTURE), Date.new(2026, 11, 1))
+    assert_includes report, 'Date To Be Announced Conference — `2027 TBA`'
+    assert_includes report, 'Missing Date Conference — missing date'
   end
 
   def test_rendered_event_omits_missing_optional_status
@@ -361,14 +460,14 @@ class NewsletterTest < Minitest::Test
       stderr = StringIO.new
 
       first_status = Newsletter.run(
-        ['--month', '2026-11', '--output', output],
+        ['--month', '2026-11', '--as-of', '2026-11-01', '--output', output],
         data_file: FIXTURE,
         stdout: stdout,
         stderr: stderr
       )
       first_content = File.binread(output)
       second_status = Newsletter.run(
-        ['--month', '2026-11', '--output', output],
+        ['--month', '2026-11', '--as-of', '2026-11-01', '--output', output],
         data_file: FIXTURE,
         stdout: StringIO.new,
         stderr: StringIO.new
@@ -377,7 +476,7 @@ class NewsletterTest < Minitest::Test
       assert_equal 0, first_status
       assert_equal 0, second_status
       assert_equal first_content, File.binread(output)
-      assert_equal "Newsletter draft written to #{output}\n", stdout.string
+      assert_equal "Newsletter draft written to #{output}\nReview report written to #{output.sub(/\.md\z/, '')}-review.md\n", stdout.string
       assert_empty stderr.string
     end
   end
@@ -400,7 +499,7 @@ class NewsletterTest < Minitest::Test
       stderr = StringIO.new
 
       status = Newsletter.run(
-        ['--month', '2026-11', '--output', output],
+        ['--month', '2026-11', '--as-of', '2026-11-01', '--output', output],
         data_file: invalid_data,
         stdout: StringIO.new,
         stderr: stderr
@@ -416,7 +515,7 @@ class NewsletterTest < Minitest::Test
     stderr = StringIO.new
 
     status = Newsletter.run(
-      ['--month', '2026-11', '--output', '/etc/newsletter.md'],
+      ['--month', '2026-11', '--output', File.join(Newsletter::ROOT, 'newsletter.md')],
       data_file: FIXTURE,
       stdout: StringIO.new,
       stderr: stderr
@@ -431,11 +530,15 @@ class NewsletterTest < Minitest::Test
       protected_file = File.join(directory, 'protected.md')
       output = File.join(directory, 'newsletter.md')
       File.write(protected_file, 'keep this content')
-      File.symlink(protected_file, output)
+      begin
+        File.symlink(protected_file, output)
+      rescue Errno::EACCES, Errno::EPERM, NotImplementedError
+        skip 'Creating symlinks is not permitted on this host'
+      end
       stderr = StringIO.new
 
       status = Newsletter.run(
-        ['--month', '2026-11', '--output', output],
+        ['--month', '2026-11', '--as-of', '2026-11-01', '--output', output],
         data_file: FIXTURE,
         stdout: StringIO.new,
         stderr: stderr

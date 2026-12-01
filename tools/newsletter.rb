@@ -17,9 +17,9 @@ module Newsletter
 
   MONTH_PATTERN = '(?:January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)'
 
-  DISCOUNT_PATTERN = /\b(?:early|super\s+early|blind)[ -]?bird\b|\bblind\s+(?:tickets?|registration|pricing)\b|\bdiscounts?\b|\bsavings?\b|\breduced\s+pric(?:e|ing)\b/i
+  DISCOUNT_PATTERN = /\b(?:early|super\s+early|blind)[ -]?bird\b|\bblind\s+(?:tickets?|registration|pricing)\b|\bpre[ -]?sale\b|\bdiscounts?\b|\bsavings?\b|\breduced\s+pric(?:e|ing)\b/i
   CFP_PATTERN = /\b(?:CFP|call\s+for\s+(?:proposals|papers|speakers))\b/i
-  ACTIVE_DISCOUNT_PATTERN = /\bopen\b|\bon\s+sale\b|\bavailable\b|\buntil\b|\bsave\b|\bsavings?\b|\d+%\s+off\b/i
+  ACTIVE_DISCOUNT_PATTERN = /\bopen\b|\bon\s+sale\b|\bavailable\b|\buntil\b|\bthrough\b|\bbefore\b|\bsave\b|\bsavings?\b|\d+%\s+off\b/i
   INACTIVE_PATTERN = /\b(?:closed|ended|expired|sold\s+out)\b/i
   NEGATED_ACTIVE_PATTERN = /\bnot\s+(?:yet\s+|currently\s+)?(?:open|available|on\s+sale)\b|\b(?:isn['’]t|aren['’]t)\s+(?:open|available|on\s+sale)\b/i
   STATUS_REFERENCE_PATTERN = /\A(?:(?:and|but)\s+)?(?:the|this|that)\b/i
@@ -124,89 +124,143 @@ module Newsletter
     raise InputError, "Conference data YAML is invalid: #{e.message}"
   end
 
-  def group_for_window(events, target_month)
+  def group_for_window(events, target_month, as_of: target_month)
+    cutoff = [target_month, as_of].max
     months = 3.times.map { |offset| target_month >> offset }
 
     months.to_h do |month|
       month_events = events.select do |event|
-        event.start_date.year == month.year && event.start_date.month == month.month
+        event.end_date >= cutoff && event.start_date.year == month.year && event.start_date.month == month.month
       end
       [month, month_events.sort_by { |event| [event.start_date, event.name.downcase, event.name] }]
     end
   end
 
-  def render(catalog, target_month)
-    groups = group_for_window(catalog.events, target_month)
-    discounts = upcoming_discounts(catalog.events, target_month)
-    cfps = open_cfps(catalog.events, target_month)
+  def render(catalog, target_month, as_of: target_month)
+    cutoff = [target_month, as_of].max
+    groups = group_for_window(catalog.events, target_month, as_of: cutoff)
+    discounts = upcoming_discounts(catalog.events, target_month, as_of: cutoff)
+    cfps = open_cfps(catalog.events, target_month, as_of: cutoff)
     final_month = target_month >> 2
     event_count = groups.values.sum(&:length)
-
     lines = [
       "# Software Testing Conferences Newsletter — #{month_label(target_month)}–#{month_label(final_month)}",
       '',
       "**Suggested subject:** #{event_count} #{pluralize(event_count, 'software testing conference')} from #{month_label(target_month)} through #{month_label(final_month)}",
       "**Suggested preheader:** #{discounts.length} #{pluralize(discounts.length, 'upcoming discount')} and #{cfps.length} #{pluralize(cfps.length, 'open CFP')}, plus a three-month conference calendar.",
-      '',
-      '<!-- EDITOR: Replace the introduction placeholder before sending. -->',
-      '## Introduction',
-      '',
-      '[Write the introduction before sending.]',
-      '',
-      '<!-- EDITOR: Add approved sponsor copy or remove this section before sending. -->',
-      '## Sponsor',
-      '',
-      '[Add sponsor copy or remove this section before sending.]',
       ''
     ]
-
     groups.each do |month, events|
-      lines << "## #{month_label(month)}"
-      lines << ''
-      if events.empty?
-        lines << "No conferences or workshops are currently listed for #{month_label(month)}."
-        lines << ''
-      else
-        events.each { |event| lines.concat(event_lines(event)) }
-      end
+      lines.concat(collection_lines(month_label(month), events, "No conferences or workshops are currently listed for #{month_label(month)}.", as_of: cutoff))
     end
-
-    lines.concat(collection_lines('Upcoming discounts', discounts, 'No upcoming discounts are currently listed.'))
-    lines.concat(collection_lines('Open CFPs', cfps, 'No open CFPs are currently listed.'))
+    lines.concat(collection_lines('Upcoming discounts', discounts, 'No upcoming discounts are currently listed.', as_of: cutoff))
+    lines.concat(collection_lines('Open CFPs', cfps, 'No open CFPs are currently listed.', as_of: cutoff))
     lines.concat([
-      '<!-- EDITOR: Add announcements or remove this section before sending. -->',
-      '## Announcements',
-      '',
-      '[Add announcements or remove this section before sending.]',
-      '',
-      '<!-- EDITOR: Replace the final-notes placeholder before sending. -->',
-      '## Final notes',
-      '',
-      '[Add final notes before sending.]',
-      '',
       'View the latest conference information at [TestingConferences.org](https://testingconferences.org/).',
       '',
-      'Know of an event we missed? [Contribute to the community-maintained list](https://github.com/TestingConferences/testingconferences.github.io).',
-      '',
-      '## Review before sending',
-      '',
-      '- [ ] Replace or remove every editorial placeholder.',
-      '- [ ] Verify conference details, discount availability, CFP status, and deadlines against official sources.',
-      '- [ ] Check every link and review the final email on desktop, mobile, and plain text.'
+      'Know of an event we missed? [Contribute to the community-maintained list](https://github.com/TestingConferences/testingconferences.github.io).'
     ])
-
-    if catalog.unparseable.empty?
-      lines << '- [ ] Confirm there are no newly ambiguous or unparseable conference dates.'
-    else
-      lines << '- [ ] Resolve or intentionally omit these ambiguous or unparseable conference dates:'
-      catalog.unparseable.sort_by { |event| event.name.downcase }.each do |event|
-        date_description = event.dates.empty? ? 'missing date' : "`#{escape_markdown(event.dates)}`"
-        lines << "  - #{escape_markdown(event.name)} — #{date_description}"
-      end
-    end
-
     "#{lines.join("\n")}\n"
   end
+
+  def render_review(catalog, target_month, as_of: target_month)
+    cutoff = [target_month, as_of].max
+    lines = ["# Newsletter review — as of #{cutoff.iso8601}", '',
+             'This generator does not verify live availability. All provider actions require manual provider review, testing and sending.', '',
+             '- [ ] Verify conference details and links against official sources.',
+             '- [ ] Manually review desktop, mobile and plain text, and complete provider testing before sending.', '',
+             '## Selected conferences', '']
+    group_for_window(catalog.events, target_month, as_of: cutoff).each do |month, events|
+      lines.concat(["### #{month_label(month)} (#{events.length})", ''])
+      events.each do |event|
+        lines << "- #{markdown_link(escape_markdown(event.name), event.url)} — #{escape_markdown(event.dates)}; #{escape_markdown(event.location)}"
+      end
+      lines << 'None.' if events.empty?
+      lines << ''
+    end
+    lines.concat(['## Completed events excluded', ''])
+    completed = catalog.events.select { |event| event.end_date < cutoff }
+                       .sort_by { |event| [event.start_date, event.name.downcase] }
+    completed.each do |event|
+      lines << "- #{markdown_link(escape_markdown(event.name), event.url)} — #{escape_markdown(event.dates)}"
+    end
+    lines << 'None.' if completed.empty?
+    lines.concat(['', '## Ambiguous or missing event dates', ''])
+    catalog.unparseable.sort_by { |event| event.name.downcase }.each do |event|
+      description = event.dates.empty? ? 'missing date' : "`#{escape_markdown(event.dates)}`"
+      lines << "- #{escape_markdown(event.name)} — #{description} — #{markdown_link('Source', event.url)} (excluded pending verification)"
+    end
+    { expired: 'Expired promotions withheld', ambiguous: 'Ambiguous promotion deadlines' }.each do |state, heading|
+      lines.concat(['', "## #{heading}", ''])
+      withheld = []
+      upcoming_events(catalog.events, cutoff).each do |event|
+        html_status_clauses(event.status).each do |clause|
+          next unless promotional_clause?(clause) && deadline_state(clause, cutoff) == state
+          reason = state == :expired ? 'expired; omitted' : 'omitted pending verification'
+          withheld << "- #{markdown_link(escape_markdown(event.name), event.url)} — #{status_markdown(clause)} (#{reason})"
+        end
+      end
+      lines.concat(withheld.empty? ? ['None.'] : withheld)
+    end
+    "#{lines.join("\n")}\n"
+  end
+
+  def parse_as_of(value)
+    raise InputError, "As-of date must use YYYY-MM-DD format: #{value}" unless value.to_s.match?(/\A\d{4}-\d{2}-\d{2}\z/)
+    Date.iso8601(value)
+  rescue ArgumentError
+    raise InputError, "As-of date is not valid: #{value}"
+  end
+
+  def filtered_status(value, as_of:)
+    html_status_clauses(value).reject do |clause|
+      promotional_clause?(clause) && %i[expired ambiguous].include?(deadline_state(clause, as_of))
+    end.join(' | ')
+  end
+
+  def promotional_clause?(clause)
+    text = plain_text(clause)
+    text.match?(DISCOUNT_PATTERN) || text.match?(CFP_PATTERN) || text.match?(/\b(?:registration|invites?|invitations?|tickets?)\b/i)
+  end
+  private_class_method :promotional_clause?
+
+  def deadline_state(clause, as_of)
+    text = plain_text(clause)
+    matches = text.scan(/\b(until|through|before|ends?(?:\s+on)?|closes?(?:\s+on)?|deadline(?:\s+is|:)?|by)\s+([^|;]+)/i)
+    return :none if matches.empty?
+    states = matches.map do |boundary, value|
+      date_match = value.match(/\A(#{MONTH_PATTERN})\s+(\d{1,2})(?:st|nd|rd|th)?[,]?\s+(\d{4})\b/i)
+      iso_match = value.match(/\A\d{4}-\d{2}-\d{2}\b/)
+      begin
+        date = if date_match
+                 Date.new(date_match[3].to_i, month_number(date_match[1]), date_match[2].to_i)
+               elsif iso_match
+                 Date.iso8601(iso_match[0])
+               end
+      rescue ArgumentError
+        date = nil
+      end
+      next :ambiguous unless date
+      (boundary.downcase == 'before' ? as_of >= date : as_of > date) ? :expired : :active
+    end
+    return :expired if states.include?(:expired)
+    return :ambiguous if states.include?(:ambiguous)
+    :active
+  end
+  private_class_method :deadline_state
+
+  def html_status_clauses(value)
+    # Protect link attributes from punctuation splitting while retaining the subject text.
+    links = []
+    text = remove_unsafe_elements(value.to_s).gsub(/<a\b[^>]*>/mi) do |opening|
+      links << opening
+      "NEWSLETTEROPEN#{links.length - 1}TOKEN"
+    end
+    status_clauses(text).map do |clause|
+      clause.gsub(/NEWSLETTEROPEN(\d+)TOKEN/) { links[Regexp.last_match(1).to_i] }
+    end
+  end
+  private_class_method :html_status_clauses
 
   def default_output_path(target_month)
     File.join(ROOT, '_drafts', "#{target_month.strftime('%Y-%m')}-newsletter.md")
@@ -217,25 +271,34 @@ module Newsletter
     raise InputError, 'Missing required option: --month YYYY-MM' if options[:month].to_s.empty?
 
     target_month = parse_target_month(options[:month])
+    as_of = [target_month, options[:as_of] ? parse_as_of(options[:as_of]) : Date.today].max
     catalog = load_catalog(data_file)
     output = options[:output] || default_output_path(target_month)
-    write_draft(output, render(catalog, target_month))
+    review_output = options[:review_output] || output.sub(/\.md\z/i, '') + '-review.md'
+    raise InputError, 'Draft and review output paths must differ' if File.expand_path(output) == File.expand_path(review_output)
+    resolve_output_path(output)
+    resolve_output_path(review_output)
+    write_draft(output, render(catalog, target_month, as_of: as_of))
+    write_draft(review_output, render_review(catalog, target_month, as_of: as_of))
     stdout.puts "Newsletter draft written to #{output}"
+    stdout.puts "Review report written to #{review_output}"
     0
   rescue InputError, OptionParser::ParseError => e
     stderr.puts e.message
     1
   end
 
-  def upcoming_discounts(events, target_month)
-    upcoming_events(events, target_month).select do |event|
-      active_discount?(plain_text(event.status))
+  def upcoming_discounts(events, target_month, as_of: target_month)
+    cutoff = [target_month, as_of].max
+    upcoming_events(events, cutoff).select do |event|
+      active_discount?(plain_text(filtered_status(event.status, as_of: cutoff)))
     end
   end
 
-  def open_cfps(events, target_month)
-    upcoming_events(events, target_month).select do |event|
-      status_clauses(plain_text(event.status)).any? { |clause| open_cfp_clause?(clause) }
+  def open_cfps(events, target_month, as_of: target_month)
+    cutoff = [target_month, as_of].max
+    upcoming_events(events, cutoff).select do |event|
+      status_clauses(plain_text(filtered_status(event.status, as_of: cutoff))).any? { |clause| open_cfp_clause?(clause) }
     end
   end
 
@@ -289,8 +352,10 @@ module Newsletter
     options = {}
     arguments = argv.dup
     parser = OptionParser.new do |opts|
-      opts.banner = 'Usage: ruby tools/newsletter.rb --month YYYY-MM [--output PATH]'
+      opts.banner = 'Usage: ruby tools/newsletter.rb --month YYYY-MM [--as-of YYYY-MM-DD] [--output PATH] [--review-output PATH]'
       opts.on('--month YYYY-MM', 'First month in the three-month conference window') { |value| options[:month] = value }
+      opts.on('--as-of YYYY-MM-DD', 'Effective date for event and offer expiry') { |value| options[:as_of] = value }
+      opts.on('--review-output PATH', 'Write the separate review report to PATH') { |value| options[:review_output] = value }
       opts.on('--output PATH', 'Write the Markdown draft to PATH') { |value| options[:output] = value }
     end
     parser.parse!(arguments)
@@ -338,8 +403,8 @@ module Newsletter
     [
       File.realpath(File.join(ROOT, '_drafts')),
       File.realpath(Dir.tmpdir),
-      File.realpath('/tmp')
-    ].uniq
+      (File.realpath('/tmp') if File.directory?('/tmp'))
+    ].compact.uniq
   end
   private_class_method :allowed_output_roots
 
@@ -353,14 +418,14 @@ module Newsletter
 
     directory_stat = File.stat(directory)
     return if directory_stat.uid == Process.uid
-    temporary_roots = [File.realpath(Dir.tmpdir), File.realpath('/tmp')].uniq
+    temporary_roots = [File.realpath(Dir.tmpdir), (File.realpath('/tmp') if File.directory?('/tmp'))].compact.uniq
     return if temporary_roots.include?(directory) && directory_stat.world_writable? && directory_stat.sticky?
 
     raise InputError, "Output directory is not owned by the current user: #{directory}"
   end
   private_class_method :validate_output_owner!
 
-  def event_lines(event)
+  def event_lines(event, as_of:)
     name = escape_markdown(event.name)
     heading = "### #{markdown_link(name, event.url)}"
     lines = [
@@ -369,19 +434,19 @@ module Newsletter
       "**Location:** #{escape_markdown(event.location)}",
       "**Dates:** #{escape_markdown(event.dates)}"
     ]
-    status = status_markdown(event.status)
+    status = status_markdown(filtered_status(event.status, as_of: as_of))
     lines << "**Status:** #{status}" unless status.empty?
     lines << ''
     lines
   end
   private_class_method :event_lines
 
-  def collection_lines(heading, events, empty_message)
+  def collection_lines(heading, events, empty_message, as_of:)
     lines = ["## #{heading}", '']
     if events.empty?
       lines.concat([empty_message, ''])
     else
-      events.each { |event| lines.concat(event_lines(event)) }
+      events.each { |event| lines.concat(event_lines(event, as_of: as_of)) }
     end
     lines
   end
@@ -429,11 +494,13 @@ module Newsletter
   private_class_method :inactive_clause?
 
   def status_clauses(status)
-    status.split(STATUS_SEPARATOR_PATTERN).reject(&:empty?).each_with_object([]) do |clause, clauses|
-      if clauses.last && same_status_subject?(clauses.last, clause)
-        clauses[-1] = "#{clauses.last}, #{clause}"
-      else
-        clauses << clause
+    status.split(/\s*\|\s*/).flat_map do |segment|
+      segment.split(STATUS_SEPARATOR_PATTERN).reject(&:empty?).each_with_object([]) do |clause, clauses|
+        if clauses.last && same_status_subject?(clauses.last, clause)
+          clauses[-1] = "#{clauses.last}, #{clause}"
+        else
+          clauses << clause
+        end
       end
     end
   end
@@ -467,7 +534,9 @@ module Newsletter
       :regular_registration
     when /\b(?:registration|tickets?|pricing)\b/i
       :registration
-    when /\bdiscounts?\b|\bsavings?\b|\breduced\s+pric(?:e|ing)\b/i
+    when /\b(?:invites?|invitations?)\b/i
+      :invitation
+    when /\bpre[ -]?sale\b|\bdiscounts?\b|\bsavings?\b|\breduced\s+pric(?:e|ing)\b/i
       :discount
     end
   end

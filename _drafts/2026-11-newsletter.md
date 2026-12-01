@@ -1,61 +1,97 @@
 # Software Testing Conferences Newsletter — November 2026–January 2027
 
-**Suggested subject:** 10 software testing conferences from November 2026 through January 2027
-**Suggested preheader:** 9 upcoming discounts and 2 open CFPs, plus a three-month conference calendar.
+**Subject:** Your testing conference calendar: November–January
+**Preheader:** December and January events, November’s recap, plus 2027 discounts and calls for speakers.
 
-<!-- EDITOR: Replace the introduction placeholder before sending. -->
-## Introduction
+Hello testing friends,
 
-[Write the introduction before sending.]
+This November issue covers November 2026 through January 2027. With November coming to a close, its events are listed as a recap. Below you’ll find three December events and a free January conference in Paris, followed by discounts and calls for speakers for 2027.
 
-<!-- EDITOR: Add approved sponsor copy or remove this section before sending. -->
-## Sponsor
+Dates and availability were checked on November 30, 2026. Check the organizer’s page before booking; offers can sell out and deadlines may use the organizer’s local time.
 
-[Add sponsor copy or remove this section before sending.]
+## November 2026 — completed events
 
-## November 2026
+These events have already taken place. Links are included for reference.
+
+### [TestGuild IRL Austin 2026](<https://testguild.com/meetup/austin-2026/?utm_source=testingconferences>)
+
+**Location:** Austin, TX, USA
+**Dates:** November 3, 2026
+
+### [AutomationSTAR Test Automation Conference 2026](<https://automation.eurostarsoftwaretesting.com/?utm_source=testingconferences>)
+
+**Location:** Antwerpen, Belgium
+**Dates:** November 4-5, 2026
+
+### [Testing Assembly 2026](<https://testingassembly.fistb.fi/ta2026/?utm_source=testingconferences>)
+
+**Location:** Helsinki, Finland
+**Dates:** November 4-5, 2026
+
+### [TestWarez 2026](<https://2026.testwarez.pl/?utm_source=testingconferences>)
+
+**Location:** Sopot, Poland
+**Dates:** November 4-6, 2026
+
+### [Software Quality Summit Atlanta 2026](<https://www.testingmind.com/event/software-quality-summit-atlanta/?utm_source=testingconferences>)
+
+**Location:** Atlanta, GA, USA
+**Dates:** November 5, 2026
+
+### [TestGuild IRL Dallas 2026](<https://testguild.com/meetup/dallas-2026/?utm_source=testingconferences>)
+
+**Location:** Dallas, TX, USA
+**Dates:** November 5, 2026
+
+### [Software-QS-Tag 2026](<https://www.qs-tag.de/?utm_source=testingconferences>)
+
+**Location:** Frankfurt am Main - Airport, Germany
+**Dates:** November 11-12, 2026
+
+### [Tokyo Test Fest 2026](<https://tokyotestfest.com/en/?utm_source=testingconferences>)
+
+**Location:** Tokyo, Japan
+**Dates:** November 12-13, 2026
+
+### [Software Quality Summit Arlington 2026](<https://www.testingmind.com/event/software-quality-summit-virginia/?utm_source=testingconferences>)
+
+**Location:** Arlington, VA, USA
+**Dates:** November 13, 2026
 
 ### [Agile Testing Days 2026](<https://agiletestingdays.com/?utm_source=testingconferences>)
 
 **Location:** Potsdam, Germany and Online
 **Dates:** November 16-19, 2026
-**Status:** [Registration is Open](<https://agiletestingdays.com/pricing/?utm_source=testingconferences>)
 
 ### [QA Leadership Summit - Winter 2026 Edition](<https://www.browserstack.com/events/qa-leadership-summit-winter-2026?utm_source=livewebinar&utm_medium=QALS-others&utm_platform=&utm_content=digitalevent&utm_campaign=Summit-18-Nov-2026-AI-QALS-Winter-2026-Edition&utm_campaigncode=701OW000012Iuq5YAC&utm_term=testing_conferences_promotion_november>)
 
 **Location:** Online
 **Dates:** November 18, 2026
-**Status:** Registration is Open
 
 ### [Software Quality Summit Columbus 2026](<https://www.testingmind.com/event/software-quality-summit-Columbus/?utm_source=testingconferences>)
 
 **Location:** Columbus, OH, USA
 **Dates:** November 19, 2026
-**Status:** [Registration is Open](<https://www.testingmind.com/event/software-quality-summit-Columbus/?utm_source=testingconferences>)
 
 ### [StackConnect World Tour: Hyderabad 2026](<https://www.browserstack.com/events/stackconnect-world-tour-hyderabad-november-2026?utm_source=testingconferences>)
 
 **Location:** Hyderabad, India
 **Dates:** November 19, 2026
-**Status:** Registration is Open and Free
 
 ### [Software Quality Summit Manila 2026](<https://www.testingmind.com/event/software-quality-summit-manila/?utm_source=testingconferences>)
 
 **Location:** Manila, Philippines
 **Dates:** November 20, 2026
-**Status:** [Registration is Open](<https://www.testingmind.com/event/software-quality-summit-manila/?utm_source=testingconferences>)
 
 ### [QA Insurance Forum 2026](<https://qafinancial.zohobackstage.eu/QAInsuranceForumLondon2026#/?affl=softwaretesting>)
 
 **Location:** London, UK
 **Dates:** November 25, 2026
-**Status:** [Registration is Open](<https://qafinancial.zohobackstage.eu/QAInsuranceForumLondon2026#/?affl=softwaretesting>) | Free for employees of insurance firms
 
 ### [Testing United 2026](<https://www.testingunited.com/?utm_source=testingconferences>)
 
 **Location:** Copenhagen, Denmark
 **Dates:** November 25-26, 2026
-**Status:** [Registration is Open](<https://www.eventora.com/en/Events/testing-united?utm_source=testingconferences>)
 
 ## December 2026
 
@@ -71,15 +107,19 @@
 **Dates:** December 3, 2026
 **Status:** [Request Your Free Invite](<https://www.thetesttribe.com/qonfx/hyderabad/?utm_source=testingconferences&utm_medium=organic>)
 
-### [TestGuild IRL Santa Clara County 2026](<https://testguild.com/irl/santa-clara-2026?utm_source=testingconferences>)
+### [TestGuild IRL Santa Clara County 2026](<https://testguild.com/meetup/santa-clara-2026?utm_source=testingconferences>)
 
 **Location:** Santa Clara County, CA, USA
 **Dates:** December 10, 2026
-**Status:** [Registration is Open and Free](<https://testguild.com/irl/santa-clara-2026?utm_source=testingconferences>)
+**Status:** [Registration is Open and Free](<https://testguild.com/meetup/santa-clara-2026?utm_source=testingconferences>)
 
 ## January 2027
 
-No conferences or workshops are currently listed for January 2027.
+### [Test Forward 2027](<https://www.thunders.ai/events/test-forward-2027?utm_source=testingconferences>)
+
+**Location:** Paris, France
+**Dates:** January 19, 2027
+**Status:** [Registration is Open and Free](<https://www.thunders.ai/events/test-forward-2027?utm_source=testingconferences>)
 
 ## Upcoming discounts
 
@@ -92,14 +132,14 @@ No conferences or workshops are currently listed for January 2027.
 ### [The Living Documentation Event 2027](<https://www.living-documentation-event.com/?utm_source=testingconferences>)
 
 **Location:** Hilversum, Netherlands
-**Dates:** March 5, 2027
-**Status:** [Early Bird Registration is Open](<https://www.living-documentation-event.com/?utm_source=testingconferences>) until December 1, 2026
+**Dates:** March 3, 2027
+**Status:** [Early Bird Registration is Open](<https://www.living-documentation-event.com/?utm_source=testingconferences>) before December 1, 2026
 
 ### [RoboCon 2027 Helsinki](<https://www.robocon.io/?utm_source=testingconferences>)
 
 **Location:** Helsinki, Finland
 **Dates:** March 8-12, 2027
-**Status:** [Blind Bird Registration is Open](<https://www.robocon.io/tickets?utm_source=testingconferences>)
+**Status:** [Early Bird Registration is Open](<https://www.robocon.io/tickets?utm_source=testingconferences>)
 
 ### [Testing Peers Conference 2027](<https://testingpeerscon.com/?utm_source=testingconferences>)
 
@@ -107,11 +147,17 @@ No conferences or workshops are currently listed for January 2027.
 **Dates:** March 11, 2027
 **Status:** [Early Bird Registration is Open](<https://testingpeerscon.com/attend/?utm_source=testingconferences>)
 
-### [RoboCon 2027 Online](<https://www.robocon.io/2027?utm_source=testingconferences>)
+### [RoboCon 2027 Online](<https://www.robocon.io/?utm_source=testingconferences>)
 
 **Location:** Online
 **Dates:** April 7-9, 2027
-**Status:** [Blind Bird Registration is Open](<https://www.robocon.io/tickets?utm_source=testingconferences>)
+**Status:** [Early Bird Registration is Open](<https://www.robocon.io/tickets?utm_source=testingconferences>)
+
+### [STAREAST 2027](<https://stareastconf.com/?utm_source=testingconferences>)
+
+**Location:** Orlando, FL, USA and Online
+**Dates:** April 25-30, 2027
+**Status:** [Super Early Bird Registration is Open](<https://stareastconf.com/?utm_source=testingconferences>) until February 26, 2027
 
 ### [EuroSTAR 2027 Software Testing Conference](<https://conference.eurostarsoftwaretesting.com/?utm_source=testingconferences>)
 
@@ -123,27 +169,27 @@ No conferences or workshops are currently listed for January 2027.
 
 **Location:** Gothenburg, Sweden
 **Dates:** May 19-20, 2027
-**Status:** [CFP is Open](<https://testcoast.se/call-for-papers?utm_source=testingconferences>) | [Early Bird Registration](<https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences>) until December 31, 2026
+**Status:** [CFP is Open](<https://testcoast.se/call-for-papers?utm_source=testingconferences>) until November 30, 2026 | [Early Bird Registration](<https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences>) until December 31, 2026
+
+### [TACON 2027](<https://events.summit-community.de/event/tacon-2027/?utm_source=testingconferences>)
+
+**Location:** Leipzig, Germany
+**Dates:** September 15-16, 2027
+**Status:** [Blind Registration is Open](<https://events.summit-community.de/event/tacon-2027/?utm_source=testingconferences>) until April 18, 2027 | [CFP is Open](<https://events.summit-community.de/event/tacon-2027/cfp/?utm_source=testingconferences>) until March 7, 2027
 
 ### [expo:QA 27](<https://expoqa.com/?utm_source=testingconferences>)
 
 **Location:** Madrid, Spain
 **Dates:** May 25-27, 2027
-**Status:** [Early Bird Pricing is Open](<https://expoqa.com/ticket-shop/?utm_source=testingconferences>)
+**Status:** [Presale Registration is Open](<https://expoqa.com/ticket-shop/?utm_source=testingconferences>)
 
-### [TACON 2027](<https://tacon-konferenz.de?utm_source=testingconferences>)
-
-**Location:** Leipzig, Germany
-**Dates:** September 15-16, 2027
-**Status:** [Blind Registration is Open](<https://tacon-konferenz.de?utm_source=testingconferences>)
-
-## Open CFPs
+## Open calls for speakers
 
 ### [Test Coast 2027](<https://testcoast.se/?utm_source=testingconferences>)
 
 **Location:** Gothenburg, Sweden
 **Dates:** May 19-20, 2027
-**Status:** [CFP is Open](<https://testcoast.se/call-for-papers?utm_source=testingconferences>) | [Early Bird Registration](<https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences>) until December 31, 2026
+**Status:** [CFP is Open](<https://testcoast.se/call-for-papers?utm_source=testingconferences>) until November 30, 2026 | [Early Bird Registration](<https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences>) until December 31, 2026
 
 ### [WeTest.Athens 2027](<https://www.wetest-athens.gr/?utm_source=testingconferences>)
 
@@ -151,25 +197,14 @@ No conferences or workshops are currently listed for January 2027.
 **Dates:** May 25, 2027
 **Status:** [CFP is Open](<https://www.wetest-athens.gr/?utm_source=testingconferences>) until December 15, 2026
 
-<!-- EDITOR: Add announcements or remove this section before sending. -->
-## Announcements
+### [TACON 2027](<https://events.summit-community.de/event/tacon-2027/?utm_source=testingconferences>)
 
-[Add announcements or remove this section before sending.]
+**Location:** Leipzig, Germany
+**Dates:** September 15-16, 2027
+**Status:** [Blind Registration is Open](<https://events.summit-community.de/event/tacon-2027/?utm_source=testingconferences>) until April 18, 2027 | [CFP is Open](<https://events.summit-community.de/event/tacon-2027/cfp/?utm_source=testingconferences>) until March 7, 2027
 
-<!-- EDITOR: Replace the final-notes placeholder before sending. -->
-## Final notes
+## Keep the list growing
 
-[Add final notes before sending.]
+Know of a software testing conference or workshop we missed? [Contribute an event](https://github.com/TestingConferences/testingconferences.github.io) or share the list with your testing community.
 
-View the latest conference information at [TestingConferences.org](https://testingconferences.org/).
-
-Know of an event we missed? [Contribute to the community-maintained list](https://github.com/TestingConferences/testingconferences.github.io).
-
-## Review before sending
-
-- [ ] Replace or remove every editorial placeholder.
-- [ ] Verify conference details, discount availability, CFP status, and deadlines against official sources.
-- [ ] Check every link and review the final email on desktop, mobile, and plain text.
-- [ ] Resolve or intentionally omit these ambiguous or unparseable conference dates:
-  - TestGuild IRL Boston 2027 — `2027 TBA`
-  - TestGuild IRL New York 2027 — `2027 TBA`
+See the latest dates and announcements at [TestingConferences.org](https://testingconferences.org/).

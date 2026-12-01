@@ -1,3 +1,14 @@
+- name: Testing United 2026
+  location: Copenhagen, Denmark
+  dates: "November 25-26, 2026"
+  url: "https://www.testingunited.com/?utm_source=testingconferences"
+
+- name: QA Insurance Forum 2026
+  location: London, UK
+  dates: "November 25, 2026"
+  url: https://qafinancial.zohobackstage.eu/QAInsuranceForumLondon2026#/?affl=softwaretesting
+  twitter: QA_financial
+
 - name: Software Quality Summit Manila 2026
   location: Manila, Philippines
   dates: "November 20, 2026"
@@ -48,13 +59,13 @@
 - name: TestGuild IRL Dallas 2026
   location: Dallas, TX, USA
   dates: "November 5, 2026"
-  url: https://testguild.com/irl?utm_source=testingconferences
+  url: https://testguild.com/meetup/dallas-2026/?utm_source=testingconferences
   twitter: testguilds
 
 - name: TestWarez 2026
   location: Sopot, Poland
   dates: "November 4-6, 2026"
-  url: https://testwarez.pl/?utm_source=testingconferences
+  url: https://2026.testwarez.pl/?utm_source=testingconferences
 
 - name: AutomationSTAR Test Automation Conference 2026
   location: Antwerpen, Belgium
@@ -62,10 +73,15 @@
   url: https://automation.eurostarsoftwaretesting.com/?utm_source=testingconferences
   twitter: esconfs
 
+- name: Testing Assembly 2026
+  location: Helsinki, Finland
+  dates: "November 4-5, 2026"
+  url: https://testingassembly.fistb.fi/ta2026/?utm_source=testingconferences
+
 - name: TestGuild IRL Austin 2026
   location: Austin, TX, USA
   dates: "November 3, 2026"
-  url: https://testguild.com/irl?utm_source=testingconferences
+  url: https://testguild.com/meetup/austin-2026/?utm_source=testingconferences
   twitter: testguilds
 
 - name: Nederlandse Testdag 2026
@@ -274,13 +290,11 @@
   location: Buenos Aires, Argentina
   dates: "September 7-9, 2026"
   url: https://es.abstracta.us/blog/tapia-2026/?utm_source=testingconferences
-  status: Announced
 
 - name: Tester's Day 2026
   location: Tbilisi, Georgia
   dates: "September 9, 2026"
   url: https://geostqb.org/testers-day-2026/?utm_source=testingconferences
-  status: <a href="https://geostqb.org/testers-day-2026/?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
 - name: QonfX Singapore
   location: Fort Canning Road, Singapore
@@ -346,19 +360,16 @@
   dates: "June 15-18, 2026"
   url: https://conference.eurostarsoftwaretesting.com/?utm_source=testingconferences
   twitter: esconfs
-  status: <a href="https://conference.eurostarsoftwaretesting.com/tickets/?utm_source=testingconferences" target="_blank">Last Chance for Tickets</a>
 
 - name: QA or the Highway
   location: Columbus, Ohio, USA
   dates: "June 12, 2026"
   url: https://www.qaorthehwy.com/?utm_source=testingconferences
-  status: <a href="https://www.qaorthehwy.com/?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
 - name: Innovate QA 2026
   location: Bellevue, WA
   dates: "June 4-5, 2026"
   url: https://innovateqaevents.com/?utm_source=testingconferences
-  status: <a href="https://www.eventbrite.com/e/innovate-qa-2026-software-quality-annual-conference-tickets-1979920880652?aff=oddtdtcreator" target="_blank">Registration is Open</a>
 
 - name: Nordic Testing Days
   location: Tallinn, Estonia
@@ -503,7 +514,6 @@
   location: Paris, FR
   dates: "March 31, 2026"
   url: https://paristestconf.com/?utm_source=testingconferences
-  status: <a href="https://www.helloasso.com/associations/association-francaise-de-la-qualite-et-du-test/evenements/paristestconf-7eme-edition/?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
 - name: Test Automation Summit Portland 2026
   location: Portland, OR, USA
@@ -515,7 +525,6 @@
   location: Zurich, Switzerland
   dates: "March 25-26, 2026"
   url: https://swisstestingday.ch/?utm_source=testingconferences
-  status: Registration is Open
 
 - name: QonfX - SF Bay Area - Invite-only QA & Tech Leadership Conference
   location: Palo Alto, SF Bay Area
@@ -781,7 +790,6 @@
   location: London, UK
   dates: "September 18, 2025"
   url: https://qafinancial.zohobackstage.eu/TheQAFinancialForumLondon2025#/?affl=softwaretestingemail
-  status: <a href="https://qafinancial.zohobackstage.eu/TheQAFinancialForumLondon2025#/?affl=softwaretestingemail" target="_blank">Registration is Open</a>
 
 - name: Hands-On Testing 2025
   location: Guadalajara, Mexico and Online
@@ -1351,21 +1359,18 @@
   location: Istanbul, Turkey
   dates: "May 23-24, 2024"
   url: https://iststc.com/?utm_source=testingconferences
-  status: Registration is Open
 
 - name: "Testing, Agile, DevOps & Low Code Showcase: Methods and Tools"
   location: London, UK
   dates: "May 23, 2024"
   url: https://conference.unicom.co.uk/2024/may/agile-devops-software-testing-conference/london/?utm_source=testingconferences
   twitter: UNICOMSeminars
-  status: Registration is Open
 
 - name: The Premier Online Conference For Software Testing
   location: Online
   dates: "May 21-22, 2024"
   url: https://live2test.com/?utm_source=testingconferences
   twitter: TesterYouHQ
-  status: Registration is Open
 
 - name: Mobile Testing & Experience Summit (MTES 24)
   location: Online
@@ -1459,7 +1464,6 @@
   dates: "February 6, 2024"
   url: https://www.lambdatest.com/spartans-summit-2024?utm_source=STC&utm_medium=organic&utm_content=spartans_2024
   twitter: lambdatesting
-  status: Registration is Open and Free
   video_url: https://www.lambdatest.com/spartans-summit-2024
 
 - name: SoCraTes Conference Switzerland 2024
@@ -2230,7 +2234,6 @@
   location: Frankfurt, Germany
   dates: "October 5, 2022"
   url: https://robocon.io/germany?utm_source=testingconferences
-  status: Registration is Open
 
 - name: SEETEST 2022
   location: Sofia, Bulgaria and Online
@@ -2470,7 +2473,6 @@
   dates: "May 14, 2022"
   url: https://axiomconf.thetestchat.info/
   twitter: TheTestChat
-  status: Registration is Open
 
 - name: Test Automation & Digital QA Virtual Summit 2022
   location: Auckland, NZ
@@ -2565,7 +2567,6 @@
   location: Online
   dates: "April 14, 2022"
   url: https://applitools.com/future-of-testing-ux-april-2022/?utm_source=other&utm_medium=web-referral&utm_content=webinar&utm_term=220414-fot-ckenst-software-testing-conf-listing&utm_campaign=220414-fot-ux-noram
-  status: Registration is Open and Free
 
 - name: Codeless Conf 2022
   location: Online
@@ -2582,7 +2583,6 @@
   location: Online
   dates: "April 4-13, 2022"
   url: https://icst2022.vrain.upv.es/?utm_source=testingconferences
-  status: Registration is Open
 
 - name: TestBashX Brighton
   location: Brighton, UK
@@ -2746,7 +2746,6 @@
   location: Atlanta, GA, USA
   dates: "November 8-9, 2021"
   url: https://associationforsoftwaretesting.org/conference/cast-2021?utm_source=testingconferences
-  status: Registration is Open
 
 - name: OnlineTestConf Fall 2021
   location: Online
@@ -2861,7 +2860,6 @@
   location: Online
   dates: "September 21-23, 2021"
   url: https://smartbear.com/connect/?utm_source=testingconferences
-  status: Registration is Open
   video_url: https://smartbear.com/connect/replay/?attendee=replay-access&wchannelid=4rwp8ayuai
 
 - name: QA ATL Conference 2021
@@ -2919,7 +2917,6 @@
   location: Online
   dates: "August 17-19, 2021"
   url: https://geekle.us/qa_volume2?utm_source=testingconferences
-  status: Registration is Open
 
 - name: "Future of Testing: Mobile"
   location: Online
@@ -3041,13 +3038,11 @@
   location: Online
   dates: "May 24-25, 2021"
   url: https://waset.org/software-system-testing-and-applications-conference-in-may-2021-in-london?utm_source=testingconferences
-  status: Registration is Open
 
 - name: ICSSTA 2021 - International Conference on Software System Testing and Applications
   location: Online
   dates: "May 24-25, 2021"
   url: https://waset.org/software-system-testing-and-applications-conference-in-may-2021-in-london?utm_source=testingconferences
-  status: Registration is Open
 
 - name: Test Automation & Digital QA Virtual Summit 2021
   location: Online
@@ -3208,7 +3203,6 @@
   location: Online
   dates: "March 13, 2021"
   url: https://testcraftcamp.nl/?utm_source=testingconferences
-  status: Registration is Open & Free
 
 - name: ConTEST 2021 Winter Tutorials
   location: Online
@@ -3347,7 +3341,6 @@
   location: New York, NY, USA
   dates: "November 18, 2020"
   url: https://www.qa-financial.com/events/the-qa-financial-forum-new-york-2020?utm_source=testingconferences
-  status: Registration is Open
 
 - name: EuroSTAR 2020 Software Testing Conference
   location: Online
