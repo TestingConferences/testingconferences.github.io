@@ -37,12 +37,6 @@
   url: https://www.testautomationdays.com/?utm_source=testingconferences
   status: <a href="https://www.testautomationdays.com/registration?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
-- name: The Living Documentation Event 2027
-  location: Hilversum, Netherlands
-  dates: "March 3, 2027"
-  url: https://www.living-documentation-event.com/?utm_source=testingconferences
-  status: <a href="https://www.living-documentation-event.com/?utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a> before December 1, 2026
-
 - name: QonfX San Francisco 2027
   location: Palo Alto, CA, USA
   dates: "March 4, 2027"
@@ -119,7 +113,7 @@
   location: Gothenburg, Sweden
   dates: "May 19-20, 2027"
   url: https://testcoast.se/?utm_source=testingconferences
-  status: <a href="https://testcoast.se/call-for-papers?utm_source=testingconferences" target="_blank">CFP is Open</a> until November 30, 2026 | <a href="https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences" target="_blank">Early Bird Registration</a> until December 31, 2026
+  status: <a href="https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences" target="_blank">Early Bird Registration</a> until December 31, 2026
 
 - name: WeTest.Athens 2027
   location: Athens, Greece, Europe
