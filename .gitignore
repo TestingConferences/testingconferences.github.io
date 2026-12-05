@@ -5,6 +5,7 @@ _site
 vendor
 .env
 .env.local
+.vscode
 
 # Script output
 tmp/pending_updates.yml

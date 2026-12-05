@@ -1,3 +1,492 @@
+- name: Testing United 2026
+  location: Copenhagen, Denmark
+  dates: "November 25-26, 2026"
+  url: "https://www.testingunited.com/?utm_source=testingconferences"
+
+- name: QA Insurance Forum 2026
+  location: London, UK
+  dates: "November 25, 2026"
+  url: https://qafinancial.zohobackstage.eu/QAInsuranceForumLondon2026#/?affl=softwaretesting
+  twitter: QA_financial
+
+- name: Software Quality Summit Manila 2026
+  location: Manila, Philippines
+  dates: "November 20, 2026"
+  url: https://www.testingmind.com/event/software-quality-summit-manila/?utm_source=testingconferences
+
+- name: "StackConnect World Tour: Hyderabad 2026"
+  location: Hyderabad, India
+  dates: "November 19, 2026"
+  url: https://www.browserstack.com/events/stackconnect-world-tour-hyderabad-november-2026?utm_source=testingconferences
+  twitter: browserstack
+
+- name: Software Quality Summit Columbus 2026
+  location: Columbus, OH, USA
+  dates: "November 19, 2026"
+  url: https://www.testingmind.com/event/software-quality-summit-Columbus/?utm_source=testingconferences
+
+- name: Agile Testing Days 2026
+  location: Potsdam, Germany and Online
+  dates: "November 16-19, 2026"
+  url: https://agiletestingdays.com/?utm_source=testingconferences
+
+- name: QA Leadership Summit - Winter 2026 Edition
+  location: Online
+  dates: "November 18, 2026"
+  url: https://www.browserstack.com/events/qa-leadership-summit-winter-2026?utm_source=livewebinar&utm_medium=QALS-others&utm_platform=&utm_content=digitalevent&utm_campaign=Summit-18-Nov-2026-AI-QALS-Winter-2026-Edition&utm_campaigncode=701OW000012Iuq5YAC&utm_term=testing_conferences_promotion_november
+  twitter: browserstack
+
+- name: Software Quality Summit Arlington 2026
+  location: Arlington, VA, USA
+  dates: "November 13, 2026"
+  url: https://www.testingmind.com/event/software-quality-summit-virginia/?utm_source=testingconferences
+
+- name: Tokyo Test Fest 2026
+  location: Tokyo, Japan
+  dates: "November 12-13, 2026"
+  url: https://tokyotestfest.com/en/?utm_source=testingconferences
+
+- name: Software-QS-Tag 2026
+  location: Frankfurt am Main - Airport, Germany
+  dates: "November 11-12, 2026"
+  url: https://www.qs-tag.de/?utm_source=testingconferences
+
+- name: Software Quality Summit Atlanta 2026
+  location: Atlanta, GA, USA
+  dates: "November 5, 2026"
+  url: https://www.testingmind.com/event/software-quality-summit-atlanta/?utm_source=testingconferences
+
+- name: TestGuild IRL Dallas 2026
+  location: Dallas, TX, USA
+  dates: "November 5, 2026"
+  url: https://testguild.com/meetup/dallas-2026/?utm_source=testingconferences
+  twitter: testguilds
+
+- name: TestWarez 2026
+  location: Sopot, Poland
+  dates: "November 4-6, 2026"
+  url: https://2026.testwarez.pl/?utm_source=testingconferences
+
+- name: AutomationSTAR Test Automation Conference 2026
+  location: Antwerpen, Belgium
+  dates: "November 4-5, 2026"
+  url: https://automation.eurostarsoftwaretesting.com/?utm_source=testingconferences
+  twitter: esconfs
+
+- name: Testing Assembly 2026
+  location: Helsinki, Finland
+  dates: "November 4-5, 2026"
+  url: https://testingassembly.fistb.fi/ta2026/?utm_source=testingconferences
+
+- name: TestGuild IRL Austin 2026
+  location: Austin, TX, USA
+  dates: "November 3, 2026"
+  url: https://testguild.com/meetup/austin-2026/?utm_source=testingconferences
+  twitter: testguilds
+
+- name: Nederlandse Testdag 2026
+  location: Amersfoort, Netherlands
+  dates: "October 30, 2026"
+  url: https://testdag.testar.org/?utm_source=testingconferences
+
+- name: Software Quality Summit Phoenix 2026
+  location: Phoenix, AZ, USA
+  dates: "October 28, 2026"
+  url: https://www.testingmind.com/event/software-quality-summit-phoenix/?utm_source=testingconferences
+
+- name: TestNet Najaarsevenement 2026
+  location: Nieuwegein, Netherlands
+  dates: "October 28, 2026"
+  url: https://www.testnet.org/evenement/entry/31009/?evenement=najaarsevenement-2026&utm_source=testingconferences
+
+- name: "StackConnect World Tour: Chennai 2026"
+  location: Chennai, India
+  dates: "October 28, 2026"
+  url: https://www.browserstack.com/events/stackconnect-world-tour-chennai-october-2026?utm_source=testingconferences
+  twitter: browserstack
+
+- name: VLCTESTING 2026
+  location: Valencia, Spain (October 27) and Online (October 28)
+  dates: "October 27-28, 2026"
+  url: https://vlctesting.es/?utm_source=testingconferences
+
+- name: Testing Portugal Conference 2026
+  location: Lisbon, Portugal
+  dates: "October 27, 2026"
+  url: https://testingportugal.pstqb.pt/en/?utm_source=testingconferences
+
+- name: "QA:Challenge Accepted 2026"
+  location: Sofia, Bulgaria
+  dates: "October 24, 2026"
+  url: https://qachallengeaccepted.com?utm_source=testingconferences
+
+- name: Software Quality Summit Vancouver 2026
+  location: Vancouver, BC, Canada
+  dates: "October 23, 2026"
+  url: https://www.testingmind.com/event/software-quality-summit-vancouver/?utm_source=testingconferences
+
+- name: Software Quality Summit Austin 2026
+  location: Austin, TX, USA
+  dates: "October 23, 2026"
+  url: https://www.testingmind.com/event/software-quality-summit-austin/?utm_source=testingconferences
+
+- name: QonfX London
+  location: London, UK
+  dates: "October 22, 2026"
+  url: https://www.thetesttribe.com/qonfx/london/?utm_source=testingconferences&utm_medium=organic
+  twitter: The_Test_Tribe
+
+- name: Noordertest 2026
+  location: Groningen, Netherlands
+  dates: "October 22, 2026"
+  url: https://www.noordertest.nl/?utm_source=testingconferences
+
+- name: "Tricentis Transform 2026: London"
+  location: London, UK
+  dates: "October 21-22, 2026"
+  url: https://events.tricentis.com/transform-london-2026/?utm_source=testingconferences
+  twitter: Tricentis
+
+- name: Software Quality Summit Chicago 2026
+  location: Chicago, IL, USA
+  dates: "October 21, 2026"
+  url: https://www.testingmind.com/event/software-quality-summit-Chicago/?utm_source=testingconferences
+
+- name: DSTB Quality Beacon 2026
+  location: Copenhagen, Denmark
+  dates: "October 20-21, 2026"
+  url: https://www.dstb.dk/konferencer/2026?utm_source=testingconferences
+
+- name: TestCon Europe 2026
+  location: Vilnius, Lithuania and Online
+  dates: "October 20-23, 2026"
+  url: https://testcon.lt/?utm_source=testingconferences
+
+- name: CypressConf 2026
+  location: Online
+  dates: "October 20-22, 2026"
+  url: https://www.cypress.io/events?utm_source=testingconferences
+  twitter: cypress_io
+
+- name: QA&TEST International Conference on Software QA & Testing on Embedded Systems 2026
+  location: Bilbao, Spain
+  dates: "October 14-16, 2026"
+  url: https://embedded.qatest.org/?lang=en&utm_source=testingconferences
+
+- name: Quality Sense Conf 2026
+  location: Montevideo, Uruguay
+  dates: "October 13, 2026"
+  url: https://qualitysenseconf.com/2026/?utm_source=testingconferences
+
+- name: Pacific Northwest Software Quality Conference (PNSQC) 2026
+  location: Portland, Oregon, USA and Online
+  dates: "October 12-14, 2026"
+  url: https://www.pnsqc.org/?utm_source=testingconferences
+  twitter: PNSQC
+
+- name: Testing Talks Melbourne 2026
+  location: Melbourne, Australia
+  dates: "October 8, 2026"
+  url: https://www.testingtalks.com.au/upcoming-events/testing-talks-conference-2026-melbourne?utm_source=testingconferences
+
+- name: Wrobocon 2026 - Robot Framework Conference
+  location: Online
+  dates: "October 8, 2026"
+  url: https://wrobocon.eu/?utm_source=testingconferences
+
+- name: "StackConnect World Tour: Bucharest"
+  location: Bucharest, Romania
+  dates: "October 8, 2026"
+  url: https://www.browserstack.com/events/stackconnect-world-tour-bucharest-october-2026?utm_source=testingconferences
+  twitter: browserstack
+
+- name: Software Quality Summit Boston 2026
+  location: Boston, MA, USA
+  dates: "October 7, 2026"
+  url: https://www.testingmind.com/event/software-quality-summit-boston/?utm_source=testingconferences
+
+- name: "StackConnect World Tour: Krakow"
+  location: Krakow, Poland
+  dates: "October 7, 2026"
+  url: https://www.browserstack.com/events/stackconnect-world-tour-krakow-october-2026?utm_source=testingconferences
+  twitter: browserstack
+
+- name: "StackConnect World Tour: Zurich"
+  location: Zurich, Switzerland
+  dates: "October 6, 2026"
+  url: https://www.browserstack.com/events/stackconnect-world-tour-zurich-october-2026?utm_source=testingconferences
+  twitter: browserstack
+
+- name: HUSTEF 2026
+  location: Budapest
+  dates: "October 6-8, 2026"
+  url: https://hustef.com/?utm_source=testingconferences
+
+- name: SEETEST 2026
+  location: Ljubljana, Slovenia and Online
+  dates: "October 5-7, 2026"
+  url: https://www.seetest.org/?utm_source=testingconferences
+
+- name: MoTaCon 2026
+  location: Brighton, UK
+  dates: "October 1, 2026"
+  url: https://www.ministryoftesting.com/motacon?utm_source=testingconferences
+
+- name: "QX Day (Sogeti) 2026"
+  location: Utrecht, Netherlands
+  dates: "September 30, 2026"
+  url: https://www.sogeti.nl/events/qx-day-2026/?utm_source=testingconferences
+
+- name: Tesena Fest 2026
+  location: Prague, Czech Republic
+  dates: "September 24-25, 2026"
+  url: https://www.tesena.com/en/tesena-fest-2026/a-189/?utm_source=testingconferences
+
+- name: QA Leadership Summit - Autumn 2026 Edition
+  location: Online
+  dates: "September 23, 2026"
+  url: https://www.browserstack.com/events/qals-2026?utm_source=testingconferences
+  twitter: browserstack
+
+- name: WeTest.SKG 2026
+  location: Thessaloniki, Greece, Europe
+  dates: "September 21-22, 2026"
+  url: https://www.wetest-athens.gr/?utm_source=testingconferences
+
+- name: Targeting Quality 2026
+  location: Cambridge, Ontario, Canada
+  dates: September 21-22, 2026
+  url: https://targetingquality.ca/?utm_source=testingconferences
+
+- name: STARWEST 2026
+  location: Anaheim, CA, USA and Online
+  dates: "September 20-25, 2026"
+  url: https://starwest.techwell.com/?utm_source=testingconferences
+  twitter: TechWell
+
+- name: TACON 2026
+  location: Leipzig, Germany
+  dates: "September 16-17, 2026"
+  url: https://tacon-konferenz.de?utm_source=testingconferences
+
+- name: "Tricentis Transform 2026: Singapore"
+  location: Singapore
+  dates: "September 16-17, 2026"
+  url: https://events.tricentis.com/transform-singapore-2026/?utm_source=testingconferences
+  twitter: Tricentis
+
+- name: EuroSTAR Global Series 2026
+  location: Online
+  dates: "September 15, 2026"
+  url: https://conference.eurostarsoftwaretesting.com/global-series/?utm_source=testingconferences
+  twitter: esconfs
+
+- name: TestearLa 2026
+  location: Buenos Aires, Argentina and Online
+  dates: "September 9-10, 2026"
+  url: https://www.testear.la/?utm_source=testingconferences
+
+- name: TAPIA (Peer Workshop on Testing and AI)
+  location: Buenos Aires, Argentina
+  dates: "September 7-9, 2026"
+  url: https://es.abstracta.us/blog/tapia-2026/?utm_source=testingconferences
+
+- name: Tester's Day 2026
+  location: Tbilisi, Georgia
+  dates: "September 9, 2026"
+  url: https://geostqb.org/testers-day-2026/?utm_source=testingconferences
+
+- name: QonfX Singapore
+  location: Fort Canning Road, Singapore
+  dates: "August 27, 2026"
+  url: https://www.thetesttribe.com/qonfx/singapore/?utm_source=testingconferences&utm_medium=organic
+  twitter: The_Test_Tribe
+
+- name: Testμ Conference 2026
+  location: Online
+  dates: "August 19-21, 2026"
+  url: https://www.testmuai.com/testmuconf-2026?utm_source=testingconferences&utm_medium=organic&utm_content=testmu_2026
+  twitter: lambdatesting
+  video_url: https://www.youtube.com/playlist?list=PLD0IermB_EcQ
+
+- name: "Tricentis Transform 2026: Dallas"
+  location: Arlington, TX, USA
+  dates: "August 19-20, 2026"
+  url: https://events.tricentis.com/transform-dallas-2026/?utm_source=testingconferences
+  twitter: Tricentis
+
+- name: Hands-On Testing 2026
+  location: Guadalajara, Mexico and Online
+  dates: "August 12-15, 2026"
+  url: https://handsontesting.com/?utm_source=testingconferences
+  twitter: handsontesting
+
+- name: Testing Talks Sydney 2026
+  location: Sydney, Australia
+  dates: "August 6, 2026"
+  url: https://www.testingtalks.com.au/upcoming-events/testing-talks-conference-2026-sydney?utm_source=testingconferences
+
+- name: CAST 2026
+  location: Cocoa Beach, FL, USA
+  dates: "August 3-5, 2026"
+  url: https://associationforsoftwaretesting.org/conference/?utm_source=testingconferences
+  twitter: AST_News
+
+- name: TestGuild IRL Chicago 2026
+  location: Arlington Heights, IL, USA
+  dates: "July 16, 2026"
+  url: https://testguild.com/irl/chicago-2026?utm_source=testingconferences
+  twitter: testguilds
+
+- name: TestGuild IRL Minneapolis 2026
+  location: Bloomington, MN, USA
+  dates: "July 14, 2026"
+  url: https://testguild.com/irl/minneapolis-2026?utm_source=testingconferences
+  twitter: testguilds
+
+- name: TribeQonf 2026
+  location: Bengaluru, India
+  dates: "July 10-11, 2026"
+  url: https://www.thetesttribe.com/tribeqonf/?utm_source=testingconferences
+  twitter: The_Test_Tribe
+
+- name: "Human-Centred Testing: People and Practices & the Future of the Profession"
+  location: London, UK
+  dates: "July 7, 2026"
+  url: https://www.bcs.org/events-calendar/2026/july/hybrid-human-centred-testing-people-and-practices-the-future-of-the-profession/?utm_source=testingconferences
+
+- name: EuroSTAR 2026 Software Testing Conference
+  location: Oslo, Norway
+  dates: "June 15-18, 2026"
+  url: https://conference.eurostarsoftwaretesting.com/?utm_source=testingconferences
+  twitter: esconfs
+
+- name: QA or the Highway
+  location: Columbus, Ohio, USA
+  dates: "June 12, 2026"
+  url: https://www.qaorthehwy.com/?utm_source=testingconferences
+
+- name: Innovate QA 2026
+  location: Bellevue, WA
+  dates: "June 4-5, 2026"
+  url: https://innovateqaevents.com/?utm_source=testingconferences
+
+- name: Nordic Testing Days
+  location: Tallinn, Estonia
+  dates: "June 3-5, 2026"
+  url: https://nordictestingdays.eu/?utm_source=testingconferences
+
+- name: QonfX New York - Invite-only QA & Tech Leadership Conference
+  location: New York, NY, USA
+  dates: "June 3, 2026"
+  url: https://www.thetesttribe.com/qonfx/new-york/?utm_source=testingconferences
+  twitter: The_Test_Tribe
+
+- name: Live2Test 2026
+  location: Online
+  dates: "June 2-3, 2026"
+  url: https://live2test.com/?utm_source=testingconferences
+
+- name: "expo:QA 26"
+  location: Madrid, Spain
+  dates: "May 26-28, 2026"
+  url: https://expoqa.eu/?utm_source=testingconferences
+  twitter: expoqa
+
+- name: Istanbul Software Testing Conference
+  location: Istanbul, Turkey
+  dates: "May 21-22, 2026"
+  url: https://iststc.com/?utm_source=testingconferences
+
+- name: Test Coast 2026
+  location: Gothenburg, Sweden
+  dates: "May 21, 2026"
+  url: https://www.testcoast.se/?utm_source=testingconferences
+
+- name: International Software Quality Days
+  location: Vienna, Austria
+  dates: "May 19-21, 2026"
+  url: https://software-quality-days.com?utm_source=testingconferences
+
+- name: Breakpoint 2026
+  location: Online
+  dates: "May 12-14, 2026"
+  url: https://www.browserstack.com/events/breakpoint-2026?utm_source=onlineforum&utm_medium=externalweb&utm_platform=&utm_content=digitalevent&utm_campaign=Summit%20Breakpoint-12-May-2026-Testing-Reimagined-by-Intelligent-AI&utm_campaigncode=701OW00000fkoF8YAI&utm_term=testingconferences
+
+- name: WeTest.Athens 2026
+  location: Athens, Greece
+  dates: "May 12, 2026"
+  url: https://www.wetest-athens.gr/?utm_source=testingconferences
+  
+- name: QA Financial Forum New York 2026
+  location: New York, NY, USA
+  dates: "May 12, 2026"
+  url: https://qafinancial.zohobackstage.eu/QAFinancialE-commerceForumNewYork2026?utm_source=testingconferences#/?affl=softwaretestingemail
+
+- name: SeleniumConf & AppiumConf 2026
+  location: Valencia, ES
+  dates: "May 6-8, 2026"
+  url: https://seleniumconf.com/?utm_source=testingconferences
+  twitter: seleniumconf
+
+- name: Romania QualityConnect 2026
+  location: Cluj-Napoca, Romania
+  dates: "May 6-7, 2026"
+  url: https://qualityconnect.ro?utm_source=testingconferences
+
+- name: TestNet Voorjaarsevenement 2026
+  location: Nieuwegein, Netherlands
+  dates: "May 6, 2026"
+  url: https://www.testnet.org/evenement/entry/29924/?evenement=voorjaarsevenement-2026&utm_source=testingconferences
+
+- name: STAREAST 2026
+  location: Orlando, FL, USA and Online
+  dates: "April 26 - May 1, 2026"
+  url: https://stareast.techwell.com?utm_source=testingconferences
+  twitter: TechWell
+
+- name: Heisenbug 2026 Spring
+  location: Moscow, Russia and Online
+  dates: "April 27-28, 2026"
+  url: https://heisenbug.ru/en/?utm_source=testingconferences
+
+- name: TAPOST Next
+  location: Riga, Latvia
+  dates: "April 23, 2026"
+  url: https://www.tapost.org/?utm_source=testingconferences
+
+- name: QA Financial Forum Toronto 2026
+  location: Toronto, ON, Canada
+  dates: "April 23, 2026"
+  url: https://qafinancial.zohobackstage.eu/QAFinancialForumToronto2026?utm_source=testingconferences#/?affl=softwaretestingemail
+
+- name: QonfX Berlin - Invite-only QA & Tech Leadership Conference
+  location: Berlin, Germany
+  dates: "April 23, 2026"
+  url: https://www.thetesttribe.com/qonfx/berlin/?utm_source=testingconferences
+  twitter: The_Test_Tribe
+
+- name: The Agentic Testing Summit 
+  location: The W San Francisco, San Francisco, CA 
+  dates: "April 22, 2026"
+  url: https://www.mabl.com/events/agentic-testing-summit/san-francisco?utm_source=testingconferences
+
+- name: TestingUY 2026
+  location: Montevideo, Uruguay and Online
+  dates: "April 15-16, 2026"
+  url: https://testinguy.org/2026-edition/?utm_source=testingconferences&lang=en
+
+- name: UCAAT 2026 - 12th UCAAT User Conference on Advanced Automated Testing
+  location: Sophia Antipolis, FR
+  dates: "April 14-16, 2026"
+  url: https://www.etsi.org/events/2540-2026-04-12th-ucaat-user-conference-on-advanced-automated-testing?utm_source=testingconferences
+  twitter: UCAAT
+
+- name: The 7th ACM/IEEE International Conference on Automation of Software Test (AST 2026)
+  location: Rio de Janeiro, Brazil
+  dates: "April 12-18, 2026"
+  url: https://conf.researchr.org/home/ast-2026#About?utm_source=testingconferences
+
 - name: QonfX Bangalore - Invite-only QA & Tech Leadership Conference
   location: Bangalore, India
   dates: "April 10, 2026"
@@ -25,7 +514,6 @@
   location: Paris, FR
   dates: "March 31, 2026"
   url: https://paristestconf.com/?utm_source=testingconferences
-  status: <a href="https://www.helloasso.com/associations/association-francaise-de-la-qualite-et-du-test/evenements/paristestconf-7eme-edition/?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
 - name: Test Automation Summit Portland 2026
   location: Portland, OR, USA
@@ -37,7 +525,6 @@
   location: Zurich, Switzerland
   dates: "March 25-26, 2026"
   url: https://swisstestingday.ch/?utm_source=testingconferences
-  status: Registration is Open
 
 - name: QonfX - SF Bay Area - Invite-only QA & Tech Leadership Conference
   location: Palo Alto, SF Bay Area
@@ -129,6 +616,7 @@
   location: Online
   dates: "December 3, 2025"
   url: https://teamscale.com/events/tga-2025-12?utm_source=testingconferences
+  video_url: https://teamscale.com/events/tga-2025-12
 
 - name: QA Global Summit 25
   location: Online
@@ -216,6 +704,7 @@
   location: Online
   dates: "October 21-22, 2025"
   url: https://cypress.registration.goldcast.io/events/5e06455f-45f2-49c3-98dd-e0ae952e79a0?__hstc=204449871.f2117c4cea0098a12902ced8536e8ec7.1751241536846.1751241536846.1751241536846.1&__hssc=204449871.1.1751241536846&__hsfp=287177776?utm_source=testingconferences
+  video_url: https://www.youtube.com/playlist?list=PL8GlT7H3xOcLvgklDr8u_U9uLNG2TNaG7
 
 - name: "Quality Beacon - Lighting the Path for Next-Gen Testing"
   location: Copenhagen, Denmark
@@ -258,6 +747,7 @@
   location: Valencia, Spain (October 1) and Online (October 2 - free)
   dates: "October 1-2, 2025"
   url: https://vlctesting.es/?utm_source=testingconferences
+  video_url: https://www.youtube.com/playlist?list=PLitiEsZFHO9cuHrPJ1QJqJS8uZ2GJA5cc
 
 - name: "QA: Challenge Accepted 2025 - The Elevation"
   location: Sofia, Bulgaria and Online
@@ -300,7 +790,6 @@
   location: London, UK
   dates: "September 18, 2025"
   url: https://qafinancial.zohobackstage.eu/TheQAFinancialForumLondon2025#/?affl=softwaretestingemail
-  status: <a href="https://qafinancial.zohobackstage.eu/TheQAFinancialForumLondon2025#/?affl=softwaretestingemail" target="_blank">Registration is Open</a>
 
 - name: Hands-On Testing 2025
   location: Guadalajara, Mexico and Online
@@ -325,6 +814,7 @@
   dates: "September 15, 2025"
   url: https://www.onlinetestconf.com/?utm_source=testingconferences
   twitter: OnlineTestConf
+  video_url: https://www.youtube.com/playlist?list=PLg74w4qP0mfHdCnVB7DyIBTeDewl8HFIQ
 
 - name: Test Automation Summit New Jersey 2025
   location: Jersey City, NJ, USA
@@ -365,6 +855,7 @@
   dates: "August 19-21, 2025"
   url: https://www.lambdatest.com/testmuconf-2025?utm_source=STC&utm_medium=organic&utm_content=testmu_2025
   twitter: lambdatesting
+  video_url: https://www.youtube.com/playlist?list=PLZMWkkQEwOPmnw1zGYOGqM0CIKGJ9Y6vL
 
 - name: Testing Talks 2025
   location: Sydney, Australia
@@ -392,6 +883,7 @@
   location: Online
   dates: "June 25, 2025"
   url: https://tmscl.me/ts-2025-06-tc
+  video_url: https://teamscale.com/events/ts-2025-06
 
 - name: "SIGiST Summer 2025 Conference - Finding Calm in Chaos: Applying Testing to a Changing World"
   location: London, UK
@@ -644,6 +1136,7 @@
   location: Online
   dates: "October 22-23, 2024"
   url: https://cypress.registration.goldcast.io/events/d976c513-3bf1-4f6d-b83d-856c63b98f83#Agenda
+  video_url: https://www.youtube.com/playlist?list=PL8GlT7H3xOcJd6yb9Lnhd3FgTcLjmf3iZ
 
 - name: Quality Sense Conf 2024
   location: Medellín, Colombia & Online
@@ -757,7 +1250,7 @@
   dates: "August 21-23, 2024"
   url: https://www.lambdatest.com/testmuconf-2024?utm_source=STC&utm_medium=organic&utm_content=testmu_2024
   twitter: lambdatesting
-  video_url: https://www.lambdatest.com/testmuconf-2024?utm_source=stc&utm_medium=header_stc&utm_campaign=aug&utm_term=kn&utm_content=testmu_conf
+  video_url: https://www.youtube.com/playlist?list=PLZMWkkQEwOPlV9ZezbQlpx17U7_RsoHxt
 
 - name: Innovate QA
   location: Seattle, WA, USA
@@ -866,21 +1359,18 @@
   location: Istanbul, Turkey
   dates: "May 23-24, 2024"
   url: https://iststc.com/?utm_source=testingconferences
-  status: Registration is Open
 
 - name: "Testing, Agile, DevOps & Low Code Showcase: Methods and Tools"
   location: London, UK
   dates: "May 23, 2024"
   url: https://conference.unicom.co.uk/2024/may/agile-devops-software-testing-conference/london/?utm_source=testingconferences
   twitter: UNICOMSeminars
-  status: Registration is Open
 
 - name: The Premier Online Conference For Software Testing
   location: Online
   dates: "May 21-22, 2024"
   url: https://live2test.com/?utm_source=testingconferences
   twitter: TesterYouHQ
-  status: Registration is Open
 
 - name: Mobile Testing & Experience Summit (MTES 24)
   location: Online
@@ -974,7 +1464,6 @@
   dates: "February 6, 2024"
   url: https://www.lambdatest.com/spartans-summit-2024?utm_source=STC&utm_medium=organic&utm_content=spartans_2024
   twitter: lambdatesting
-  status: Registration is Open and Free
   video_url: https://www.lambdatest.com/spartans-summit-2024
 
 - name: SoCraTes Conference Switzerland 2024
@@ -1144,6 +1633,13 @@
   location: New York, NY, USA
   dates: "October 19, 2023"
   url: https://www.qa-financial.com/events/qa-financial-e-commerce-and-retailing-forum-new-york-2023-97?utm_source=testingconferences
+
+- name: CypressConf 2023
+  location: Online
+  dates: "October 17, 2023"
+  url: https://www.cypress.io/events?utm_source=testingconferences
+  twitter: cypress_io
+  video_url: https://www.youtube.com/playlist?list=PL8GlT7H3xOcI_CeBSml3tRhKx4kgVYLJa
 
 - name: Test Automation & Digital QA Summit 2023
   location: Raleigh Durham, NC, USA
@@ -1738,7 +2234,6 @@
   location: Frankfurt, Germany
   dates: "October 5, 2022"
   url: https://robocon.io/germany?utm_source=testingconferences
-  status: Registration is Open
 
 - name: SEETEST 2022
   location: Sofia, Bulgaria and Online
@@ -1978,7 +2473,6 @@
   dates: "May 14, 2022"
   url: https://axiomconf.thetestchat.info/
   twitter: TheTestChat
-  status: Registration is Open
 
 - name: Test Automation & Digital QA Virtual Summit 2022
   location: Auckland, NZ
@@ -2073,7 +2567,6 @@
   location: Online
   dates: "April 14, 2022"
   url: https://applitools.com/future-of-testing-ux-april-2022/?utm_source=other&utm_medium=web-referral&utm_content=webinar&utm_term=220414-fot-ckenst-software-testing-conf-listing&utm_campaign=220414-fot-ux-noram
-  status: Registration is Open and Free
 
 - name: Codeless Conf 2022
   location: Online
@@ -2090,7 +2583,6 @@
   location: Online
   dates: "April 4-13, 2022"
   url: https://icst2022.vrain.upv.es/?utm_source=testingconferences
-  status: Registration is Open
 
 - name: TestBashX Brighton
   location: Brighton, UK
@@ -2254,7 +2746,6 @@
   location: Atlanta, GA, USA
   dates: "November 8-9, 2021"
   url: https://associationforsoftwaretesting.org/conference/cast-2021?utm_source=testingconferences
-  status: Registration is Open
 
 - name: OnlineTestConf Fall 2021
   location: Online
@@ -2369,7 +2860,6 @@
   location: Online
   dates: "September 21-23, 2021"
   url: https://smartbear.com/connect/?utm_source=testingconferences
-  status: Registration is Open
   video_url: https://smartbear.com/connect/replay/?attendee=replay-access&wchannelid=4rwp8ayuai
 
 - name: QA ATL Conference 2021
@@ -2427,7 +2917,6 @@
   location: Online
   dates: "August 17-19, 2021"
   url: https://geekle.us/qa_volume2?utm_source=testingconferences
-  status: Registration is Open
 
 - name: "Future of Testing: Mobile"
   location: Online
@@ -2549,13 +3038,11 @@
   location: Online
   dates: "May 24-25, 2021"
   url: https://waset.org/software-system-testing-and-applications-conference-in-may-2021-in-london?utm_source=testingconferences
-  status: Registration is Open
 
 - name: ICSSTA 2021 - International Conference on Software System Testing and Applications
   location: Online
   dates: "May 24-25, 2021"
   url: https://waset.org/software-system-testing-and-applications-conference-in-may-2021-in-london?utm_source=testingconferences
-  status: Registration is Open
 
 - name: Test Automation & Digital QA Virtual Summit 2021
   location: Online
@@ -2716,7 +3203,6 @@
   location: Online
   dates: "March 13, 2021"
   url: https://testcraftcamp.nl/?utm_source=testingconferences
-  status: Registration is Open & Free
 
 - name: ConTEST 2021 Winter Tutorials
   location: Online
@@ -2855,7 +3341,6 @@
   location: New York, NY, USA
   dates: "November 18, 2020"
   url: https://www.qa-financial.com/events/the-qa-financial-forum-new-york-2020?utm_source=testingconferences
-  status: Registration is Open
 
 - name: EuroSTAR 2020 Software Testing Conference
   location: Online
