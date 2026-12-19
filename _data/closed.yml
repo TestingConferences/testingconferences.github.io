@@ -4,3 +4,51 @@
   last_date: May 23, 2025
   url: https://www.greatestquality.ch?utm_source=testingconferences
   status: Annual conference discontinued after 2025 and replaced by smaller community meetups.
+
+# Source: https://heisenbug.ru/en/archive/
+- name: "Heisenbug"
+  location: "Moscow and Saint Petersburg, Russia and Online"
+  first_date: "December 10, 2016"
+  last_date: "April 28, 2026"
+  url: "https://heisenbug.ru/en/?utm_source=testingconferences"
+  status: "Conference closed; the organizer retains an archive of its 2016-2026 editions."
+
+# Source: https://romaniatesting.ro/
+- name: "Romanian Testing Conference"
+  location: "Cluj-Napoca, Romania and Online"
+  first_date: "2012"
+  last_date: "June 14, 2024"
+  url: "https://romaniatesting.ro/?utm_source=testingconferences"
+  status: "The organizer has announced that the conference has ended."
+
+# Source: Organizer article CopenhagenContext 2014-2017, December 10, 2017: https://dk.linkedin.com/in/mortenhougaard
+- name: "CopenhagenContext"
+  location: "Copenhagen, Denmark"
+  first_date: "January 24, 2014"
+  last_date: "September 22, 2017"
+  url: "https://dk.linkedin.com/in/mortenhougaard?utm_source=testingconferences"
+  status: "Conference discontinued after the 2017 edition, as announced by organizer Morten Hougaard."
+
+# Source: https://maaretp.com/contributions/ and https://jokinaspiazu.blogspot.com/2021/
+- name: "European Testing Conference"
+  location: "Various European cities"
+  first_date: "February 11, 2016"
+  last_date: "February 7, 2020"
+  url: "https://europeantestingconference.eu/2020/?utm_source=testingconferences"
+  status: "Last held in 2020; no subsequent edition announced."
+
+# Source: https://thetestdoctor.wordpress.com/2017/07/25/learning-from-the-other-side-thoughts-on-conferences-workshops-learning-and-test-ideas/ . Former lets-test.com now serves unrelated content.
+- name: "Let's Test Sweden"
+  location: "Runö, Sweden"
+  first_date: "2012"
+  last_date: "May 16, 2017"
+  url: "https://jokinaspiazu.blogspot.com/2018/?utm_source=testingconferences"
+  status: "Swedish conference discontinued after 2017; South African editions continued separately."
+
+# Source: https://www.inflectra.com/Company/Article/inflectra-to-support-the-stp-community-and-stpcon-1293.aspx ; early attendance https://ro.linkedin.com/in/adabalag
+- name: "Software Test Professionals Conference (STPCon)"
+  location: "USA and Online"
+  first_date: "2008"
+  last_date: "May 6, 2022"
+  url: "https://www.inflectra.com/Company/Article/inflectra-to-support-the-stp-community-and-stpcon-1293.aspx?utm_source=testingconferences"
+  status: "Joined forces with InflectraCON in 2022; no longer listed as a separate conference. The last known joint edition is shown."

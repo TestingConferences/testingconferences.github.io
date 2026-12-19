@@ -1,3 +1,9 @@
+- name: "TestGuild IRL Santa Clara County 2026"
+  location: "Santa Clara County, CA, USA"
+  dates: "December 10, 2026"
+  url: "https://testguild.com/meetup/santa-clara-2026?utm_source=testingconferences"
+  twitter: "testguilds"
+
 - name: Hands-On Testing 2026 Special Edition
   location: Online
   dates: "December 3-4, 2026"
