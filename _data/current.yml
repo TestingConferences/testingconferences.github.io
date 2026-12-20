@@ -526,8 +526,8 @@
 - name: "CITCON Europe 2027"
   location: "Europe"
   dates: "2027 TBA"
-  url: "https://citconf.com/?utm_source=testingconferences"
-  status: <a href="https://citconf.com/?utm_source=testingconferences" target="_blank">Register Your Interest</a>
+  url: "https://citconf.com/europe2027/?utm_source=testingconferences"
+  status: "Announced"
 
 - name: "Test Dive Conference 2027"
   location: "TBA"
@@ -539,7 +539,7 @@
   location: "Gwangju, South Korea"
   dates: "2027 TBA"
   url: "https://sac-svt.github.io/sac-svt-2027/?utm_source=testingconferences"
-  status: <a href="https://www.sigapp.org/sac/sac2027/registration.php?utm_source=testingconferences" target="_blank">Regular Registration is Open</a> until January 31, 2027
+  status: <a href="https://www.sigapp.org/sac/sac2027/registration.php?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
 - name: "International Workshop on Combinatorial Testing (IWCT) 2027"
   location: "San Sebastian, Spain"
