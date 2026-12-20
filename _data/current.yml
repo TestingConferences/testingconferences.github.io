@@ -367,7 +367,7 @@
   location: "Kuala Lumpur, Malaysia"
   dates: "September 7-8, 2027"
   url: "https://mstb.org/softecasia-2027/?utm_source=testingconferences"
-  status: <a href="https://mstb.org/register-2027/?utm_source=testingconferences" target="_blank">Register Your Interest</a>
+  status: "Announced"
 
 - name: "International Symposium on Software Testing and Analysis (ISSTA) 2027"
   location: "Singapore"
@@ -398,13 +398,13 @@
   location: Brighton, UK
   dates: "September 30, 2027"
   url: https://www.ministryoftesting.com/motacon?utm_source=testingconferences
-  status: <a href="https://www.ministryoftesting.com/motacon?utm_source=testingconferences" target="_blank">Registration is Open for Professional, Team, and Unlimited Members</a> | <a href="https://www.ministryoftesting.com/news/motacon-2027-call-for-contributions-is-open-with-the-help-of-boach?utm_source=testingconferences" target="_blank">CFP is Open</a> until February 28, 2027
+  status: <a href="https://www.ministryoftesting.com/motacon?utm_source=testingconferences" target="_blank">Registration is Open and Free for Eligible Members</a> | <a href="https://www.ministryoftesting.com/news/motacon-2027-call-for-contributions-is-open-with-the-help-of-boach?utm_source=testingconferences" target="_blank">CFP is Open</a> until February 28, 2027
 
 - name: "Tesena Fest 2027"
   location: "Prague, Czech Republic"
   dates: "October 6-7, 2027"
   url: "https://www.tesena.com/en/tesena-fest-2027/a-189/?utm_source=testingconferences"
-  status: <a href="https://www.tesena.com/en/tesena-fest-2027/a-189/?utm_source=testingconferences#scroll_tickets" target="_blank">Conference Day Registration is Open</a>
+  status: <a href="https://www.tesena.com/en/tesena-fest-2027/a-189/?utm_source=testingconferences#scroll_tickets" target="_blank">Registration is Open</a>
 
 - name: Pacific Northwest Software Quality Conference (PNSQC) 2027
   location: TBA
@@ -456,7 +456,6 @@
   url: https://testingassembly.fistb.fi/?utm_source=testingconferences
   status: Preliminary dates announced
 
-# Source: https://pl.linkedin.com/posts/testwarez-conference_testwarez-testwarez2027-testwarez2026-activity-7533115519969816576-uAuL
 - name: "TestWarez 2027"
   location: "Łódź, Poland"
   dates: "November 8-10, 2027"
@@ -480,7 +479,7 @@
   location: "Potsdam, Germany and Online"
   dates: "November 22-25, 2027"
   url: "https://agiletestingdays.com/?utm_source=testingconferences"
-  status: <a href="https://agiletestingdays.com/?utm_source=testingconferences#tickets-and-pricing" target="_blank">Onsite Registration Discount is Available</a> until January 16, 2027
+  status: <a href="https://agiletestingdays.com/?utm_source=testingconferences#tickets-and-pricing" target="_blank">Super Early Bird Pricing is Open</a> until January 16, 2027
 
 - name: "DSTB Conference 2027"
   location: "Copenhagen, Denmark"
@@ -530,7 +529,6 @@
   url: "https://citconf.com/?utm_source=testingconferences"
   status: <a href="https://citconf.com/?utm_source=testingconferences" target="_blank">Register Your Interest</a>
 
-# Source: 2027 return announced by the organizer: https://pl.linkedin.com/company/test-dive-conference
 - name: "Test Dive Conference 2027"
   location: "TBA"
   dates: "2027 TBA"
