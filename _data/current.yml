@@ -315,8 +315,8 @@
 
 - name: "National Software Testing Conference 2027"
   location: "London, UK"
-  dates: "July 14, 2027"
-  url: "https://testassociates.co.uk/events/software-testing-conference/?utm_source=testingconferences"
+  dates: "July 14-15, 2027"
+  url: "https://nationalsoftwaretestingconference.co.uk/?utm_source=testingconferences"
   status: "Announced"
 
 - name: "Software Quality, Reliability, and Security (QRS) 2027"
@@ -330,7 +330,7 @@
   dates: "August 3-5, 2027"
   url: https://associationforsoftwaretesting.org/conference/?utm_source=testingconferences
   twitter: AST_News
-  status: <a href="https://sessionize.com/cast-2027?utm_source=testingconferences" target="_blank">CFP is Open</a> until February 15, 2027
+  status: <a href="https://sessionize.com/cast-2027?utm_source=testingconferences" target="_blank">CFP is Open</a> until April 30, 2027
 
 - name: "Testing Talks Sydney 2027"
   location: "Sydney, Australia"
