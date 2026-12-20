@@ -1,34 +1,69 @@
-- name: TestGuild IRL Santa Clara County 2026
-  location: Santa Clara County, CA, USA
-  dates: "December 10, 2026"
-  url: https://testguild.com/meetup/santa-clara-2026?utm_source=testingconferences
-  twitter: testguilds
-  status: <a href="https://testguild.com/meetup/santa-clara-2026?utm_source=testingconferences" target="_blank">Registration is Open and Free</a>
-
 - name: Test Forward 2027
   location: Paris, France
   dates: "January 19, 2027"
   url: https://www.thunders.ai/events/test-forward-2027?utm_source=testingconferences
-  status: <a href="https://www.thunders.ai/events/test-forward-2027?utm_source=testingconferences" target="_blank">Registration is Open and Free</a>
+  status: <a href="https://www.thunders.ai/events/test-forward-2027?utm_source=testingconferences#register" target="_blank">Registration is Open and Free</a>
+
+- name: "BCS Career Connections: Coaching, Recruitment and Opportunity in Tech 2027"
+  location: "London, UK"
+  dates: "January 25, 2027"
+  url: "https://www.bcs.org/events-calendar/2027/january/career-connections-coaching-recruitment-and-opportunity-in-tech?utm_source=testingconferences"
+  status: <a href="https://www.eventbrite.co.uk/e/career-connections-coaching-recruitment-and-opportunity-in-tech-tickets-2003769212655?utm_source=testingconferences" target="_blank">Registration is Open</a>
+
+- name: "SoCraTes Conference Switzerland 2027"
+  location: "Ilanz, Switzerland"
+  dates: "January 28-31, 2027"
+  url: "https://socrates-ch.org/?utm_source=testingconferences"
+  status: <a href="https://socrates-ch.fordev.events/event/scs2027?utm_source=testingconferences" target="_blank">Join the Waitlist</a>
+
+- name: "PNSQC Quality Jam 2027"
+  location: "Portland, OR, USA and Online"
+  dates: "January 28, 2027"
+  url: "https://meetinghand.com/e/pnsqc27-quality-jam/welcome?utm_source=testingconferences"
+  status: <a href="https://meetinghand.com/e/pnsqc27-quality-jam/welcome?utm_source=testingconferences" target="_blank">Registration is Open and Free</a>
 
 - name: Automation Guild 2027
   location: Online
   dates: "February 8-12, 2027"
   url: https://testguild.com/ag-2027/?utm_source=testingconferences
   twitter: testguilds
-  status: Registration is Open
+  status: <a href="https://testguild.com/ag-2027/?utm_source=testingconferences#tickets" target="_blank">Registration is Open</a>
+
+- name: "StackConnect World Tour: Pune 2027"
+  location: "Pune, India"
+  dates: "February 10, 2027"
+  url: "https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027?utm_source=testingconferences"
+  status: <a href="https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027?utm_source=testingconferences" target="_blank">Registration is Open and Free</a>
+
+- name: "StackConnect World Tour: Noida 2027"
+  location: "Noida, India"
+  dates: "February 11, 2027"
+  url: "https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027?utm_source=testingconferences"
+  status: <a href="https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027?utm_source=testingconferences" target="_blank">Registration is Open and Free</a>
+
+- name: "StackConnect World Tour: Bengaluru 2027"
+  location: "Bengaluru, India"
+  dates: "February 24, 2027"
+  url: "https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027?utm_source=testingconferences"
+  status: <a href="https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027?utm_source=testingconferences" target="_blank">Request Your Free Invite</a>
 
 - name: Software Quality Summit Austin 2027
   location: Austin, TX, USA
   dates: "March 3, 2027"
   url: https://www.testingmind.com/event/software-quality-summit-austin/?utm_source=testingconferences
-  status: <a href="https://www.testingmind.com/event/software-quality-summit-austin/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until January 3, 2027
+  status: <a href="https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until January 3, 2027
 
 - name: Test Automation Days 2027
   location: Hilversum, the Netherlands
   dates: "March 3-4, 2027"
   url: https://www.testautomationdays.com/?utm_source=testingconferences
-  status: <a href="https://www.testautomationdays.com/registration?utm_source=testingconferences" target="_blank">Registration is Open</a>
+  status: <a href="https://www.testautomationdays.com/registration/?utm_source=testingconferences" target="_blank">Registration is Open</a>
+
+- name: "QA Financial Agentic Risk Forum Singapore 2027"
+  location: "Singapore"
+  dates: "March 3, 2027"
+  url: "https://qafinancial.zohobackstage.eu/QAFinancialAgenticRiskForumSingapore2027?utm_source=testingconferences"
+  status: <a href="https://qafinancial.zohobackstage.eu/QAFinancialAgenticRiskForumSingapore2027?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
 - name: QonfX San Francisco 2027
   location: Palo Alto, CA, USA
@@ -55,12 +90,30 @@
   dates: "March 17, 2027"
   url: https://qafinancial.zohobackstage.eu/QAFinancialForumToronto2027#/?affl=softwaretesting&lang=en
   twitter: QA_financial
+  status: <a href="https://qafinancial.zohobackstage.eu/QAFinancialForumToronto2027?utm_source=testingconferences#/?affl=softwaretesting&amp;lang=en" target="_blank">Registration is Open</a>
+
+- name: "JaSST'27 Tokyo"
+  location: "Tokyo, Japan and Online"
+  dates: "March 18-19, 2027"
+  url: "https://jasst.jp/tokyo/27-about/?utm_source=testingconferences"
+
+- name: "BCS Software Testing Conference: Quality, Innovation and Inclusion 2027"
+  location: "London, UK and Online"
+  dates: "March 19, 2027"
+  url: "https://www.bcs.org/events-calendar/2027/march/hybrid-different-perspectives-stronger-futures-quality-innovation-and-inclusion?utm_source=testingconferences"
+  status: <a href="https://www.eventbrite.co.uk/e/different-perspectives-stronger-futures-quality-innovation-and-inclusion-tickets-2005636063456?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
 - name: ParisTestConf 2027
   location: Paris, France
   dates: "March 23, 2027"
   url: "https://paristestconf.com/?utm_source=testingconferences"
   status: <a href="https://www.helloasso.com/associations/association-francaise-de-la-qualite-et-du-test/evenements/paristestconf-2027" target="_blank">Registration is Open</a>
+
+- name: "TestMass 2027"
+  location: "Odijk, the Netherlands"
+  dates: "March 30, 2027"
+  url: "https://www.testmass.org/?utm_source=testingconferences"
+  status: <a href="https://www.testmass.org/event-details/testmass-2027-testen-zonder-drempels?utm_source=testingconferences" target="_blank">Registration is Open</a> until March 23, 2027
 
 - name: QonfX Bangalore 2027
   location: Bangalore, India
@@ -79,21 +132,75 @@
   location: Riga, Latvia
   dates: "April 8, 2027"
   url: https://www.tapost.org/?utm_source=testingconferences
-  status: <a href="https://www.tapost.org/?utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a> until December 31, 2026
+  status: <a href="https://www.tapost.org/?utm_source=testingconferences#register" target="_blank">Early Bird Registration is Open</a> until December 31, 2026
+
+- name: "Software Quality Summit Toronto 2027"
+  location: "Toronto, Canada"
+  dates: "April 8, 2027"
+  url: "https://www.testingmind.com/event/software-quality-summit-toronto/?utm_source=testingconferences"
+  status: <a href="https://www.testingmind.com/event/software-quality-summit-toronto/registration/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until February 8, 2027 | <a href="https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences" target="_blank">CFP is Open</a>
+
+- name: "Swiss Testing Day 2027"
+  location: "Zurich, Switzerland"
+  dates: "April 8, 2027"
+  url: "https://swisstestingday.ch/?utm_source=testingconferences"
+  status: <a href="https://swisstestingday.ch/tickets/?utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a> until December 31, 2026
+
+- name: "Software Quality Summit Denver 2027"
+  location: "Denver, CO, USA"
+  dates: "April 15, 2027"
+  url: "https://www.testingmind.com/event/software-quality-summit-denver/?utm_source=testingconferences"
+  status: <a href="https://www.testingmind.com/event/software-quality-summit-denver/registration/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until February 15, 2027 | <a href="https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences" target="_blank">CFP is Open</a>
+
+- name: "Software Quality Summit Johannesburg 2027"
+  location: "Johannesburg, South Africa"
+  dates: "April 15, 2027"
+  url: "https://www.testingmind.com/event/software-quality-summit-johannesburg/?utm_source=testingconferences"
+  status: <a href="https://www.testingmind.com/event/software-quality-summit-johannesburg/registration/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until February 15, 2027 | <a href="https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences" target="_blank">CFP is Open</a>
 
 - name: UCAAT 2027 - User Conference on Advanced Automated Testing
   location: Belgrade, Serbia
   dates: "April 20-22, 2027"
   url: https://www.etsi.org/events/13th-ucaat-user-conference-on-advanced-automated-testing/?utm_source=testingconferences
   twitter: UCCAT
-  status: Registration opens December 14, 2026
+  status: Registration opens January 19, 2027
+
+- name: "Software Quality Summit Salt Lake City 2027"
+  location: "Salt Lake City, UT, USA"
+  dates: "April 21, 2027"
+  url: "https://www.testingmind.com/event/software-quality-summit-salt-lake/?utm_source=testingconferences"
+  status: <a href="https://www.testingmind.com/event/software-quality-summit-salt-lake/registration/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until February 21, 2027 | <a href="https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences" target="_blank">CFP is Open</a>
+
+- name: "QA&TEST Safety & Cybersecurity 2027"
+  location: "Madrid, Spain"
+  dates: "April 21-22, 2027"
+  url: "https://safety.qatest.org/call-for-papers-2027/?lang=en&utm_source=testingconferences"
+  status: <a href="https://safety.qatest.org/tickets/?lang=en&amp;utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a> until March 31, 2027 | <a href="https://safety.qatest.org/call-for-papers-2027/?lang=en&amp;utm_source=testingconferences" target="_blank">CFP is Open</a> until January 15, 2027
+
+- name: "SQA Days / 40"
+  location: "Moscow, Russia and Online"
+  dates: "April 23-24, 2027"
+  url: "https://sqadays.com/en/index?utm_source=testingconferences"
+  status: <a href="https://sqadays.com/en/conferenceCost?eventId=153505&amp;utm_source=testingconferences" target="_blank">Registration is Open</a> | <a href="https://sqadays.com/en/article/sqadays/sqadays/sqa_days40/for_speakers?eventId=153505&amp;utm_source=testingconferences" target="_blank">CFP is Open</a> until January 11, 2027
 
 - name: STAREAST 2027
   location: Orlando, FL, USA and Online
   dates: "April 25-30, 2027"
   url: https://stareastconf.com/?utm_source=testingconferences
   twitter: TechWell
-  status: <a href="https://stareastconf.com/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until February 26, 2027
+  status: <a href="https://stareastconf.com/pricing-packages?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until February 26, 2027
+
+- name: "ACM/IEEE International Conference on Automation of Software Test (AST 2027)"
+  location: "Dublin, Ireland"
+  dates: "April 26-27, 2027"
+  url: "https://conf.researchr.org/home/ast-2027?utm_source=testingconferences"
+  status: <a href="https://conf.researchr.org/attending/ast-2027/registration?utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a> until February 17, 2027
+
+- name: "Innovate QA 2027"
+  location: "Bellevue, WA, USA"
+  dates: "May 4-6, 2027"
+  url: "https://innovateqaevents.com/?utm_source=testingconferences"
+  status: <a href="https://innovateqaevents.com/tickets/?utm_source=testingconferences" target="_blank">Registration is Open</a> | <a href="https://sessionize.com/innovate-qa-2027/?utm_source=testingconferences" target="_blank">CFP is Open</a> until February 17, 2027
 
 - name: EuroSTAR 2027 Software Testing Conference
   location: Copenhagen, Denmark
@@ -102,30 +209,72 @@
   twitter: esconfs
   status: <a href="https://conference.eurostarsoftwaretesting.com/tickets/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until December 31, 2026
 
+- name: "German Testing Day 2027"
+  location: "Frankfurt am Main, Germany"
+  dates: "May 12-13, 2027"
+  url: "https://www.germantestingday.info/de?utm_source=testingconferences"
+  status: <a href="https://tickets.heise-conferences.de/GTD2027/?utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a> until April 9, 2027
+
+- name: "QA Financial Agentic Risk Forum New York 2027"
+  location: "New York, NY, USA"
+  dates: "May 12, 2027"
+  url: "https://qafinancial.zohobackstage.eu/QAFinancialAgenticRiskForumNewYork2027?utm_source=testingconferences"
+  status: <a href="https://qafinancial.zohobackstage.eu/QAFinancialAgenticRiskForumNewYork2027?utm_source=testingconferences#/buyTickets" target="_blank">Registration is Open</a>
+
+- name: "IEEE International Conference on Software Testing, Verification and Validation (ICST 2027)"
+  location: "San Sebastian, Spain"
+  dates: "May 17-21, 2027"
+  url: "https://conf.researchr.org/home/icst-2027?utm_source=testingconferences"
+  status: <a href="https://conf.researchr.org/dates/icst-2027?utm_source=testingconferences" target="_blank">CFP is Open for Select Tracks</a>
+
 - name: Test Coast 2027
   location: Gothenburg, Sweden
   dates: "May 19-20, 2027"
   url: https://testcoast.se/?utm_source=testingconferences
   status: <a href="https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a> until December 31, 2026
 
+- name: "Qualicon 2027"
+  location: "Online"
+  dates: "May 19-20, 2027"
+  url: "https://gamequality.org/qualicon/?utm_source=testingconferences"
+  status: <a href="https://gamequality.org/qualicon/call-for-submissions/?utm_source=testingconferences" target="_blank">CFP is Open</a> until January 29, 2027
+
 - name: WeTest.Athens 2027
   location: Athens, Greece, Europe
   dates: "May 25, 2027"
   url: https://www.wetest-athens.gr/?utm_source=testingconferences
-  status: <a href="https://www.wetest-athens.gr/?utm_source=testingconferences" target="_blank">CFP is Open</a> until December 15, 2026
+  status: <a href="https://www.eventora.com/en/Events/wetestathens-2027?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
 - name: "expo:QA 27"
   location: Madrid, Spain
   dates: "May 25-27, 2027"
   url: https://expoqa.com/?utm_source=testingconferences
   twitter: expoqa
-  status: <a href="https://expoqa.com/ticket-shop/?utm_source=testingconferences" target="_blank">Presale Registration is Open</a>
+  status: <a href="https://expoqa.com/ticket-shop/?utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a>
+
+- name: "Istanbul Software Testing Conference 2027"
+  location: "Istanbul, Türkiye"
+  dates: "May 27-28, 2027"
+  url: "https://iststc.com/?utm_source=testingconferences"
+  status: <a href="https://iststc.com/tickets-2027/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until January 31, 2027
 
 - name: Live2Test 2027
   location: Online
   dates: "June 1-2, 2027"
   url: https://live2test.com/?utm_source=testingconferences
   status: <a href="https://live2test.com/?utm_source=testingconferences#tickets" target="_blank">Super Early Bird Registration is Open</a> until March 31, 2027
+
+- name: "Nordic Tech Days 2027"
+  location: "Tallinn, Estonia"
+  dates: "June 2-3, 2027"
+  url: "https://nordictechdays.com/?utm_source=testingconferences"
+  status: <a href="https://fienta.com/nordic-testing-days-189751?utm_source=testingconferences" target="_blank">Registration is Open</a> | <a href="https://sessionize.com/ntd-2027?utm_source=testingconferences" target="_blank">CFP is Open</a> until December 31, 2026
+
+- name: "TestNet Voorjaarsevenement 2027"
+  location: "Nieuwegein, the Netherlands"
+  dates: "June 2, 2027"
+  url: "https://www.testnet.org/evenement/entry/31833/?evenement=testnet-voorjaarsevenment-2027&utm_source=testingconferences"
+  status: "Announced"
 
 - name: QonfX New York 2027
   location: New York, NY, USA
@@ -134,12 +283,60 @@
   twitter: The_Test_Tribe
   status: <a href="https://www.thetesttribe.com/qonfx/new-york/?utm_source=testingconferences&utm_medium=organic" target="_blank">Request Your Free Invite</a>
 
+- name: "QA or the Highway 2027"
+  location: "Columbus, OH, USA"
+  dates: "June 11, 2027"
+  url: "https://www.qaorthehwy.com/?utm_source=testingconferences"
+  status: Registration opens soon
+
+- name: "Journée Française des Tests Logiciels (JFTL) 2027"
+  location: "Montrouge, France"
+  dates: "June 15, 2027"
+  url: "https://cftl.fr/actualites/jftl/?utm_source=testingconferences"
+  status: <a href="https://easychair.org/my/conference?conf=jftl2027&amp;utm_source=testingconferences" target="_blank">CFP is Open</a> until January 24, 2027
+
+- name: "QA Financial Agentic Risk Forum London 2027"
+  location: "London, UK"
+  dates: "June 16, 2027"
+  url: "https://qafinancial.zohobackstage.eu/QAFinancialAgenticRiskForumLondon2027?utm_source=testingconferences"
+  status: <a href="https://qafinancial.zohobackstage.eu/QAFinancialAgenticRiskForumLondon2027?utm_source=testingconferences#/buyTickets" target="_blank">Registration is Open</a>
+
+- name: "Software Quality Experience Days 2027"
+  location: "Zell am See, Austria"
+  dates: "June 23-24, 2027"
+  url: "https://www.software-quality-days.com/en/?utm_source=testingconferences"
+  status: <a href="https://www.software-quality-days.com/en/speakers/call-for-scientific-papers?utm_source=testingconferences" target="_blank">Scientific CFP is Open</a> until January 6, 2027
+
+- name: "TribeQonf 2027"
+  location: "Bengaluru, India"
+  dates: "July 9-10, 2027"
+  url: "https://www.thetesttribe.com/tribeqonf/?utm_source=testingconferences"
+  status: <a href="https://forms.gle/q9PxMTKvmto6aGcC9?utm_source=testingconferences" target="_blank">Join the Waitlist</a>
+
+- name: "National Software Testing Conference 2027"
+  location: "London, UK"
+  dates: "July 14-15, 2027"
+  url: "https://nationalsoftwaretestingconference.co.uk/?utm_source=testingconferences"
+  status: "Announced"
+
+- name: "Software Quality, Reliability, and Security (QRS) 2027"
+  location: "Paris, France"
+  dates: "July 20-22, 2027"
+  url: "https://qrs27.techconf.org/?utm_source=testingconferences"
+  status: <a href="https://qrs27.techconf.org/track/regular?utm_source=testingconferences" target="_blank">CFP is Open</a>
+
 - name: CAST 2027
   location: Grand Rapids, MI, USA
   dates: "August 3-5, 2027"
   url: https://associationforsoftwaretesting.org/conference/?utm_source=testingconferences
   twitter: AST_News
-  status: Announced
+  status: <a href="https://sessionize.com/cast-2027?utm_source=testingconferences" target="_blank">CFP is Open</a> until April 30, 2027
+
+- name: "Testing Talks Sydney 2027"
+  location: "Sydney, Australia"
+  dates: "August 5, 2027"
+  url: "https://www.testingtalks.com.au/?utm_source=testingconferences"
+  status: <a href="https://www.trybooking.com/au/event/1688266?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
 - name: Testμ Conference 2027
   location: Online
@@ -154,11 +351,41 @@
   twitter: The_Test_Tribe
   status: <a href="https://www.thetesttribe.com/qonfx/singapore/?utm_source=testingconferences&utm_medium=organic" target="_blank">Request Your Free Invite</a>
 
+- name: "SoCraTes Germany 2027"
+  location: "Soltau, Germany"
+  dates: "August 26-29, 2027"
+  url: "https://www.socrates-conference.de/?utm_source=testingconferences"
+  status: "Announced"
+
+- name: "QS Barcamp 2027"
+  location: "Hamburg, Germany"
+  dates: "September 3-4, 2027"
+  url: "https://www.qs-barcamp.de/de?utm_source=testingconferences"
+  status: <a href="https://pretix.eu/oose/qsbarcamp-2027/?utm_source=testingconferences" target="_blank">Registration is Open</a>
+
+- name: "SOFTECAsia 2027"
+  location: "Kuala Lumpur, Malaysia"
+  dates: "September 7-8, 2027"
+  url: "https://mstb.org/softecasia-2027/?utm_source=testingconferences"
+  status: "Announced"
+
+- name: "International Symposium on Software Testing and Analysis (ISSTA) 2027"
+  location: "Singapore"
+  dates: "September 7-10, 2027"
+  url: "https://conf.researchr.org/home/issta-2027?utm_source=testingconferences"
+  status: <a href="https://conf.researchr.org/track/issta-2027/issta-2027-research-papers?utm_source=testingconferences" target="_blank">CFP is Open</a> until January 8, 2027
+
+- name: "Testear.la 2027"
+  location: "Buenos Aires, Argentina"
+  dates: "September 9, 2027"
+  url: "https://www.testear.la/?utm_source=testingconferences"
+  status: "Announced"
+
 - name: TACON 2027
   location: Leipzig, Germany
   dates: "September 15-16, 2027"
   url: https://events.summit-community.de/event/tacon-2027/?utm_source=testingconferences
-  status: <a href="https://events.summit-community.de/event/tacon-2027/?utm_source=testingconferences" target="_blank">Blind Registration is Open</a> until April 18, 2027 | <a href="https://events.summit-community.de/event/tacon-2027/cfp/?utm_source=testingconferences" target="_blank">CFP is Open</a> until March 7, 2027
+  status: <a href="https://events.summit-community.de/event/tacon-2027/tickets/?utm_source=testingconferences" target="_blank">Blind Registration is Open</a> until April 18, 2027 | <a href="https://events.summit-community.de/event/tacon-2027/cfp/?utm_source=testingconferences" target="_blank">CFP is Open</a> until March 7, 2027
 
 - name: STARWEST 2027
   location: Anaheim, CA, USA and Online
@@ -171,7 +398,13 @@
   location: Brighton, UK
   dates: "September 30, 2027"
   url: https://www.ministryoftesting.com/motacon?utm_source=testingconferences
-  status: Registration is Open for Professional Members of the MoTaverse
+  status: <a href="https://www.ministryoftesting.com/motacon?utm_source=testingconferences" target="_blank">Registration is Open and Free for Eligible Members</a> | <a href="https://www.ministryoftesting.com/news/motacon-2027-call-for-contributions-is-open-with-the-help-of-boach?utm_source=testingconferences" target="_blank">CFP is Open</a> until February 28, 2027
+
+- name: "Tesena Fest 2027"
+  location: "Prague, Czech Republic"
+  dates: "October 6-7, 2027"
+  url: "https://www.tesena.com/en/tesena-fest-2027/a-189/?utm_source=testingconferences"
+  status: <a href="https://www.tesena.com/en/tesena-fest-2027/a-189/?utm_source=testingconferences#scroll_tickets" target="_blank">Registration is Open</a>
 
 - name: Pacific Northwest Software Quality Conference (PNSQC) 2027
   location: TBA
@@ -180,6 +413,12 @@
   twitter: PNSQC
   status: Announced
 
+- name: "HUSTEF 2027"
+  location: "Budapest, Hungary"
+  dates: "October 12-14, 2027"
+  url: "https://hustef.com/?utm_source=testingconferences"
+  status: <a href="https://hustef.com/call-for-proposals_27/?utm_source=testingconferences" target="_blank">CFP is Open</a> until February 24, 2027
+
 - name: QonfX London 2027
   location: London, UK
   dates: "October 14, 2027"
@@ -187,18 +426,66 @@
   twitter: The_Test_Tribe
   status: <a href="https://www.thetesttribe.com/qonfx/london/?utm_source=testingconferences&utm_medium=organic" target="_blank">Request Your Free Invite</a>
 
+- name: "Testing Talks Melbourne 2027"
+  location: "Melbourne, Australia"
+  dates: "October 14, 2027"
+  url: "https://www.testingtalks.com.au/upcoming-events/testing-talks-conference-2027-melbourne?utm_source=testingconferences"
+  status: <a href="https://www.trybooking.com/au/event/1688336?utm_source=testingconferences" target="_blank">Registration is Open</a>
+
+- name: "TestCon Europe 2027"
+  location: "Antwerp, Belgium"
+  dates: "October 19-22, 2027"
+  url: "https://testconeurope.eu/?utm_source=testingconferences"
+  status: <a href="https://testconeurope.eu/tickets-payment/?utm_source=testingconferences" target="_blank">Super Early Bird Registration is Open</a> until February 25, 2027 | <a href="https://testconeurope.eu/cfp/?utm_source=testingconferences" target="_blank">CFP is Open</a>
+
+- name: "QA&TEST Embedded 2027"
+  location: "Bilbao, Spain"
+  dates: "October 20-22, 2027"
+  url: "https://embedded.qatest.org/?lang=en&utm_source=testingconferences"
+  status: <a href="https://embedded.qatest.org/tickets/?lang=en&amp;utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a> until July 31, 2027 | <a href="https://embedded.qatest.org/?lang=en&amp;utm_source=testingconferences" target="_blank">CFP is Open</a> before April 15, 2027
+
+- name: "TestIstanbul 2027"
+  location: "Online"
+  dates: "October 21-22, 2027"
+  url: "https://testistanbul.org/?utm_source=testingconferences"
+  status: <a href="https://www.turkishtestingboard.org/en/register/testistanbul-2027-single-ticket/?utm_source=testingconferences" target="_blank">Early Bird Registration is Open</a> until December 23, 2026 | <a href="https://testistanbul.org/?utm_source=testingconferences" target="_blank">CFP is Open</a>
+
 - name: Testing Assembly
   location: Helsinki, Finland
   dates: "November 2-3, 2027"
   url: https://testingassembly.fistb.fi/?utm_source=testingconferences
   status: Preliminary dates announced
 
+- name: "TestWarez 2027"
+  location: "Łódź, Poland"
+  dates: "November 8-10, 2027"
+  url: "https://testwarez.pl/?utm_source=testingconferences"
+  status: "Announced"
+
 - name: QonfX Dallas 2027
   location: Dallas, TX, USA
   dates: "November 10, 2027"
   url: https://www.thetesttribe.com/qonfx/dallas/?utm_source=testingconferences&utm_medium=organic
   twitter: The_Test_Tribe
-  status: Registration opens soon
+  status: <a href="https://luma.com/qonfx-dallas?utm_source=testingconferences" target="_blank">Request Your Invite</a>
+
+- name: "Software-QS-Tag 2027"
+  location: "Frankfurt am Main, Germany"
+  dates: "November 18-19, 2027"
+  url: "https://www.qs-tag.de/?utm_source=testingconferences"
+  status: "Announced"
+
+- name: "Agile Testing Days 2027"
+  location: "Potsdam, Germany and Online"
+  dates: "November 22-25, 2027"
+  url: "https://agiletestingdays.com/?utm_source=testingconferences"
+  status: <a href="https://agiletestingdays.com/?utm_source=testingconferences#tickets-and-pricing" target="_blank">Super Early Bird Pricing is Open</a> until January 16, 2027
+
+- name: "DSTB Conference 2027"
+  location: "Copenhagen, Denmark"
+  dates: "October 2027 TBA"
+  url: "https://www.dstb.dk/?utm_source=testingconferences"
+  status: "Planned at DGI Byen in October; exact dates TBA"
 
 - name: TestGuild IRL New York 2027
   location: New York, NY, USA
@@ -211,3 +498,57 @@
   dates: "2027 TBA"
   url: https://testguild.com/meetup?utm_source=testingconferences
   twitter: testguilds
+
+- name: "Testing United 2027"
+  location: "Vienna, Austria"
+  dates: "Autumn 2027 TBA"
+  url: "https://www.testingunited.com/?utm_source=testingconferences"
+  status: Announced
+
+- name: "Tokyo Test Fest 2027"
+  location: "TBA"
+  dates: "2027 TBA"
+  url: "https://tokyotestfest.com/en/?utm_source=testingconferences"
+  status: Announced
+
+- name: "AutomationSTAR 2027"
+  location: "TBA"
+  dates: "2027 TBA"
+  url: "https://automation.eurostarsoftwaretesting.com/?utm_source=testingconferences"
+  status: Announced
+
+- name: "Quality Sense Conf 2027"
+  location: "Uruguay"
+  dates: "2027 TBA"
+  url: "https://qualitysenseconf.com/?utm_source=testingconferences"
+  status: Announced
+
+- name: "CITCON Europe 2027"
+  location: "Europe"
+  dates: "2027 TBA"
+  url: "https://citconf.com/europe2027/?utm_source=testingconferences"
+  status: "Announced"
+
+- name: "Test Dive Conference 2027"
+  location: "TBA"
+  dates: "2027 TBA"
+  url: "https://testdive.pl/?utm_source=testingconferences"
+  status: Announced
+
+- name: "SAC-SVT 2027 - Software Verification and Testing Track"
+  location: "Gwangju, South Korea"
+  dates: "2027 TBA"
+  url: "https://sac-svt.github.io/sac-svt-2027/?utm_source=testingconferences"
+  status: <a href="https://www.sigapp.org/sac/sac2027/registration.php?utm_source=testingconferences" target="_blank">Registration is Open</a>
+
+- name: "International Workshop on Combinatorial Testing (IWCT) 2027"
+  location: "San Sebastian, Spain"
+  dates: "2027 TBA"
+  url: "https://conf.researchr.org/home/icst-2027/iwct-2027?utm_source=testingconferences"
+  status: <a href="https://conf.researchr.org/home/icst-2027/iwct-2027?utm_source=testingconferences" target="_blank">CFP is Open</a> until February 4, 2027
+
+- name: "International Workshop on Load Testing and Benchmarking of Software Systems (LTB) 2027"
+  location: "Gothenburg, Sweden"
+  dates: "2027 TBA"
+  url: "https://icpe2027.spec.org/workshops/?utm_source=testingconferences"
+  status: <a href="https://ltb2027.github.io/?utm_source=testingconferences#dates" target="_blank">Paper CFP is Open</a> until February 1, 2027
