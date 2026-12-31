@@ -1,11 +1,7 @@
-# Software Testing Conferences Newsletter — December 2026–February 2027
+# Software Testing Conferences Newsletter — January 2027–March 2027
 
-**Suggested subject:** Your testing conference calendar: January–February 2027
-**Suggested preheader:** 15 upcoming discounts and 22 CFP listings, plus a three-month conference calendar.
-
-## December 2026
-
-No upcoming events remain in the December 2026 calendar as of December 30.
+**Suggested subject:** Your testing conference calendar: January–March 2027
+**Suggested preheader:** 14 upcoming discounts and 21 CFP listings, plus a three-month conference calendar.
 
 ## January 2027
 
@@ -25,6 +21,7 @@ No upcoming events remain in the December 2026 calendar as of December 30.
 
 **Location:** Portland, OR, USA and Online
 **Dates:** January 28, 2027
+**Status:** [Registration is Open and Free](<https://meetinghand.com/e/pnsqc27-quality-jam/welcome?utm_source=testingconferences>)
 
 ### [SoCraTes Conference Switzerland 2027](<https://socrates-ch.org/?utm_source=testingconferences>)
 
@@ -44,19 +41,86 @@ No upcoming events remain in the December 2026 calendar as of December 30.
 
 **Location:** Pune, India
 **Dates:** February 10, 2027
-**Status:** [Request an Invite](<https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027?utm_source=testingconferences>)
+**Status:** [Registration is Open](<https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027?utm_source=testingconferences>)
 
 ### [StackConnect World Tour: Delhi 2027](<https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027?utm_source=testingconferences>)
 
 **Location:** New Delhi, India
 **Dates:** February 11, 2027
-**Status:** [Request an Invite](<https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027?utm_source=testingconferences>)
+**Status:** [Registration is Open](<https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027?utm_source=testingconferences>)
 
 ### [StackConnect World Tour: Bengaluru 2027](<https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027?utm_source=testingconferences>)
 
 **Location:** Bengaluru, India
 **Dates:** February 24, 2027
-**Status:** [Request an Invite](<https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027?utm_source=testingconferences>)
+**Status:** [Registration is Open](<https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027?utm_source=testingconferences>)
+
+## March 2027
+
+### [QA Financial Agentic Risk Forum Singapore 2027](<https://qafinancial.zohobackstage.eu/QAFinancialAgenticRiskForumSingapore2027?utm_source=testingconferences>)
+
+**Location:** Singapore
+**Dates:** March 3, 2027
+**Status:** [Registration is Open](<https://qafinancial.zohobackstage.eu/QAFinancialAgenticRiskForumSingapore2027?utm_source=testingconferences>)
+
+### [Software Quality Summit Austin 2027](<https://www.testingmind.com/event/software-quality-summit-austin/?utm_source=testingconferences>)
+
+**Location:** Austin, TX, USA
+**Dates:** March 3, 2027
+**Status:** [Super Early Bird Registration is Open](<https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/?utm_source=testingconferences>) until January 3, 2027
+
+### [Test Automation Days 2027](<https://www.testautomationdays.com/?utm_source=testingconferences>)
+
+**Location:** Hilversum, the Netherlands
+**Dates:** March 3-4, 2027
+**Status:** [Registration is Open](<https://www.testautomationdays.com/registration/?utm_source=testingconferences>)
+
+### [QonfX San Francisco 2027](<https://www.thetesttribe.com/qonfx/san-francisco/?utm_source=testingconferences&utm_medium=organic>)
+
+**Location:** Palo Alto, CA, USA
+**Dates:** March 4, 2027
+**Status:** [Request Your Free Invite](<https://www.thetesttribe.com/qonfx/san-francisco/?utm_source=testingconferences&utm_medium=organic>)
+
+### [RoboCon 2027 Helsinki](<https://www.robocon.io/?utm_source=testingconferences>)
+
+**Location:** Helsinki, Finland
+**Dates:** March 8-12, 2027
+**Status:** [Registration is Open](<https://www.robocon.io/tickets?utm_source=testingconferences>)
+
+### [Testing Peers Conference 2027](<https://testingpeerscon.com/?utm_source=testingconferences>)
+
+**Location:** Nottingham, UK
+**Dates:** March 11, 2027
+**Status:** [Registration is Open](<https://testingpeerscon.com/attend/?utm_source=testingconferences>)
+
+### [The Agentic Risk Forum - Toronto 2027](<https://qafinancial.zohobackstage.eu/QAFinancialForumToronto2027#/?affl=softwaretesting&lang=en>)
+
+**Location:** Toronto, Canada
+**Dates:** March 17, 2027
+**Status:** [Registration is Open](<https://qafinancial.zohobackstage.eu/QAFinancialForumToronto2027?utm_source=testingconferences#/?affl=softwaretesting&lang=en>)
+
+### [JaSST'27 Tokyo](<https://jasst.jp/tokyo/27-about/?utm_source=testingconferences>)
+
+**Location:** Tokyo, Japan and Online
+**Dates:** March 18-19, 2027
+
+### [BCS Software Testing Conference: Quality, Innovation and Inclusion 2027](<https://www.bcs.org/events-calendar/2027/march/hybrid-different-perspectives-stronger-futures-quality-innovation-and-inclusion?utm_source=testingconferences>)
+
+**Location:** London, UK and Online
+**Dates:** March 19, 2027
+**Status:** [Registration is Open](<https://www.eventbrite.co.uk/e/different-perspectives-stronger-futures-quality-innovation-and-inclusion-tickets-2005636063456?utm_source=testingconferences>)
+
+### [ParisTestConf 2027](<https://paristestconf.com/?utm_source=testingconferences>)
+
+**Location:** Paris, France
+**Dates:** March 23, 2027
+**Status:** [Registration is Open](<https://www.helloasso.com/associations/association-francaise-de-la-qualite-et-du-test/evenements/paristestconf-2027>)
+
+### [TestMass 2027](<https://www.testmass.org/?utm_source=testingconferences>)
+
+**Location:** Odijk, the Netherlands
+**Dates:** March 30, 2027
+**Status:** [Registration is Open](<https://www.testmass.org/event-details/testmass-2027-testen-zonder-drempels?utm_source=testingconferences>) until March 23, 2027
 
 ## Upcoming discounts
 
@@ -71,12 +135,6 @@ No upcoming events remain in the December 2026 calendar as of December 30.
 **Location:** Toronto, Canada
 **Dates:** April 8, 2027
 **Status:** [Super Early Bird Registration is Open](<https://www.testingmind.com/event/software-quality-summit-toronto/registration/?utm_source=testingconferences>) until February 8, 2027 | [Year-round CFP is Open for Software Quality Summits](<https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences>)
-
-### [TAPOST NEXT 2027](<https://www.tapost.org/?utm_source=testingconferences>)
-
-**Location:** Riga, Latvia
-**Dates:** April 8, 2027
-**Status:** [Early Bird Registration is Open](<https://www.tapost.org/?utm_source=testingconferences#register>) until December 31, 2026
 
 ### [Software Quality Summit Denver 2027](<https://www.testingmind.com/event/software-quality-summit-denver/?utm_source=testingconferences>)
 
@@ -114,17 +172,11 @@ No upcoming events remain in the December 2026 calendar as of December 30.
 **Dates:** April 26-27, 2027
 **Status:** [Early Bird Registration is Open](<https://conf.researchr.org/attending/ast-2027/registration?utm_source=testingconferences>) until February 17, 2027
 
-### [EuroSTAR 2027 Software Testing Conference](<https://conference.eurostarsoftwaretesting.com/?utm_source=testingconferences>)
+### [German Testing Day 2027](<https://www.germantestingday.info/de?utm_source=testingconferences>)
 
-**Location:** Copenhagen, Denmark
-**Dates:** May 11-14, 2027
-**Status:** [Super Early Bird Registration is Open](<https://conference.eurostarsoftwaretesting.com/tickets/?utm_source=testingconferences>) until December 31, 2026
-
-### [Test Coast 2027](<https://testcoast.se/?utm_source=testingconferences>)
-
-**Location:** Gothenburg, Sweden
-**Dates:** May 19-20, 2027
-**Status:** [Early Bird Registration is Open](<https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences>) until December 31, 2026
+**Location:** Frankfurt am Main, Germany
+**Dates:** May 12-13, 2027
+**Status:** [Early Bird Registration is Open](<https://tickets.heise-conferences.de/GTD2027/?utm_source=testingconferences>) until April 9, 2027
 
 ### [expo:QA 27](<https://expoqa.com/?utm_source=testingconferences>)
 
@@ -137,6 +189,12 @@ No upcoming events remain in the December 2026 calendar as of December 30.
 **Location:** Leipzig, Germany
 **Dates:** September 15-16, 2027
 **Status:** [Blind Registration is Open](<https://events.summit-community.de/event/tacon-2027/tickets/?utm_source=testingconferences>) until April 18, 2027 | [CFP is Open](<https://events.summit-community.de/event/tacon-2027/cfp/?utm_source=testingconferences>) until March 7, 2027
+
+### [TestCon Europe 2027](<https://testconeurope.eu/?utm_source=testingconferences>)
+
+**Location:** Antwerp, Belgium
+**Dates:** October 19-22, 2027
+**Status:** [Super Early Bird Registration is Open](<https://testconeurope.eu/tickets-payment/?utm_source=testingconferences>) | [CFP is Open](<https://testconeurope.eu/?utm_source=testingconferences>)
 
 ### [QA&TEST Embedded 2027](<https://embedded.qatest.org/?lang=en&utm_source=testingconferences>)
 
@@ -206,12 +264,6 @@ No upcoming events remain in the December 2026 calendar as of December 30.
 **Dates:** May 19-20, 2027
 **Status:** [CFP is Open](<https://gamequality.org/qualicon/call-for-submissions/?utm_source=testingconferences>) until January 29, 2027
 
-### [Nordic Tech Days 2027](<https://nordictechdays.com/?utm_source=testingconferences>)
-
-**Location:** Tallinn, Estonia
-**Dates:** June 2-3, 2027
-**Status:** [Registration is Open](<https://fienta.com/nordic-testing-days-189751?utm_source=testingconferences>) | [CFP is Open](<https://sessionize.com/ntd-2027?utm_source=testingconferences>) until December 31, 2026
-
 ### [Journée Française des Tests Logiciels (JFTL) 2027](<https://cftl.fr/actualites/jftl/?utm_source=testingconferences>)
 
 **Location:** Montrouge, France
@@ -270,7 +322,7 @@ No upcoming events remain in the December 2026 calendar as of December 30.
 
 **Location:** Antwerp, Belgium
 **Dates:** October 19-22, 2027
-**Status:** [CFP is Open](<https://testconeurope.eu/?utm_source=testingconferences>)
+**Status:** [Super Early Bird Registration is Open](<https://testconeurope.eu/tickets-payment/?utm_source=testingconferences>) | [CFP is Open](<https://testconeurope.eu/?utm_source=testingconferences>)
 
 ### [QA&TEST Embedded 2027](<https://embedded.qatest.org/?lang=en&utm_source=testingconferences>)
 

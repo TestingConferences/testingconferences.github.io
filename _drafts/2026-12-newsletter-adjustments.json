@@ -1,128 +1,160 @@
 {
-  "catalog_commit": "ebb1c57",
-  "intended_send_date": "2026-12-30",
-  "source_checks_performed": "2026-12-28",
-  "adjustments": [
-    {
-      "name": "PNSQC Quality Jam 2027",
-      "fields": {
-        "status": ""
-      },
-      "reason": "Date and location confirmed by the official PNSQC newsletter; free/open registration could not be verified."
-    },
+  "catalog_base": "ebb1c57",
+  "prepared_on": "2026-12-31",
+  "calendar_start": "2027-01",
+  "calendar_end": "2027-03",
+  "effective_selection_cutoff": "2027-01-01",
+  "intended_send_date": null,
+  "source_updates": [
     {
       "name": "StackConnect World Tour: Pune 2027",
       "fields": {
-        "status": "<a href=\"https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027?utm_source=testingconferences\">Request an Invite</a>"
+        "status": "<a href=\"https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027?utm_source=testingconferences\" target=\"_blank\">Registration is Open</a>"
       },
-      "reason": "Official RSVP form exists; free admission unverified. The Noida URL now describes the Delhi edition in New Delhi."
+      "evidence_urls": [
+        "https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027"
+      ],
+      "reason": "Official HTML visible hero gives date and RSVP form. No Free claim in visible public text; remove unsupported Free."
     },
     {
       "name": "StackConnect World Tour: Noida 2027",
       "fields": {
-        "status": "<a href=\"https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027?utm_source=testingconferences\">Request an Invite</a>",
+        "status": "<a href=\"https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027?utm_source=testingconferences\" target=\"_blank\">Registration is Open</a>",
         "name": "StackConnect World Tour: Delhi 2027",
         "location": "New Delhi, India"
       },
-      "reason": "Official RSVP form exists; free admission unverified. The Noida URL now describes the Delhi edition in New Delhi."
+      "evidence_urls": [
+        "https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027"
+      ],
+      "reason": "Official HTML visible hero gives date and RSVP form. No Free claim in visible public text; remove unsupported Free. Official title says Delhi Edition; venue Crowne Plaza in Mayur Vihar New Delhi; URL still contains noida."
     },
     {
       "name": "StackConnect World Tour: Bengaluru 2027",
       "fields": {
-        "status": "<a href=\"https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027?utm_source=testingconferences\">Request an Invite</a>"
+        "status": "<a href=\"https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027?utm_source=testingconferences\" target=\"_blank\">Registration is Open</a>"
       },
-      "reason": "Official RSVP form exists; free admission unverified. The Noida URL now describes the Delhi edition in New Delhi."
+      "evidence_urls": [
+        "https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027"
+      ],
+      "reason": "Official HTML visible hero gives date and RSVP form. No Free claim in visible public text; remove unsupported Free."
     },
     {
       "name": "Testing Peers Conference 2027",
       "fields": {
-        "status": ""
+        "status": "<a href=\"https://testingpeerscon.com/attend/?utm_source=testingconferences\" target=\"_blank\">Registration is Open</a>"
       },
-      "reason": "Official offer says until December without an exact cutoff day; withheld as ambiguous."
-    },
-    {
-      "name": "Swiss Testing Day 2027",
-      "fields": {
-        "status": ""
-      },
-      "reason": "Ticket offer and deadline could not be verified on the accessible official page."
-    },
-    {
-      "name": "German Testing Day 2027",
-      "fields": {
-        "status": ""
-      },
-      "reason": "Ticket page and event calendar conflict on event dates; withheld pending resolution."
-    },
-    {
-      "name": "Istanbul Software Testing Conference 2027",
-      "fields": {
-        "status": ""
-      },
-      "reason": "Ticket page requires verification; advertised offer and deadline could not be confirmed."
-    },
-    {
-      "name": "Live2Test 2027",
-      "fields": {
-        "status": ""
-      },
-      "reason": "Offer confirmed, but June 1–2 event dates could not be independently verified."
-    },
-    {
-      "name": "TestCon Europe 2027",
-      "fields": {
-        "status": "<a href=\"https://testconeurope.eu/?utm_source=testingconferences\">CFP is Open</a>"
-      },
-      "reason": "2027 CFP confirmed on homepage; dedicated CFP page retains 2026 text. Discount cutoff omits its year, so discount withheld."
+      "evidence_urls": [
+        "https://testingpeerscon.com/attend/",
+        "https://www.eventbrite.co.uk/e/peerscon-testing-peers-conference-27-tickets-1984058432180"
+      ],
+      "reason": "March11 Nottingham confirmed. Homepage says earlybird Until December, standard From January; exact tier unavailable in Eventbrite text. Generic Registration is Open avoids imminent stale/ambiguous earlybird claim."
     },
     {
       "name": "Agile Testing Days 2027",
       "fields": {
         "status": "<a href=\"https://agiletestingdays.com/?utm_source=testingconferences#tickets-and-pricing\">40% discount is available for in-person passes</a> until January 16, 2027"
       },
-      "reason": "Official 40% offer confirmed. Online pass is coming soon, so the draft limits the offer to in-person passes. The source names this the End of Year Special; the draft uses plain discount wording so the date parser does not mistake that name for an ambiguous deadline."
+      "reason": "Official 40% offer confirmed. Online pass is coming soon, so the draft limits the offer to in-person passes. The source names this the End of Year Special; the draft uses plain discount wording so the date parser does not mistake that name for an ambiguous deadline.",
+      "evidence_urls": [
+        "https://agiletestingdays.com/?utm_source=testingconferences"
+      ]
     },
     {
       "name": "International Symposium on Software Testing and Analysis (ISSTA) 2027",
       "fields": {
         "status": "<a href=\"https://conf.researchr.org/track/issta-2027/issta-2027-research-papers?utm_source=testingconferences\">Research CFP is Open</a>: mandatory abstracts due January 8, 2027 and full papers due January 11, 2027 (AoE)"
       },
-      "reason": "January 8 is the mandatory abstract deadline, not the full-paper deadline."
+      "reason": "January 8 is the mandatory abstract deadline, not the full-paper deadline.",
+      "evidence_urls": [
+        "https://conf.researchr.org/home/issta-2027?utm_source=testingconferences"
+      ]
     },
     {
       "name": "MoTaCon 2027",
       "fields": {
         "dates": "September 29-30, 2027"
       },
-      "reason": "Official event lists workshops September 29 and talks September 30."
+      "reason": "Official event lists workshops September 29 and talks September 30.",
+      "evidence_urls": [
+        "https://www.ministryoftesting.com/motacon?utm_source=testingconferences"
+      ]
     },
     {
       "name": "Software Quality Summit Toronto 2027",
       "fields": {
         "status": "<a href=\"https://www.testingmind.com/event/software-quality-summit-toronto/registration/?utm_source=testingconferences\" target=\"_blank\">Super Early Bird Registration is Open</a> until February 8, 2027 | <a href=\"https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences\" target=\"_blank\">Year-round CFP is Open for Software Quality Summits</a>"
       },
-      "reason": "Organizer accepts proposals year-round for the series; submissions are matched to cities, with no guaranteed city-specific slots."
+      "reason": "The official year-round call covers the summit series; proposals are matched to cities.",
+      "evidence_urls": [
+        "https://www.testingmind.com/event/paper-submission/"
+      ]
     },
     {
       "name": "Software Quality Summit Denver 2027",
       "fields": {
         "status": "<a href=\"https://www.testingmind.com/event/software-quality-summit-denver/registration/?utm_source=testingconferences\" target=\"_blank\">Super Early Bird Registration is Open</a> until February 15, 2027 | <a href=\"https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences\" target=\"_blank\">Year-round CFP is Open for Software Quality Summits</a>"
       },
-      "reason": "Organizer accepts proposals year-round for the series; submissions are matched to cities, with no guaranteed city-specific slots."
+      "reason": "The official year-round call covers the summit series; proposals are matched to cities.",
+      "evidence_urls": [
+        "https://www.testingmind.com/event/paper-submission/"
+      ]
     },
     {
       "name": "Software Quality Summit Johannesburg 2027",
       "fields": {
         "status": "<a href=\"https://www.testingmind.com/event/software-quality-summit-johannesburg/registration/?utm_source=testingconferences\" target=\"_blank\">Super Early Bird Registration is Open</a> until February 15, 2027 | <a href=\"https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences\" target=\"_blank\">Year-round CFP is Open for Software Quality Summits</a>"
       },
-      "reason": "Organizer accepts proposals year-round for the series; submissions are matched to cities, with no guaranteed city-specific slots."
+      "reason": "The official year-round call covers the summit series; proposals are matched to cities.",
+      "evidence_urls": [
+        "https://www.testingmind.com/event/paper-submission/"
+      ]
     },
     {
       "name": "Software Quality Summit Salt Lake City 2027",
       "fields": {
         "status": "<a href=\"https://www.testingmind.com/event/software-quality-summit-salt-lake/registration/?utm_source=testingconferences\" target=\"_blank\">Super Early Bird Registration is Open</a> until February 21, 2027 | <a href=\"https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences\" target=\"_blank\">Year-round CFP is Open for Software Quality Summits</a>"
       },
-      "reason": "Organizer accepts proposals year-round for the series; submissions are matched to cities, with no guaranteed city-specific slots."
+      "reason": "The official year-round call covers the summit series; proposals are matched to cities.",
+      "evidence_urls": [
+        "https://www.testingmind.com/event/paper-submission/"
+      ]
+    },
+    {
+      "name": "TestCon Europe 2027",
+      "fields": {
+        "status": "<a href=\"https://testconeurope.eu/tickets-payment/?utm_source=testingconferences\" target=\"_blank\">Super Early Bird Registration is Open</a> | <a href=\"https://testconeurope.eu/?utm_source=testingconferences\" target=\"_blank\">CFP is Open</a>"
+      },
+      "reason": "Current page confirms an active Super Early Bird offer, but February 25 lacks a year, so omit the deadline. Homepage confirms the 2027 CFP; dedicated CFP page has stale 2026 text.",
+      "evidence_urls": [
+        "https://testconeurope.eu/tickets-payment/",
+        "https://testconeurope.eu/"
+      ]
+    },
+    {
+      "name": "TestIstanbul 2027",
+      "fields": {
+        "status": "<a href=\"https://testistanbul.org/?utm_source=testingconferences\" target=\"_blank\">CFP is Open</a>"
+      },
+      "reason": "Removed the expired December 23, 2026 early-bird clause. The official site still confirms the CFP; no replacement registration tier is inferred.",
+      "evidence_urls": [
+        "https://testistanbul.org/"
+      ]
+    }
+  ],
+  "adjustments": [
+    {
+      "name": "Istanbul Software Testing Conference 2027",
+      "fields": {
+        "status": ""
+      },
+      "reason": "Official ticket page requires verification; the current discount and deadline could not be confirmed."
+    },
+    {
+      "name": "Live2Test 2027",
+      "fields": {
+        "status": ""
+      },
+      "reason": "Official discount and speaker call are visible, but the catalog event dates could not be independently confirmed; withhold both listings pending review."
     }
   ]
 }

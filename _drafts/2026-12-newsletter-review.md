@@ -1,15 +1,11 @@
-# Newsletter review — as of 2026-12-30
+# Newsletter review — January–March 2027
 
-Selection cutoff: December 30, 2026. Official sources were checked December 28; availability on the intended send date still requires the maintainer’s review. No messages were sent or scheduled.
+Calendar sources were checked December 31, 2026. Offer expiry is filtered against January 1, 2027, the start of this calendar window. This is not a claim of a January 1 live check. No send date is scheduled; nothing was sent or test-sent.
 
 - [ ] Verify conference details and links against official sources.
 - [ ] Manually review desktop, mobile and plain text, and complete provider testing before sending.
 
 ## Selected conferences
-
-### December 2026 (0)
-
-None.
 
 ### January 2027 (4)
 
@@ -24,6 +20,20 @@ None.
 - [StackConnect World Tour: Pune 2027](<https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027?utm_source=testingconferences>) — February 10, 2027; Pune, India
 - [StackConnect World Tour: Delhi 2027](<https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027?utm_source=testingconferences>) — February 11, 2027; New Delhi, India
 - [StackConnect World Tour: Bengaluru 2027](<https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027?utm_source=testingconferences>) — February 24, 2027; Bengaluru, India
+
+### March 2027 (11)
+
+- [QA Financial Agentic Risk Forum Singapore 2027](<https://qafinancial.zohobackstage.eu/QAFinancialAgenticRiskForumSingapore2027?utm_source=testingconferences>) — March 3, 2027; Singapore
+- [Software Quality Summit Austin 2027](<https://www.testingmind.com/event/software-quality-summit-austin/?utm_source=testingconferences>) — March 3, 2027; Austin, TX, USA
+- [Test Automation Days 2027](<https://www.testautomationdays.com/?utm_source=testingconferences>) — March 3-4, 2027; Hilversum, the Netherlands
+- [QonfX San Francisco 2027](<https://www.thetesttribe.com/qonfx/san-francisco/?utm_source=testingconferences&utm_medium=organic>) — March 4, 2027; Palo Alto, CA, USA
+- [RoboCon 2027 Helsinki](<https://www.robocon.io/?utm_source=testingconferences>) — March 8-12, 2027; Helsinki, Finland
+- [Testing Peers Conference 2027](<https://testingpeerscon.com/?utm_source=testingconferences>) — March 11, 2027; Nottingham, UK
+- [The Agentic Risk Forum - Toronto 2027](<https://qafinancial.zohobackstage.eu/QAFinancialForumToronto2027#/?affl=softwaretesting&lang=en>) — March 17, 2027; Toronto, Canada
+- [JaSST'27 Tokyo](<https://jasst.jp/tokyo/27-about/?utm_source=testingconferences>) — March 18-19, 2027; Tokyo, Japan and Online
+- [BCS Software Testing Conference: Quality, Innovation and Inclusion 2027](<https://www.bcs.org/events-calendar/2027/march/hybrid-different-perspectives-stronger-futures-quality-innovation-and-inclusion?utm_source=testingconferences>) — March 19, 2027; London, UK and Online
+- [ParisTestConf 2027](<https://paristestconf.com/?utm_source=testingconferences>) — March 23, 2027; Paris, France
+- [TestMass 2027](<https://www.testmass.org/?utm_source=testingconferences>) — March 30, 2027; Odijk, the Netherlands
 
 ## Completed events excluded
 
@@ -44,111 +54,122 @@ None.
 - Testing United 2027 — `Autumn 2027 TBA` — [Source](<https://www.testingunited.com/?utm_source=testingconferences>) (excluded pending verification)
 - Tokyo Test Fest 2027 — `2027 TBA` — [Source](<https://tokyotestfest.com/en/?utm_source=testingconferences>) (excluded pending verification)
 
-## Expired promotions withheld
+## Promotions ending before the January window — withheld
 
-- [TestIstanbul 2027](<https://testistanbul.org/?utm_source=testingconferences>) — [Early Bird Registration is Open](<https://www.turkishtestingboard.org/en/register/testistanbul-2027-single-ticket/?utm_source=testingconferences>) until December 23, 2026 (expired; omitted)
+- [Swiss Testing Day 2027](<https://swisstestingday.ch/?utm_source=testingconferences>) — [Early Bird Registration is Open](<https://swisstestingday.ch/tickets/?utm_source=testingconferences>) until December 31, 2026 (expired; omitted)
+- [TAPOST NEXT 2027](<https://www.tapost.org/?utm_source=testingconferences>) — [Early Bird Registration is Open](<https://www.tapost.org/?utm_source=testingconferences#register>) until December 31, 2026 (expired; omitted)
+- [EuroSTAR 2027 Software Testing Conference](<https://conference.eurostarsoftwaretesting.com/?utm_source=testingconferences>) — [Super Early Bird Registration is Open](<https://conference.eurostarsoftwaretesting.com/tickets/?utm_source=testingconferences>) until December 31, 2026 (expired; omitted)
+- [Test Coast 2027](<https://testcoast.se/?utm_source=testingconferences>) — [Early Bird Registration is Open](<https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences>) until December 31, 2026 (expired; omitted)
+- [Nordic Tech Days 2027](<https://nordictechdays.com/?utm_source=testingconferences>) — [CFP is Open](<https://sessionize.com/ntd-2027?utm_source=testingconferences>) until December 31, 2026 (expired; omitted)
 
 ## Ambiguous promotion deadlines
 
 None.
 
-## Newsletter-specific source adjustments
+## Source corrections
 
-These adjustments apply to this draft only. The website catalog is unchanged.
-The machine-readable record is `2026-12-newsletter-adjustments.json`.
+- **StackConnect World Tour: Pune 2027**: Official HTML visible hero gives date and RSVP form. No Free claim in visible public text; remove unsupported Free. [Source 1](https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027)
+- **StackConnect World Tour: Noida 2027**: Official HTML visible hero gives date and RSVP form. No Free claim in visible public text; remove unsupported Free. Official title says Delhi Edition; venue Crowne Plaza in Mayur Vihar New Delhi; URL still contains noida. [Source 1](https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027)
+- **StackConnect World Tour: Bengaluru 2027**: Official HTML visible hero gives date and RSVP form. No Free claim in visible public text; remove unsupported Free. [Source 1](https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027)
+- **Testing Peers Conference 2027**: March11 Nottingham confirmed. Homepage says earlybird Until December, standard From January; exact tier unavailable in Eventbrite text. Generic Registration is Open avoids imminent stale/ambiguous earlybird claim. [Source 1](https://testingpeerscon.com/attend/), [Source 2](https://www.eventbrite.co.uk/e/peerscon-testing-peers-conference-27-tickets-1984058432180)
+- **Agile Testing Days 2027**: Official 40% offer confirmed. Online pass is coming soon, so the draft limits the offer to in-person passes. The source names this the End of Year Special; the draft uses plain discount wording so the date parser does not mistake that name for an ambiguous deadline. [Source 1](https://agiletestingdays.com/?utm_source=testingconferences)
+- **International Symposium on Software Testing and Analysis (ISSTA) 2027**: January 8 is the mandatory abstract deadline, not the full-paper deadline. [Source 1](https://conf.researchr.org/home/issta-2027?utm_source=testingconferences)
+- **MoTaCon 2027**: Official event lists workshops September 29 and talks September 30. [Source 1](https://www.ministryoftesting.com/motacon?utm_source=testingconferences)
+- **Software Quality Summit Toronto 2027**: The official year-round call covers the summit series; proposals are matched to cities. [Source 1](https://www.testingmind.com/event/paper-submission/)
+- **Software Quality Summit Denver 2027**: The official year-round call covers the summit series; proposals are matched to cities. [Source 1](https://www.testingmind.com/event/paper-submission/)
+- **Software Quality Summit Johannesburg 2027**: The official year-round call covers the summit series; proposals are matched to cities. [Source 1](https://www.testingmind.com/event/paper-submission/)
+- **Software Quality Summit Salt Lake City 2027**: The official year-round call covers the summit series; proposals are matched to cities. [Source 1](https://www.testingmind.com/event/paper-submission/)
+- **TestCon Europe 2027**: Current page confirms an active Super Early Bird offer, but February 25 lacks a year, so omit the deadline. Homepage confirms the 2027 CFP; dedicated CFP page has stale 2026 text. [Source 1](https://testconeurope.eu/tickets-payment/), [Source 2](https://testconeurope.eu/)
+- **TestIstanbul 2027**: Removed the expired December 23, 2026 early-bird clause. The official site still confirms the CFP; no replacement registration tier is inferred. [Source 1](https://testistanbul.org/)
 
-- **PNSQC Quality Jam 2027**: Date and location confirmed by the official PNSQC newsletter; free/open registration could not be verified.
-- **StackConnect World Tour: Pune 2027**: Official RSVP form exists; free admission unverified. The Noida URL now describes the Delhi edition in New Delhi.
-- **StackConnect World Tour: Noida 2027**: Official RSVP form exists; free admission unverified. The Noida URL now describes the Delhi edition in New Delhi.
-- **StackConnect World Tour: Bengaluru 2027**: Official RSVP form exists; free admission unverified. The Noida URL now describes the Delhi edition in New Delhi.
-- **Testing Peers Conference 2027**: Official offer says until December without an exact cutoff day; withheld as ambiguous.
-- **Swiss Testing Day 2027**: Ticket offer and deadline could not be verified on the accessible official page.
-- **German Testing Day 2027**: Ticket page and event calendar conflict on event dates; withheld pending resolution.
-- **Istanbul Software Testing Conference 2027**: Ticket page requires verification; advertised offer and deadline could not be confirmed.
-- **Live2Test 2027**: Offer confirmed, but June 1–2 event dates could not be independently verified.
-- **TestCon Europe 2027**: 2027 CFP confirmed on homepage; dedicated CFP page retains 2026 text. Discount cutoff omits its year, so discount withheld.
-- **Agile Testing Days 2027**: Official 40% offer confirmed. Online pass is coming soon, so the draft limits the offer to in-person passes. Explicit discount wording ensures selection by the existing generator.
-- **International Symposium on Software Testing and Analysis (ISSTA) 2027**: January 8 is the mandatory abstract deadline, not the full-paper deadline.
-- **MoTaCon 2027**: Official event lists workshops September 29 and talks September 30.
-- **Software Quality Summit Toronto 2027**: Organizer accepts proposals year-round for the series; submissions are matched to cities, with no guaranteed city-specific slots.
-- **Software Quality Summit Denver 2027**: Organizer accepts proposals year-round for the series; submissions are matched to cities, with no guaranteed city-specific slots.
-- **Software Quality Summit Johannesburg 2027**: Organizer accepts proposals year-round for the series; submissions are matched to cities, with no guaranteed city-specific slots.
-- **Software Quality Summit Salt Lake City 2027**: Organizer accepts proposals year-round for the series; submissions are matched to cities, with no guaranteed city-specific slots.
+## Newsletter-only exclusions and review gaps
 
-The generator does not recognize the catalog's “40% End of Year Special” as a
-discount and mistakes “End of Year” for an ambiguous deadline. This draft includes the verified offer
-through its documented adjustment; no selection-code or eligibility-rule change
-was made. Unparseable event dates remain excluded. Events already archived from
-`current.yml` do not appear in the generated “completed events excluded” section.
+- **Istanbul Software Testing Conference 2027**: Official ticket page requires verification; the current discount and deadline could not be confirmed.
+- **Live2Test 2027**: Official discount and speaker call are visible, but the catalog event dates could not be independently confirmed; withhold both listings pending review.
+- TAPOST NEXT, EuroSTAR, and Test Coast still advertised offers through December 31 at the check. They are omitted because those offers end before the January window; they were not described as already expired on December 31.
+- Nordic Tech Days CFP closes December 31 at 23:59 UTC+02 (13:59 Pacific). It is omitted from the January window.
+- Swiss Testing Day's ticket offer could not be read, and its catalog deadline also falls before this window.
+- HUSTEF's CFP was verified December 28; a verification challenge blocked the December 31 recheck. The February 24 deadline is retained with this review gap recorded here.
+- German Testing Day's main event page and structured ticket calendar agree on May 12–13. The ticket page's prose says May 12–15; use the main event dates and retain the verified April 9 early-bird offer.
+- TestCon Europe's current Super Early Bird offer is visible, but its February 25 cutoff omits the year. The draft retains the active offer and omits the ambiguous deadline.
+- PNSQC's official homepage confirms free registration for Quality Jam. The previous draft's withheld free/open status is restored.
+- No new conferences were added. The separately discovered January 29 PNSQC workshop is recorded in the research notes but is outside this status refresh.
+- No checkout or booking transactions were performed. Statuses describe advertised availability, not guaranteed remaining inventory.
 
-## Official sources checked December 28
+## Calendar source checks — December 31
 
-Calendar facts and status:
-
-| Event | Source and result |
+| Event | Status check and official source |
 | --- | --- |
-| Test Forward | [Official event](https://www.thunders.ai/events/test-forward-2027): January 19, Paris, open/free. |
-| BCS Career Connections | [BCS event](https://www.bcs.org/events-calendar/2027/january/career-connections-coaching-recruitment-and-opportunity-in-tech): January 25, London, registration available; hosted by the Software Testing specialist group. |
-| PNSQC Quality Jam | [Official newsletter](https://newsletter.pnsqc.org/p/pnsqc-pulse-october-20-2026): January 28, Portland and online. MeetingHand's unreadable page did not verify free/open registration, so no status is printed. |
-| SoCraTes Switzerland | [Official event](https://socrates-ch.org/): January 28–31, Ilanz; waiting list. |
-| Automation Guild | [Official event](https://testguild.com/ag-2027/): February 8–12, online, tickets available. |
-| StackConnect Pune | [Official event](https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027): February 10, Pune, RSVP form; free admission withheld. |
-| StackConnect Delhi | [Official event at the existing Noida URL](https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027): February 11, Crowne Plaza Mayur Vihar, New Delhi; RSVP form. |
-| StackConnect Bengaluru | [Official event](https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027): February 24, Bengaluru, RSVP form; free admission withheld. |
+| Test Forward 2027 | Registration is Open and Free; [official source](https://www.thunders.ai/events/test-forward-2027) |
+| BCS Career Connections: Coaching, Recruitment and Opportunity in Tech 2027 | Registration is Open; [official source](https://www.bcs.org/events-calendar/2027/january/career-connections-coaching-recruitment-and-opportunity-in-tech) |
+| SoCraTes Conference Switzerland 2027 | Join the Waitlist; [official source](https://socrates-ch.org/) |
+| PNSQC Quality Jam 2027 | Registration is Open and Free; [official source](https://pnsqc.org/) |
+| Automation Guild 2027 | Registration is Open; [official source](https://testguild.com/ag-2027/) |
+| StackConnect World Tour: Pune 2027 | Registration is Open; [official source](https://www.browserstack.com/events/stackconnect-world-tour-pune-february-2027) |
+| StackConnect World Tour: Delhi 2027 | Registration is Open; [official source](https://www.browserstack.com/events/stackconnect-world-tour-noida-february-2027) |
+| StackConnect World Tour: Bengaluru 2027 | Registration is Open; [official source](https://www.browserstack.com/events/stackconnect-world-tour-bengaluru-february-2027) |
+| Software Quality Summit Austin 2027 | Super Early Bird Registration is Open until January 3, 2027; [official source](https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/) |
+| Test Automation Days 2027 | Registration is Open; [official source](https://www.testautomationdays.com/registration/) |
+| QA Financial Agentic Risk Forum Singapore 2027 | Registration is Open; [official source](https://qa-financial.com/) |
+| QonfX San Francisco 2027 | Request Your Free Invite; [official source](https://www.thetesttribe.com/qonfx/san-francisco/) |
+| RoboCon 2027 Helsinki | Registration is Open; [official source](https://www.robocon.io/tickets) |
+| Testing Peers Conference 2027 | Registration is Open; [official source](https://testingpeerscon.com/attend/) |
+| The Agentic Risk Forum - Toronto 2027 | Registration is Open; [official source](https://qa-financial.com/) |
+| JaSST'27 Tokyo | Registration status not verified; omitted; [official source](https://jasst.jp/tokyo/27-about/) |
+| BCS Software Testing Conference: Quality, Innovation and Inclusion 2027 | Registration is Open; [official source](https://www.bcs.org/events-calendar/2027/march/hybrid-different-perspectives-stronger-futures-quality-innovation-and-inclusion) |
+| ParisTestConf 2027 | Registration is Open; [official source](https://paristestconf.com/) |
+| TestMass 2027 | Registration is Open until March 23, 2027; [official source](https://www.testmass.org/event-details/testmass-2027-testen-zonder-drempels) |
 
-Promotions retained in the discount block:
+## Discount source checks — December 31
 
-| Event | Official offer source |
+| Event | Finding and source |
 | --- | --- |
-| SQS Austin | [Organizer](https://www.testingmind.com/event/software-quality-summit-austin/): super early bird through January 3, 2027. |
-| SQS Toronto | [Registration](https://www.testingmind.com/event/software-quality-summit-toronto/registration/): through February 8, 2027. |
-| TAPOST NEXT | [Organizer](https://www.tapost.org/): 20% early bird with BIRD through December 31, 2026. Venue ATTA Center is confirmed; Riga follows the catalog. |
-| SQS Denver | [Registration](https://www.testingmind.com/event/software-quality-summit-denver/registration/): through February 15, 2027. |
-| SQS Johannesburg | [Registration](https://www.testingmind.com/event/software-quality-summit-johannesburg/registration/): through February 15, 2027. |
-| QA&TEST Safety | [Tickets](https://safety.qatest.org/tickets/?lang=en): early bird 20% with EARLY20 through March 31, 2027. |
-| SQS Salt Lake City | [Registration](https://www.testingmind.com/event/software-quality-summit-salt-lake/registration/): through February 21, 2027. |
-| STAREAST | [Pricing](https://stareastconf.com/pricing-packages): register and pay on or before February 26, 2027. |
-| AST | [Registration](https://conf.researchr.org/attending/ast-2027/registration): early registration through February 17, 2027, including two-day colocated events. |
-| EuroSTAR | [Tickets](https://conference.eurostarsoftwaretesting.com/tickets/): super early bird through December 31, 2026. |
-| Test Coast | [Organizer](https://testcoast.se/): discounted tickets through end of 2026; ticket shop unavailable. |
-| expo:QA | [Tickets](https://expoqa.com/ticket-shop/): early bird, no precise cutoff confirmed. |
-| TACON | [Tickets](https://events.summit-community.de/event/tacon-2027/tickets/): blind bird through April 18, 2027. |
-| QA&TEST Embedded | [Tickets](https://embedded.qatest.org/tickets/?lang=en): early bird 20% with EARLY20 through July 31, 2027. |
-| Agile Testing Days | [Organizer](https://agiletestingdays.com/): 40% offer through January 16, 2027. Online passes are coming soon; draft offer is limited to in-person passes. |
+| Software Quality Summit Austin 2027 | Current page advertises Super Early Bird and purchase controls. [Source](https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/) |
+| Software Quality Summit Toronto 2027 | Current page advertises Super Early Bird and purchase controls. [Source](https://www.testingmind.com/event/software-quality-summit-toronto/registration/) |
+| Software Quality Summit Denver 2027 | Current page advertises Super Early Bird and purchase controls. [Source](https://www.testingmind.com/event/software-quality-summit-denver/registration/) |
+| Software Quality Summit Johannesburg 2027 | Current page advertises Super Early Bird and purchase controls. [Source](https://www.testingmind.com/event/software-quality-summit-johannesburg/registration/) |
+| Software Quality Summit Salt Lake City 2027 | Current page advertises Super Early Bird and purchase controls. [Source](https://www.testingmind.com/event/software-quality-summit-salt-lake/registration/) |
+| TAPOST NEXT 2027 | Still advertises 20% with BIRD until December31; no cutoff time/timezone stated. Active-today claim only; not valid for January window. [Source](https://www.tapost.org/) |
+| EuroSTAR 2027 | Still advertises Super Early Bird 30% by Dec31; no cutoff time/timezone stated. [Source](https://conference.eurostarsoftwaretesting.com/tickets/) |
+| Test Coast 2027 | Homepage still advertises tickets from100EUR through end2026; ticket checkout not reverified. [Source](https://testcoast.se/) |
+| QA&TEST Safety & Cybersecurity 2027 | 20% with coupon EARLY20. [Source](https://safety.qatest.org/tickets/?lang=en) |
+| QA&TEST Embedded 2027 | 20% with coupon EARLY20. [Source](https://embedded.qatest.org/tickets/?lang=en) |
+| STAREAST 2027 | Super Early Bird: register AND remit payment on/before Feb26. [Source](https://stareastconf.com/pricing-packages) |
+| AST 2027 | Early byFeb17 for two-day colocated events. Source specifies GMT+1 despite Dublin February usuallyGMT; do not silently correct source. [Source](https://conf.researchr.org/attending/ast-2027/registration) |
+| expo:QA 27 | EARLYBIRD PRICE ticket products offered; no precise current earlybird cutoff. [Source](https://expoqa.com/ticket-shop/) |
+| TACON 2027 | Blind Bird849EUR periodNov1 2026 toApr18 2027. [Source](https://events.summit-community.de/event/tacon-2027/tickets/) |
+| Agile Testing Days 2027 | 40% discount throughJan16; current inperson ticket selections. Online pass coming soon, so only inperson offer confidently actionable. [Source](https://agiletestingdays.com/) |
+| Testing Peers Conference 2027 | Earlybird says Until December; standard says From January. Exact cutoff not given; linked official Eventbrite exists. No definite earlybird deadline. [Source](https://testingpeerscon.com/attend/) |
+| Swiss Testing Day 2027 | Accessible page has no readable ticket products, offer or deadline. Cannot verify local Dec31 claim. [Source](https://swisstestingday.ch/tickets/) |
+| German Testing Day 2027 | Early Bird795EUR explicitly available untilApr9. Page prose saysMay12–15, structured event calendarMay12–13; date conflict unresolved. Parent independently verified official homepage May12–13 matches structured ticket calendar; treat prose May12–15 as typo, note outside copy. [Source](https://tickets.heise-conferences.de/GTD2027/) |
+| Istanbul Software Testing Conference 2027 | Verification challenge; cannot inspect offer/deadline. [Source](https://iststc.com/tickets-2027/) |
+| Live2Test 2027 | Super Early Bird35EUR until endMarch2027 confirmed; June1–2 dates still not visible. Explicit speaker call also present, no deadline. [Source](https://live2test.com/) |
+| TestCon Europe 2027 | Current Super Early Bird35% stage endsFebruary25, no year printed. 2027 event context. Preserve as undated active offer or withhold deadline rather than invent year. [Source](https://testconeurope.eu/tickets-payment/) |
 
-The table records the offer checks, not a claim that every event date and location
-was independently rechecked. Calendar facts follow the current catalog unless a
-specific correction is documented above. Before sending, confirm remaining event
-facts at the linked official pages.
+## CFP source checks
 
-CFPs retained:
-
-| Event | Official source and deadline/status |
+| Call | Finding and source |
 | --- | --- |
-| Software Quality Summits (four listings) | [General series call](https://www.testingmind.com/event/paper-submission/): year-round proposals, organizers match submissions to cities. |
-| QA&TEST Safety | [2027 CFP](https://safety.qatest.org/call-for-papers-2027/?lang=en): January 15, 2027. |
-| SQA Days / 40 | [Speakers](https://sqadays.com/en/article/sqadays/sqadays/sqa_days40/for_speakers?eventId=153505): January 11; the separate no-topic proposal deadline has passed. |
-| Innovate QA | [Sessionize](https://sessionize.com/innovate-qa-2027/): February 17, 2027, 01:00 UTC−08. |
-| ICST | [Dates](https://conf.researchr.org/dates/icst-2027): select tracks; Education/NIER January 13 and Industry January 21, AoE. Research revisions are not a new-submission CFP. |
-| Qualicon | [Submissions](https://gamequality.org/qualicon/call-for-submissions/): January 29, 2027. |
-| Nordic Tech Days | [Sessionize](https://sessionize.com/ntd-2027): December 31, 2026, 23:59 UTC+02. |
-| JFTL | [Detailed official CFP](https://cftl.fr/actualites/jftl/): January 24, 2027; ignore stale opening-soon banner. |
-| Software Quality Experience Days | [Scientific CFP](https://www.software-quality-days.com/en/speakers/call-for-scientific-papers): final extension January 6, 2027. |
-| QRS | [Regular/short papers](https://qrs27.techconf.org/track/regular): abstract April 6 and paper April 20, 2027. |
-| CAST | [Sessionize](https://sessionize.com/cast-2027): April 30, 2027, 23:59 Eastern. |
-| ISSTA | [Research CFP](https://conf.researchr.org/track/issta-2027/issta-2027-research-papers): mandatory abstracts January 8; full papers January 11, AoE. |
-| TACON | [CFP](https://events.summit-community.de/event/tacon-2027/cfp/): March 7, 2027. |
-| STARWEST | [Speakers](https://starwestconf.com/speak-starwest): January 31, 2027. |
-| MoTaCon | [Official announcement](https://www.ministryoftesting.com/news/motacon-2027-call-for-contributions-is-open-with-the-help-of-boach): February 28, 2027. Workshops September 29, talks September 30. |
-| HUSTEF | [CFP](https://hustef.com/call-for-proposals_27/): February 24, 2027. |
-| TestCon Europe | [Homepage](https://testconeurope.eu/): 2027 invitation and linked 2027 application. Dedicated CFP page retains stale 2026 text; no deadline printed. |
-| QA&TEST Embedded | [2027 CFP](https://embedded.qatest.org/call-for-papers-2027/?lang=en): April 15; homepage says before April 15, and draft retains that stricter wording. |
-| TestIstanbul | [Organizer](https://testistanbul.org/): CFP explicitly open, no deadline shown. |
+| Software Quality Summits (four existing city listings) | OPEN ALL YEAR; one form covers all summits; matched to cities. Now selecting AustinMar2027 plus more cities soon. Do not imply four independent city-specific calls. Checked December 31. [Source](https://www.testingmind.com/event/paper-submission/) |
+| QA&TEST Safety & Cybersecurity | 2027 submission call confirmed. Checked December 31. [Source](https://safety.qatest.org/call-for-papers-2027/?lang=en) |
+| SQA Days /40 | Talk proposalsJan11; no-specific-topicDec21 deadline already passed. Checked December 31. [Source](https://sqadays.com/en/article/sqadays/sqadays/sqa_days40/for_speakers?eventId=153505) |
+| Innovate QA | Explicit open status. Checked December 31. [Source](https://sessionize.com/innovate-qa-2027/) |
+| ICST | Selected tracks only: Education/NIERJan13, IndustryJan21. Research submissionNov2 passed; Jan31 is revisions, not new submissions. Checked December 31. [Source](https://conf.researchr.org/dates/icst-2027) |
+| Qualicon | Explicit speaker submission invitation. Checked December 31. [Source](https://gamequality.org/qualicon/call-for-submissions/) |
+| Nordic Tech Days | Explicit open status at17:45UTC; closes21:59UTC /13:59PST today. Withhold forJan1 window, not yet expired at check. Checked December 31. [Source](https://sessionize.com/ntd-2027) |
+| JFTL | Detailed2027 CFP section invites submissions throughJan24; stale opening-soon banner remains. Checked December 31. [Source](https://cftl.fr/actualites/jftl/) |
+| Software Quality Experience Days | Explicit open scientific call, final extension. Checked December 31. [Source](https://www.software-quality-days.com/en/speakers/call-for-scientific-papers) |
+| QRS | Regular/short submissions linked. Checked December 31. [Source](https://qrs27.techconf.org/track/regular) |
+| CAST | Explicit open status; appliesAug4 track sessions. Checked December 31. [Source](https://sessionize.com/cast-2027) |
+| ISSTA | Mandatory abstractJan8; full paperJan11, both AoE. Checked December 31. [Source](https://conf.researchr.org/track/issta-2027/issta-2027-research-papers) |
+| TACON | 2027 call and submit link. Checked December 31. [Source](https://events.summit-community.de/event/tacon-2027/cfp/) |
+| STARWEST | 2027 call confirmed. Checked December 31. [Source](https://starwestconf.com/speak-starwest) |
+| MoTaCon | Contribution applications explicitly open; workshopsSep29, talksSep30. Checked December 31. [Source](https://www.ministryoftesting.com/motacon) |
+| HUSTEF | Dec31 page challenge-blocked; explicit2027 call/deadline confirmedDec28 only. No evidence of change. Checked December 28 only. [Source](https://hustef.com/call-for-proposals_27/) |
+| TestCon Europe | Homepage explicit2027 speaker application invitation; linked2027 Airtable. Dedicated/cfp page stale2026 intro; prefer homepage. Checked December 31. [Source](https://testconeurope.eu/) |
+| QA&TEST Embedded | Dedicated2027 page saysApr15 deadline; homepage beforeApr15; retaining stricter wording is conservative. Checked December 31. [Source](https://embedded.qatest.org/call-for-papers-2027/?lang=en) |
+| TestIstanbul | Explicit CFP open, no deadline. OldDec23 discount expired; current prices show untilJan7 without year. Checked December 31. [Source](https://testistanbul.org/) |
 
-## Provider and rendering review still outstanding
+## Mailchimp and rendering remain pending
 
-Mailchimp was not accessed or changed. The existing receipt records only the prior
-replication and is not current evidence of draft content or delivery status. Review
-the actual editable draft, desktop/mobile rendering, final plain text, source facts,
-and availability before any maintainer-controlled test/send/schedule action.
-The local HTML is a preview only and must never replace the builder document.
+This session did not access or update Mailchimp. The existing receipt records an earlier template copy, not current content verification. Replace the mapped editable blocks in that draft, preserve the builder/template, and review desktop/mobile previews and final plain text. Verify status `save`, zero sent emails, and no send time. The preview HTML must never replace the builder document. Only the maintainer performs tests or delivery.
