@@ -17,7 +17,8 @@ test-sent, scheduled, or published.
 Suggested subject: **Your testing conference calendar: January–March 2027**.
 Suggested preheader: **14 upcoming discounts and 21 CFP listings, plus a three-month
 conference calendar.** Discounts run from the soonest expiry to the latest;
-offers without an expiry date come last, ordered by conference date. No introduction, announcement, or sponsor copy was added.
+offers without an expiry date come last, ordered by conference date. CFPs use the
+same closing-deadline order, with year-round and undated calls last. No introduction, announcement, or sponsor copy was added.
 
 Calendar status checks were completed December 31 against official sources. The
 expiry filter uses January 1, the start of the calendar window; this does not claim
@@ -61,7 +62,7 @@ tracking links, green Online/yellow Free highlights, and sponsor removal. The
 preview is about 81 KB. Actual Mailchimp desktop/mobile and plain-text review remain
 pending; the previous preview had inherited mobile overflow. Jekyll/htmlproofer
 cannot run without the missing project gems. Existing newsletter, block, client,
-and validator tests pass (74 tests, 338 assertions); newsletter tests require an isolated
+and validator tests pass (76 tests, 342 assertions); newsletter tests require an isolated
 copy outside `/tmp` because one test assumes the checkout is not an allowed
 system temporary output directory.
 

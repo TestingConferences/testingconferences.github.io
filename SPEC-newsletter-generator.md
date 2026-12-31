@@ -73,6 +73,10 @@ the generator does not pass arbitrary source HTML into the Markdown draft.
   deadlines do not affect discount order.
 - CFP matching is case-insensitive and requires both a supported CFP/call-for-proposals,
   papers, or speakers term and an explicit open state. A closed CFP is excluded.
+- Open CFPs are ordered by their earliest closing deadline, including mandatory
+  abstract deadlines. Year-round and undated calls go last, ordered by conference
+  start date, then name. Equal deadlines use the same tie break. Discount and
+  general registration deadlines do not affect CFP order.
 - Ordinary registration status is retained on conference entries in the three-month
   window. It does not create a separate all-registration section.
 - Status wording, links, and deadlines are copied only from `_data/current.yml`. A

@@ -241,7 +241,7 @@ module Newsletter
   def promotion_deadlines(clause)
     text = plain_text(clause)
     # Recombined status clauses can contain more than one offer deadline.
-    text.to_enum(:scan, /\b(until|through|before|ends?(?:\s+on)?|closes?(?:\s+on)?|deadline(?:\s+is|:)?|by)\s+/i).map do
+    text.to_enum(:scan, /\b(until|through|before|ends?(?:\s+on)?|closes?(?:\s+on)?|deadline(?:\s+is|:)?|due(?:\s+on)?|by)\s+/i).map do
       match = Regexp.last_match
       boundary = match[1]
       value = text[match.end(0)..]
@@ -305,10 +305,7 @@ module Newsletter
     upcoming_events(events, cutoff).select do |event|
       active_discount?(plain_text(filtered_status(event.status, as_of: cutoff)))
     end.sort_by do |event|
-      clauses = html_status_clauses(filtered_status(event.status, as_of: cutoff))
-      deadline = clauses.select { |clause| active_discount?(plain_text(clause)) }
-                        .flat_map { |clause| promotion_deadlines(clause).map(&:last) }.compact.min
-      [deadline ? 0 : 1, deadline || event.start_date, event.start_date, event.name.downcase, event.name]
+      promotion_sort_key(event, cutoff) { |clause| active_discount?(clause) }
     end
   end
 
@@ -316,8 +313,18 @@ module Newsletter
     cutoff = [target_month, as_of].max
     upcoming_events(events, cutoff).select do |event|
       status_clauses(plain_text(filtered_status(event.status, as_of: cutoff))).any? { |clause| open_cfp_clause?(clause) }
+    end.sort_by do |event|
+      promotion_sort_key(event, cutoff) { |clause| open_cfp_clause?(clause) }
     end
   end
+
+  def promotion_sort_key(event, cutoff)
+    clauses = html_status_clauses(filtered_status(event.status, as_of: cutoff))
+    deadline = clauses.select { |clause| yield plain_text(clause) }
+                      .flat_map { |clause| promotion_deadlines(clause).map(&:last) }.compact.min
+    [deadline ? 0 : 1, deadline || event.start_date, event.start_date, event.name.downcase, event.name]
+  end
+  private_class_method :promotion_sort_key
 
   def status_markdown(value)
     text = remove_unsafe_elements(value.to_s)

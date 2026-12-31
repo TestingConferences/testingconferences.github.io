@@ -37,6 +37,11 @@ without an expiry date go last, ordered by conference start date. Break equal
 deadline ties by conference start date, then name. CFP and general registration
 deadlines do not determine discount order.
 
+List open CFPs by their earliest closing deadline, soonest first, including a
+mandatory abstract deadline when one is listed. Year-round calls and calls without
+a deadline go last, ordered by conference start date, then name. Discount and
+general registration deadlines do not determine CFP order.
+
 Generation uses the later of the target month's first day and `--as-of`; without
 `--as-of`, it uses the later of that month and today's date. Explicit dates make
 repeat generation deterministic. Existing output files are replaced, including any
