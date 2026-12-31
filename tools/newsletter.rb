@@ -225,10 +225,26 @@ module Newsletter
   private_class_method :promotional_clause?
 
   def deadline_state(clause, as_of)
+    deadlines = promotion_deadlines(clause)
+    return :none if deadlines.empty?
+
+    states = deadlines.map do |boundary, date|
+      next :ambiguous unless date
+      (boundary.downcase == 'before' ? as_of >= date : as_of > date) ? :expired : :active
+    end
+    return :expired if states.include?(:expired)
+    return :ambiguous if states.include?(:ambiguous)
+    :active
+  end
+  private_class_method :deadline_state
+
+  def promotion_deadlines(clause)
     text = plain_text(clause)
-    matches = text.scan(/\b(until|through|before|ends?(?:\s+on)?|closes?(?:\s+on)?|deadline(?:\s+is|:)?|by)\s+([^|;]+)/i)
-    return :none if matches.empty?
-    states = matches.map do |boundary, value|
+    # Recombined status clauses can contain more than one offer deadline.
+    text.to_enum(:scan, /\b(until|through|before|ends?(?:\s+on)?|closes?(?:\s+on)?|deadline(?:\s+is|:)?|by)\s+/i).map do
+      match = Regexp.last_match
+      boundary = match[1]
+      value = text[match.end(0)..]
       date_match = value.match(/\A(#{MONTH_PATTERN})\s+(\d{1,2})(?:st|nd|rd|th)?[,]?\s+(\d{4})\b/i)
       iso_match = value.match(/\A\d{4}-\d{2}-\d{2}\b/)
       begin
@@ -240,14 +256,10 @@ module Newsletter
       rescue ArgumentError
         date = nil
       end
-      next :ambiguous unless date
-      (boundary.downcase == 'before' ? as_of >= date : as_of > date) ? :expired : :active
+      [boundary, date]
     end
-    return :expired if states.include?(:expired)
-    return :ambiguous if states.include?(:ambiguous)
-    :active
   end
-  private_class_method :deadline_state
+  private_class_method :promotion_deadlines
 
   def html_status_clauses(value)
     # Protect link attributes from punctuation splitting while retaining the subject text.
@@ -292,6 +304,11 @@ module Newsletter
     cutoff = [target_month, as_of].max
     upcoming_events(events, cutoff).select do |event|
       active_discount?(plain_text(filtered_status(event.status, as_of: cutoff)))
+    end.sort_by do |event|
+      clauses = html_status_clauses(filtered_status(event.status, as_of: cutoff))
+      deadline = clauses.select { |clause| active_discount?(plain_text(clause)) }
+                        .flat_map { |clause| promotion_deadlines(clause).map(&:last) }.compact.min
+      [deadline ? 0 : 1, deadline || event.start_date, event.start_date, event.name.downcase, event.name]
     end
   end
 

@@ -130,6 +130,12 @@
 **Dates:** March 3, 2027
 **Status:** [Super Early Bird Registration is Open](<https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/?utm_source=testingconferences>) until January 3, 2027
 
+### [Agile Testing Days 2027](<https://agiletestingdays.com/?utm_source=testingconferences>)
+
+**Location:** Potsdam, Germany and Online
+**Dates:** November 22-25, 2027
+**Status:** [40% discount is available for in-person passes](<https://agiletestingdays.com/?utm_source=testingconferences#tickets-and-pricing>) until January 16, 2027
+
 ### [Software Quality Summit Toronto 2027](<https://www.testingmind.com/event/software-quality-summit-toronto/?utm_source=testingconferences>)
 
 **Location:** Toronto, Canada
@@ -148,11 +154,11 @@
 **Dates:** April 15, 2027
 **Status:** [Super Early Bird Registration is Open](<https://www.testingmind.com/event/software-quality-summit-johannesburg/registration/?utm_source=testingconferences>) until February 15, 2027 | [Year-round CFP is Open for Software Quality Summits](<https://www.testingmind.com/event/paper-submission/?utm_source=testingconferences>)
 
-### [QA&TEST Safety & Cybersecurity 2027](<https://safety.qatest.org/call-for-papers-2027/?lang=en&utm_source=testingconferences>)
+### [ACM/IEEE International Conference on Automation of Software Test (AST 2027)](<https://conf.researchr.org/home/ast-2027?utm_source=testingconferences>)
 
-**Location:** Madrid, Spain
-**Dates:** April 21-22, 2027
-**Status:** [Early Bird Registration is Open](<https://safety.qatest.org/tickets/?lang=en&utm_source=testingconferences>) until March 31, 2027 | [CFP is Open](<https://safety.qatest.org/call-for-papers-2027/?lang=en&utm_source=testingconferences>) until January 15, 2027
+**Location:** Dublin, Ireland
+**Dates:** April 26-27, 2027
+**Status:** [Early Bird Registration is Open](<https://conf.researchr.org/attending/ast-2027/registration?utm_source=testingconferences>) until February 17, 2027
 
 ### [Software Quality Summit Salt Lake City 2027](<https://www.testingmind.com/event/software-quality-summit-salt-lake/?utm_source=testingconferences>)
 
@@ -166,11 +172,11 @@
 **Dates:** April 25-30, 2027
 **Status:** [Super Early Bird Registration is Open](<https://stareastconf.com/pricing-packages?utm_source=testingconferences>) until February 26, 2027
 
-### [ACM/IEEE International Conference on Automation of Software Test (AST 2027)](<https://conf.researchr.org/home/ast-2027?utm_source=testingconferences>)
+### [QA&TEST Safety & Cybersecurity 2027](<https://safety.qatest.org/call-for-papers-2027/?lang=en&utm_source=testingconferences>)
 
-**Location:** Dublin, Ireland
-**Dates:** April 26-27, 2027
-**Status:** [Early Bird Registration is Open](<https://conf.researchr.org/attending/ast-2027/registration?utm_source=testingconferences>) until February 17, 2027
+**Location:** Madrid, Spain
+**Dates:** April 21-22, 2027
+**Status:** [Early Bird Registration is Open](<https://safety.qatest.org/tickets/?lang=en&utm_source=testingconferences>) until March 31, 2027 | [CFP is Open](<https://safety.qatest.org/call-for-papers-2027/?lang=en&utm_source=testingconferences>) until January 15, 2027
 
 ### [German Testing Day 2027](<https://www.germantestingday.info/de?utm_source=testingconferences>)
 
@@ -178,23 +184,11 @@
 **Dates:** May 12-13, 2027
 **Status:** [Early Bird Registration is Open](<https://tickets.heise-conferences.de/GTD2027/?utm_source=testingconferences>) until April 9, 2027
 
-### [expo:QA 27](<https://expoqa.com/?utm_source=testingconferences>)
-
-**Location:** Madrid, Spain
-**Dates:** May 25-27, 2027
-**Status:** [Early Bird Registration is Open](<https://expoqa.com/ticket-shop/?utm_source=testingconferences>)
-
 ### [TACON 2027](<https://events.summit-community.de/event/tacon-2027/?utm_source=testingconferences>)
 
 **Location:** Leipzig, Germany
 **Dates:** September 15-16, 2027
 **Status:** [Blind Registration is Open](<https://events.summit-community.de/event/tacon-2027/tickets/?utm_source=testingconferences>) until April 18, 2027 | [CFP is Open](<https://events.summit-community.de/event/tacon-2027/cfp/?utm_source=testingconferences>) until March 7, 2027
-
-### [TestCon Europe 2027](<https://testconeurope.eu/?utm_source=testingconferences>)
-
-**Location:** Antwerp, Belgium
-**Dates:** October 19-22, 2027
-**Status:** [Super Early Bird Registration is Open](<https://testconeurope.eu/tickets-payment/?utm_source=testingconferences>) | [CFP is Open](<https://testconeurope.eu/?utm_source=testingconferences>)
 
 ### [QA&TEST Embedded 2027](<https://embedded.qatest.org/?lang=en&utm_source=testingconferences>)
 
@@ -202,11 +196,17 @@
 **Dates:** October 20-22, 2027
 **Status:** [Early Bird Registration is Open](<https://embedded.qatest.org/tickets/?lang=en&utm_source=testingconferences>) until July 31, 2027 | [CFP is Open](<https://embedded.qatest.org/?lang=en&utm_source=testingconferences>) before April 15, 2027
 
-### [Agile Testing Days 2027](<https://agiletestingdays.com/?utm_source=testingconferences>)
+### [expo:QA 27](<https://expoqa.com/?utm_source=testingconferences>)
 
-**Location:** Potsdam, Germany and Online
-**Dates:** November 22-25, 2027
-**Status:** [40% discount is available for in-person passes](<https://agiletestingdays.com/?utm_source=testingconferences#tickets-and-pricing>) until January 16, 2027
+**Location:** Madrid, Spain
+**Dates:** May 25-27, 2027
+**Status:** [Early Bird Registration is Open](<https://expoqa.com/ticket-shop/?utm_source=testingconferences>)
+
+### [TestCon Europe 2027](<https://testconeurope.eu/?utm_source=testingconferences>)
+
+**Location:** Antwerp, Belgium
+**Dates:** October 19-22, 2027
+**Status:** [Super Early Bird Registration is Open](<https://testconeurope.eu/tickets-payment/?utm_source=testingconferences>) | [CFP is Open](<https://testconeurope.eu/?utm_source=testingconferences>)
 
 ## Open CFPs
 

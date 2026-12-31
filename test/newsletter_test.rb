@@ -253,6 +253,44 @@ class NewsletterTest < Minitest::Test
     ], discounts.map(&:name)
   end
 
+  def test_discounts_sort_by_expiry_then_put_undated_offers_in_event_date_order
+    events = [
+      event_with(name: 'Undated Later', dates: 'March 4, 2027', status: 'Early Bird Registration is Open'),
+      event_with(name: 'Later Deadline', dates: 'January 10, 2027', status: 'Early Bird Registration is Open until December 20, 2026'),
+      event_with(name: 'Undated Sooner', dates: 'January 5, 2027', status: 'Discount is available'),
+      event_with(name: 'Soonest Deadline', dates: 'May 1, 2027', status: 'Early Bird Registration is Open until November 20, 2026'),
+      event_with(name: 'Same Deadline Later Event', dates: 'April 5, 2027', status: 'Early Bird Registration is Open before December 1, 2026'),
+      event_with(name: 'ISO Deadline', dates: 'March 1, 2027', status: 'Presale tickets are available through 2026-11-25'),
+      event_with(name: 'Same Deadline Earlier Event', dates: 'February 5, 2027', status: 'Early Bird Registration is Open through December 1, 2026')
+    ]
+
+    discounts = Newsletter.upcoming_discounts(events, Date.new(2026, 11, 1))
+
+    assert_equal [
+      'Soonest Deadline', 'ISO Deadline', 'Same Deadline Earlier Event',
+      'Same Deadline Later Event', 'Later Deadline', 'Undated Sooner', 'Undated Later'
+    ], discounts.map(&:name)
+  end
+
+  def test_discount_order_uses_only_active_discount_deadlines
+    events = [
+      event_with(name: 'Other Deadlines', status: 'CFP is Open until November 2, 2026 | Registration is Open until November 3, 2026 | Early Bird Registration is Open until December 15, 2026'),
+      event_with(name: 'Closed Offer Ignored', status: 'Early Bird Registration is Closed until November 2, 2026 | Discount is available until December 10, 2026'),
+      event_with(name: 'Expired Offer Ignored', status: 'Early Bird Registration is Open until October 31, 2026 | Discount is available until November 30, 2026'),
+      event_with(name: 'Multiple Offers', status: 'Early Bird Registration is Open until December 12, 2026 | Discount is available until November 20, 2026'),
+      event_with(name: 'Repeated Offers', status: 'Early Bird Registration is Open until December 12, 2026; Early Bird Registration is Open until November 15, 2026'),
+      event_with(name: 'Undated With CFP', status: 'Discount is available | CFP is Open until November 1, 2026')
+    ]
+
+    discounts = Newsletter.upcoming_discounts(events, Date.new(2026, 11, 1))
+
+    assert_equal [
+      'Repeated Offers', 'Multiple Offers', 'Expired Offer Ignored',
+      'Closed Offer Ignored', 'Other Deadlines', 'Undated With CFP'
+    ], discounts.map(&:name)
+    assert_empty Newsletter.upcoming_discounts([events[4]], Date.new(2026, 11, 1), as_of: Date.new(2026, 11, 16))
+  end
+
   def test_discount_state_is_evaluated_in_the_discount_clause
     events = [
       event_with(
@@ -553,17 +591,18 @@ class NewsletterTest < Minitest::Test
 
   private
 
-  def event_with(name:, status: '', url: 'https://example.com/event')
+  def event_with(name:, status: '', url: 'https://example.com/event', dates: 'November 18, 2026')
+    range = Newsletter.parse_date_range(dates)
     Newsletter::Event.new(
       source: {
         'name' => name,
         'location' => 'Online',
-        'dates' => 'November 18, 2026',
+        'dates' => dates,
         'url' => url,
         'status' => status
       },
-      start_date: Date.new(2026, 11, 18),
-      end_date: Date.new(2026, 11, 18)
+      start_date: range.start_date,
+      end_date: range.end_date
     )
   end
 end

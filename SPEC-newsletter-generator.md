@@ -67,6 +67,10 @@ the generator does not pass arbitrary source HTML into the Markdown draft.
 - Discount matching is case-insensitive and includes supported active terms such as
   early bird, super early bird, blind bird, discount, savings, and reduced pricing.
   A status explicitly marked closed, ended, expired, or sold out is excluded.
+- Discounts are ordered by the earliest active discount deadline, soonest first.
+  Offers without an expiry date go last, ordered by conference start date. Equal
+  deadlines use conference start date, then name. CFP and general registration
+  deadlines do not affect discount order.
 - CFP matching is case-insensitive and requires both a supported CFP/call-for-proposals,
   papers, or speakers term and an explicit open state. A closed CFP is excluded.
 - Ordinary registration status is retained on conference entries in the three-month

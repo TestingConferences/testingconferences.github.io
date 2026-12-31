@@ -32,6 +32,11 @@ it. Expired claims are omitted. Missing years and ambiguous deadlines are withhe
 for review. Registration is not inferred from an expired discount. This date check
 is not a live availability check: verify the official source before using the draft.
 
+List discounts by their earliest active offer deadline, soonest first. Offers
+without an expiry date go last, ordered by conference start date. Break equal
+deadline ties by conference start date, then name. CFP and general registration
+deadlines do not determine discount order.
+
 Generation uses the later of the target month's first day and `--as-of`; without
 `--as-of`, it uses the later of that month and today's date. Explicit dates make
 repeat generation deterministic. Existing output files are replaced, including any

@@ -120,6 +120,12 @@ None.
 | ParisTestConf 2027 | Registration is Open; [official source](https://paristestconf.com/) |
 | TestMass 2027 | Registration is Open until March 23, 2027; [official source](https://www.testmass.org/event-details/testmass-2027-testen-zonder-drempels) |
 
+## Discount ordering
+
+The discount section is ordered by active offer expiry, soonest first. Offers
+without an expiry date come last, ordered by conference date. CFP and general
+registration deadlines do not affect this order.
+
 ## Discount source checks — December 31
 
 | Event | Finding and source |
