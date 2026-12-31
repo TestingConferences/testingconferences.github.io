@@ -10,17 +10,17 @@
   url: "https://www.bcs.org/events-calendar/2027/january/career-connections-coaching-recruitment-and-opportunity-in-tech?utm_source=testingconferences"
   status: <a href="https://www.eventbrite.co.uk/e/career-connections-coaching-recruitment-and-opportunity-in-tech-tickets-2003769212655?utm_source=testingconferences" target="_blank">Registration is Open</a>
 
-- name: "SoCraTes Conference Switzerland 2027"
-  location: "Ilanz, Switzerland"
-  dates: "January 28-31, 2027"
-  url: "https://socrates-ch.org/?utm_source=testingconferences"
-  status: <a href="https://socrates-ch.fordev.events/event/scs2027?utm_source=testingconferences" target="_blank">Join the Waitlist</a>
-
 - name: "PNSQC Quality Jam 2027"
   location: "Portland, OR, USA and Online"
   dates: "January 28, 2027"
   url: "https://meetinghand.com/e/pnsqc27-quality-jam/welcome?utm_source=testingconferences"
   status: <a href="https://meetinghand.com/e/pnsqc27-quality-jam/welcome?utm_source=testingconferences" target="_blank">Registration is Open and Free</a>
+
+- name: "SoCraTes Conference Switzerland 2027"
+  location: "Ilanz, Switzerland"
+  dates: "January 28-31, 2027"
+  url: "https://socrates-ch.org/?utm_source=testingconferences"
+  status: <a href="https://socrates-ch.fordev.events/event/scs2027?utm_source=testingconferences" target="_blank">Join the Waitlist</a>
 
 - name: Automation Guild 2027
   location: Online
