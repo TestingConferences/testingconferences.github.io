@@ -469,6 +469,12 @@
   twitter: The_Test_Tribe
   status: <a href="https://luma.com/qonfx-dallas?utm_source=testingconferences" target="_blank">Request Your Invite</a>
 
+- name: "Tokyo Test Fest 2027"
+  location: "Tokyo, Japan"
+  dates: "November 11-12, 2027"
+  url: "https://tokyotestfest.com/en/?utm_source=testingconferences"
+  status: Announced
+
 - name: "Software-QS-Tag 2027"
   location: "Frankfurt am Main, Germany"
   dates: "November 18-19, 2027"
@@ -503,12 +509,6 @@
   location: "Vienna, Austria"
   dates: "Autumn 2027 TBA"
   url: "https://www.testingunited.com/?utm_source=testingconferences"
-  status: Announced
-
-- name: "Tokyo Test Fest 2027"
-  location: "TBA"
-  dates: "2027 TBA"
-  url: "https://tokyotestfest.com/en/?utm_source=testingconferences"
   status: Announced
 
 - name: "AutomationSTAR 2027"
