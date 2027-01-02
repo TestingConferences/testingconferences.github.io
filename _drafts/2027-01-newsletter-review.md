@@ -1,6 +1,6 @@
-# Newsletter review — January–March 2027
+# January 2027 newsletter review — provisional January 15 send
 
-Calendar sources were checked December 31, 2026. Offer expiry is filtered against January 1, 2027, the start of this calendar window. This is not a claim of a January 1 live check. No send date is scheduled; nothing was sent or test-sent.
+The January issue is prepared January 1 for a provisional January 15, 2027 send. Most sources were last checked December 31; Austin’s planned ticket tier was rechecked January 1, and HUSTEF was last verified December 28. January 15 is an expiry-selection cutoff, not a live availability check or a scheduled campaign. Rebuild when the actual send date is known. Nothing was sent or test-sent.
 
 - [ ] Verify conference details and links against official sources.
 - [ ] Manually review desktop, mobile and plain text, and complete provider testing before sending.
@@ -52,15 +52,17 @@ None.
 - TestGuild IRL Boston 2027 — `2027 TBA` — [Source](<https://testguild.com/meetup?utm_source=testingconferences>) (excluded pending verification)
 - TestGuild IRL New York 2027 — `2027 TBA` — [Source](<https://testguild.com/meetup?utm_source=testingconferences>) (excluded pending verification)
 - Testing United 2027 — `Autumn 2027 TBA` — [Source](<https://www.testingunited.com/?utm_source=testingconferences>) (excluded pending verification)
-- Tokyo Test Fest 2027 — `2027 TBA` — [Source](<https://tokyotestfest.com/en/?utm_source=testingconferences>) (excluded pending verification)
 
-## Promotions ending before the January window — withheld
+## Promotions ending before provisional January 15 — withheld
 
 - [Swiss Testing Day 2027](<https://swisstestingday.ch/?utm_source=testingconferences>) — [Early Bird Registration is Open](<https://swisstestingday.ch/tickets/?utm_source=testingconferences>) until December 31, 2026 (expired; omitted)
 - [TAPOST NEXT 2027](<https://www.tapost.org/?utm_source=testingconferences>) — [Early Bird Registration is Open](<https://www.tapost.org/?utm_source=testingconferences#register>) until December 31, 2026 (expired; omitted)
+- [SQA Days / 40](<https://sqadays.com/en/index?utm_source=testingconferences>) — [CFP is Open](<https://sqadays.com/en/article/sqadays/sqadays/sqa_days40/for_speakers?eventId=153505&utm_source=testingconferences>) until January 11, 2027 (expired; omitted)
 - [EuroSTAR 2027 Software Testing Conference](<https://conference.eurostarsoftwaretesting.com/?utm_source=testingconferences>) — [Super Early Bird Registration is Open](<https://conference.eurostarsoftwaretesting.com/tickets/?utm_source=testingconferences>) until December 31, 2026 (expired; omitted)
 - [Test Coast 2027](<https://testcoast.se/?utm_source=testingconferences>) — [Early Bird Registration is Open](<https://tickets.testcoast.se/c/test-coast-2027/?utm_source=testingconferences>) until December 31, 2026 (expired; omitted)
 - [Nordic Tech Days 2027](<https://nordictechdays.com/?utm_source=testingconferences>) — [CFP is Open](<https://sessionize.com/ntd-2027?utm_source=testingconferences>) until December 31, 2026 (expired; omitted)
+- [Software Quality Experience Days 2027](<https://www.software-quality-days.com/en/?utm_source=testingconferences>) — [Scientific CFP is Open](<https://www.software-quality-days.com/en/speakers/call-for-scientific-papers?utm_source=testingconferences>) until January 6, 2027 (expired; omitted)
+- [International Symposium on Software Testing and Analysis (ISSTA) 2027](<https://conf.researchr.org/home/issta-2027?utm_source=testingconferences>) — [Research CFP is Open](<https://conf.researchr.org/track/issta-2027/issta-2027-research-papers?utm_source=testingconferences>): mandatory abstracts due January 8, 2027 and full papers due January 11, 2027 (AoE) (expired; omitted)
 
 ## Ambiguous promotion deadlines
 
@@ -82,8 +84,36 @@ None.
 - **TestCon Europe 2027**: Current page confirms an active Super Early Bird offer, but February 25 lacks a year, so omit the deadline. Homepage confirms the 2027 CFP; dedicated CFP page has stale 2026 text. [Source 1](https://testconeurope.eu/tickets-payment/), [Source 2](https://testconeurope.eu/)
 - **TestIstanbul 2027**: Removed the expired December 23, 2026 early-bird clause. The official site still confirms the CFP; no replacement registration tier is inferred. [Source 1](https://testistanbul.org/)
 
+## January repurpose and December carryover
+
+The unsent December draft is repurposed as January 2027 issue #103. Its existing
+January–March calendar and valid offers carry forward; no authored introduction,
+announcement, sponsor copy, or December recap was present to preserve. Completed
+December events are not presented as upcoming.
+
+The Chris-authored December 1 post, [The Accidental Newsletter](../_posts/2026-12-01-accidental-newsletter.md),
+is an optional editorial link for review. It has not been inserted into newsletter
+copy. November's accidental generated introduction and completed-event recap are
+not reused.
+
+For the provisional January 15 send, Software Quality Experience Days (January 6),
+ISSTA (mandatory abstract January 8), and SQA Days (January 11) CFPs are omitted.
+QA&TEST Safety closes January 15 and needs a same-day check. Agile Testing Days'
+40% offer ends January 16; it must be removed or refreshed if sending after that.
+Austin uses the organizer's published January 4–February 3 early-bird tier in place
+of the super early bird ending January 3. This is a planned-tier selection for the
+provisional send date, not a claim that January 15 availability has been checked.
+
+## Section ordering
+
+Discounts run from soonest offer expiry to latest; undated offers come last in
+conference-date order. CFPs run from soonest closing deadline to latest; year-round
+and undated calls come last in conference-date order. The two lists use only their
+own relevant deadlines.
+
 ## Newsletter-only exclusions and review gaps
 
+- **Software Quality Summit Austin 2027**: Official ticket page checked January 1 schedules this tier January 4–February 3. The January 15 draft uses that planned tier; recheck before sending. The currently active super early bird ends January 3.
 - **Istanbul Software Testing Conference 2027**: Official ticket page requires verification; the current discount and deadline could not be confirmed.
 - **Live2Test 2027**: Official discount and speaker call are visible, but the catalog event dates could not be independently confirmed; withhold both listings pending review.
 - TAPOST NEXT, EuroSTAR, and Test Coast still advertised offers through December 31 at the check. They are omitted because those offers end before the January window; they were not described as already expired on December 31.
@@ -92,7 +122,7 @@ None.
 - HUSTEF's CFP was verified December 28; a verification challenge blocked the December 31 recheck. The February 24 deadline is retained with this review gap recorded here.
 - German Testing Day's main event page and structured ticket calendar agree on May 12–13. The ticket page's prose says May 12–15; use the main event dates and retain the verified April 9 early-bird offer.
 - TestCon Europe's current Super Early Bird offer is visible, but its February 25 cutoff omits the year. The draft retains the active offer and omits the ambiguous deadline.
-- PNSQC's official homepage confirms free registration for Quality Jam. The previous draft's withheld free/open status is restored.
+- PNSQC's official homepage confirms free registration for Quality Jam. The organizer confirms free/open status in the carried-forward draft.
 - No new conferences were added. The separately discovered January 29 PNSQC workshop is recorded in the research notes but is outside this status refresh.
 - No checkout or booking transactions were performed. Statuses describe advertised availability, not guaranteed remaining inventory.
 
@@ -119,13 +149,6 @@ None.
 | BCS Software Testing Conference: Quality, Innovation and Inclusion 2027 | Registration is Open; [official source](https://www.bcs.org/events-calendar/2027/march/hybrid-different-perspectives-stronger-futures-quality-innovation-and-inclusion) |
 | ParisTestConf 2027 | Registration is Open; [official source](https://paristestconf.com/) |
 | TestMass 2027 | Registration is Open until March 23, 2027; [official source](https://www.testmass.org/event-details/testmass-2027-testen-zonder-drempels) |
-
-## Newsletter section ordering
-
-Discounts are ordered by active offer expiry, soonest first. Open CFPs are ordered
-by their earliest closing deadline, including mandatory abstract deadlines. Undated
-offers and year-round or undated calls go last, ordered by conference date, then
-name. Each section uses only its own relevant deadlines.
 
 ## Discount source checks — December 31
 
@@ -177,6 +200,6 @@ name. Each section uses only its own relevant deadlines.
 | QA&TEST Embedded | Dedicated2027 page saysApr15 deadline; homepage beforeApr15; retaining stricter wording is conservative. Checked December 31. [Source](https://embedded.qatest.org/call-for-papers-2027/?lang=en) |
 | TestIstanbul | Explicit CFP open, no deadline. OldDec23 discount expired; current prices show untilJan7 without year. Checked December 31. [Source](https://testistanbul.org/) |
 
-## Mailchimp and rendering remain pending
+## Existing Mailchimp draft and receipt remain pending
 
-This session did not access or update Mailchimp. The existing receipt records an earlier template copy, not current content verification. Replace the mapped editable blocks in that draft, preserve the builder/template, and review desktop/mobile previews and final plain text. Verify status `save`, zero sent emails, and no send time. The preview HTML must never replace the builder document. Only the maintainer performs tests or delivery.
+This session did not access or update Mailchimp. The unchanged December receipt at `2026-12-mailchimp-receipt.json` records the existing campaign, not completion of January edits. Do not reset it, alter its history, or replicate another campaign to change the issue month. The strict client rejects changed settings against that saved receipt; use the existing editor to rename the campaign when access is available. Replace the mapped editable blocks in that draft, preserve the builder/template, and review desktop/mobile previews and final plain text. Verify status `save`, zero sent emails, and no send time. The preview HTML must never replace the builder document. Only the maintainer performs tests or delivery.

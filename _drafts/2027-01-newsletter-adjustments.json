@@ -1,10 +1,15 @@
 {
-  "catalog_base": "ebb1c57",
-  "prepared_on": "2026-12-31",
+  "catalog_base": "9185972",
+  "prepared_on": "2027-01-01",
   "calendar_start": "2027-01",
   "calendar_end": "2027-03",
-  "effective_selection_cutoff": "2027-01-01",
-  "intended_send_date": null,
+  "effective_selection_cutoff": "2027-01-15",
+  "issue_month": "2027-01",
+  "issue": 103,
+  "intended_send_date": "2027-01-15",
+  "send_date_provisional": true,
+  "source_checks_last_performed": "2026-12-31",
+  "inherited_receipt": "_drafts/2026-12-mailchimp-receipt.json",
   "source_updates": [
     {
       "name": "StackConnect World Tour: Pune 2027",
@@ -143,6 +148,17 @@
   ],
   "adjustments": [
     {
+      "name": "Software Quality Summit Austin 2027",
+      "fields": {
+        "status": "<a href=\"https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/?utm_source=testingconferences\">Early Bird Registration</a> until February 3, 2027"
+      },
+      "reason": "Official ticket page checked January 1 schedules this tier January 4–February 3. The January 15 draft uses that planned tier; recheck before sending. The currently active super early bird ends January 3.",
+      "source_checked_on": "2027-01-01",
+      "evidence_urls": [
+        "https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/"
+      ]
+    },
+    {
       "name": "Istanbul Software Testing Conference 2027",
       "fields": {
         "status": ""
@@ -156,5 +172,6 @@
       },
       "reason": "Official discount and speaker call are visible, but the catalog event dates could not be independently confirmed; withhold both listings pending review."
     }
-  ]
+  ],
+  "repurposed_from_issue_month": "2026-12"
 }

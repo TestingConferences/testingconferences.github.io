@@ -1,7 +1,10 @@
-Software Testing Conferences Newsletter — January 2027–March 2027
+Software Testing Conferences Newsletter — January 2027
+
+Issue: #103
+Calendar: January–March 2027
 
 Suggested subject: Your testing conference calendar: January–March 2027
-Suggested preheader: 14 upcoming discounts and 21 CFP listings, plus a three-month conference calendar.
+Suggested preheader: 14 upcoming discounts and 18 CFP listings, plus a three-month conference calendar.
 
 January 2027
 
@@ -67,7 +70,7 @@ Software Quality Summit Austin 2027 (https://www.testingmind.com/event/software-
 
 Location: Austin, TX, USA
 Dates: March 3, 2027
-Status: Super Early Bird Registration is Open (https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/?utm_source=testingconferences) until January 3, 2027
+Status: Early Bird Registration (https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/?utm_source=testingconferences) until February 3, 2027
 
 Test Automation Days 2027 (https://www.testautomationdays.com/?utm_source=testingconferences)
 
@@ -124,17 +127,17 @@ Status: Registration is Open (https://www.testmass.org/event-details/testmass-20
 
 Upcoming discounts
 
-Software Quality Summit Austin 2027 (https://www.testingmind.com/event/software-quality-summit-austin/?utm_source=testingconferences)
-
-Location: Austin, TX, USA
-Dates: March 3, 2027
-Status: Super Early Bird Registration is Open (https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/?utm_source=testingconferences) until January 3, 2027
-
 Agile Testing Days 2027 (https://agiletestingdays.com/?utm_source=testingconferences)
 
 Location: Potsdam, Germany and Online
 Dates: November 22-25, 2027
 Status: 40% discount is available for in-person passes (https://agiletestingdays.com/?utm_source=testingconferences#tickets-and-pricing) until January 16, 2027
+
+Software Quality Summit Austin 2027 (https://www.testingmind.com/event/software-quality-summit-austin/?utm_source=testingconferences)
+
+Location: Austin, TX, USA
+Dates: March 3, 2027
+Status: Early Bird Registration (https://www.testingmind.com/event/software-quality-summit-austin/summit-registration/?utm_source=testingconferences) until February 3, 2027
 
 Software Quality Summit Toronto 2027 (https://www.testingmind.com/event/software-quality-summit-toronto/?utm_source=testingconferences)
 
@@ -209,24 +212,6 @@ Dates: October 19-22, 2027
 Status: Super Early Bird Registration is Open (https://testconeurope.eu/tickets-payment/?utm_source=testingconferences) | CFP is Open (https://testconeurope.eu/?utm_source=testingconferences)
 
 Open CFPs
-
-Software Quality Experience Days 2027 (https://www.software-quality-days.com/en/?utm_source=testingconferences)
-
-Location: Zell am See, Austria
-Dates: June 23-24, 2027
-Status: Scientific CFP is Open (https://www.software-quality-days.com/en/speakers/call-for-scientific-papers?utm_source=testingconferences) until January 6, 2027
-
-International Symposium on Software Testing and Analysis (ISSTA) 2027 (https://conf.researchr.org/home/issta-2027?utm_source=testingconferences)
-
-Location: Singapore
-Dates: September 7-10, 2027
-Status: Research CFP is Open (https://conf.researchr.org/track/issta-2027/issta-2027-research-papers?utm_source=testingconferences): mandatory abstracts due January 8, 2027 and full papers due January 11, 2027 (AoE)
-
-SQA Days / 40 (https://sqadays.com/en/index?utm_source=testingconferences)
-
-Location: Moscow, Russia and Online
-Dates: April 23-24, 2027
-Status: Registration is Open (https://sqadays.com/en/conferenceCost?eventId=153505&utm_source=testingconferences) | CFP is Open (https://sqadays.com/en/article/sqadays/sqadays/sqa_days40/for_speakers?eventId=153505&utm_source=testingconferences) until January 11, 2027
 
 QA&TEST Safety & Cybersecurity 2027 (https://safety.qatest.org/call-for-papers-2027/?lang=en&utm_source=testingconferences)
 
