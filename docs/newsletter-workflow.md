@@ -8,16 +8,17 @@ The maintainer reviews and sends newsletters personally. These tools generate lo
 review files and optionally duplicate the established Mailchimp campaign into an
 **unsent draft**. They cannot send, schedule, or send test emails.
 
-## Generate December copy
+## Generate January copy
 
 Use the intended send date, not just the issue month:
 
 ```bash
-ruby tools/newsletter.rb --month 2026-12 --as-of 2026-12-01
+ruby tools/newsletter.rb --month 2027-01 --as-of 2027-01-15
 ```
 
-This writes `_drafts/2026-12-newsletter.md` and a separate
-`_drafts/2026-12-newsletter-review.md`. No introduction, sponsor copy, announcements,
+January 15 is the provisional send date for the repurposed January issue; rebuild
+when the actual send date is known. This writes `_drafts/2027-01-newsletter.md` and a
+separate `_drafts/2027-01-newsletter-review.md`. No introduction, sponsor copy, announcements,
 or invented editorial copy are added. Changing the intended send date requires
 regenerating and reviewing the selection again.
 
@@ -31,6 +32,16 @@ per status clause: `until` and `through` include the deadline date; `before` exc
 it. Expired claims are omitted. Missing years and ambiguous deadlines are withheld
 for review. Registration is not inferred from an expired discount. This date check
 is not a live availability check: verify the official source before using the draft.
+
+List discounts by their earliest active offer deadline, soonest first. Offers
+without an expiry date go last, ordered by conference start date. Break equal
+deadline ties by conference start date, then name. CFP and general registration
+deadlines do not determine discount order.
+
+List open CFPs by their earliest closing deadline, soonest first, including a
+mandatory abstract deadline when one is listed. Year-round calls and calls without
+a deadline go last, ordered by conference start date, then name. Discount and
+general registration deadlines do not determine CFP order.
 
 Generation uses the later of the target month's first day and `--as-of`; without
 `--as-of`, it uses the later of that month and today's date. Explicit dates make
@@ -64,7 +75,7 @@ Every listed event retains its linked name, location, dates, and supported statu
 Given the original campaign HTML saved locally through a read-only API call:
 
 ```bash
-ruby tools/newsletter_blocks.rb --month 2026-12 --as-of 2026-12-01 --issue 103 --template /path/to/original-101.html
+ruby tools/newsletter_blocks.rb --month 2027-01 --as-of 2027-01-15 --issue 103 --template /path/to/original-101.html
 ```
 
 The command creates Markdown, plain text, block-copy JSON, a local HTML preview,
@@ -77,7 +88,16 @@ Replacing campaign content with raw HTML loses the newer builder's editable bloc
 and routes the campaign through the Legacy builder. The local plain-text file is a
 copy review aid; also inspect Mailchimp's final plain-text version after block edits.
 
-## Create an unsent copy in Mailchimp
+## Existing Mailchimp draft and original copy procedure
+
+The January issue reuses the existing unsent December campaign `cf0d58d8de` and
+keeps issue #103. Its historical receipt remains
+`_drafts/2026-12-mailchimp-receipt.json`. Do not replicate another campaign or reset
+the receipt to repurpose it. The command below documents the original template-copy
+step, not a January creation step. Its saved settings still use the old December
+title; the strict client rejects different settings against that receipt. Rename
+the existing campaign and edit its blocks in the Mailchimp editor when accessible,
+then verify its unsent state. Local January file names do not change Mailchimp.
 
 Keep `MAILCHIMP_API_KEY` in the environment or the existing Git-ignored `.env`.
 Never pass a key on the command line, print it, or commit it.
